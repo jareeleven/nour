@@ -79,6 +79,66 @@
       ],
       "a": 0,
       "id": "histoire-c1-8"
+    },
+    {
+      "q": "Quel est le nom du chant patriotique algérien joué lors des grandes occasions ?",
+      "options": [
+        "Kassaman",
+        "La Marseillaise",
+        "Nashid"
+      ],
+      "a": 0,
+      "id": "histoire-c1-9"
+    },
+    {
+      "q": "Quelle ville est connue pour ses traditions artisanales (poterie, tapis) ?",
+      "options": [
+        "Tlemcen",
+        "Oran",
+        "Annaba"
+      ],
+      "a": 0,
+      "id": "histoire-c1-10"
+    },
+    {
+      "q": "Comment appelle-t-on la fête nationale du 5 juillet ?",
+      "options": [
+        "La fête de l'indépendance",
+        "L'Aïd",
+        "Le nouvel an"
+      ],
+      "a": 0,
+      "id": "histoire-c1-11"
+    },
+    {
+      "q": "Quel monument historique de Constantine relie les rochers de la ville ?",
+      "options": [
+        "Les ponts suspendus",
+        "La Tour Eiffel",
+        "Le Colisée"
+      ],
+      "a": 0,
+      "id": "histoire-c1-12"
+    },
+    {
+      "q": "Quel peuple ancien est à l'origine des premiers habitants de l'Algérie ?",
+      "options": [
+        "Les Berbères (Amazighs)",
+        "Les Vikings",
+        "Les Aztèques"
+      ],
+      "a": 0,
+      "id": "histoire-c1-13"
+    },
+    {
+      "q": "Quelle langue berbère est reconnue langue nationale en Algérie ?",
+      "options": [
+        "Le tamazight",
+        "Le swahili",
+        "Le turc"
+      ],
+      "a": 0,
+      "id": "histoire-c1-14"
     }
   ],
   "c2": [
@@ -161,6 +221,66 @@
       ],
       "a": 0,
       "id": "histoire-c2-8"
+    },
+    {
+      "q": "Comment appelle-t-on la période de domination ottomane à Alger ?",
+      "options": [
+        "La régence d'Alger",
+        "Le protectorat",
+        "La colonie"
+      ],
+      "a": 0,
+      "id": "histoire-c2-9"
+    },
+    {
+      "q": "Quelle figure féminine algérienne est connue pour sa résistance pendant la guerre de libération ?",
+      "options": [
+        "Djamila Bouhired",
+        "Cléopâtre",
+        "Jeanne d'Arc"
+      ],
+      "a": 0,
+      "id": "histoire-c2-10"
+    },
+    {
+      "q": "Que marque le 1er novembre 1954 ?",
+      "options": [
+        "Le déclenchement de l'insurrection armée",
+        "La signature d'un traité",
+        "Une élection"
+      ],
+      "a": 0,
+      "id": "histoire-c2-11"
+    },
+    {
+      "q": "Quelle ville a été le théâtre d'une bataille urbaine majeure en 1957 ?",
+      "options": [
+        "Alger",
+        "Oran",
+        "Ghardaïa"
+      ],
+      "a": 0,
+      "id": "histoire-c2-12"
+    },
+    {
+      "q": "Qui est devenu le premier président de l'Algérie indépendante ?",
+      "options": [
+        "Ahmed Ben Bella",
+        "Houari Boumédiène",
+        "Chadli Bendjedid"
+      ],
+      "a": 0,
+      "id": "histoire-c2-13"
+    },
+    {
+      "q": "Quelle région a vu naître de nombreux moudjahidine célèbres, dans les Aurès ?",
+      "options": [
+        "Batna",
+        "Oran",
+        "Alger"
+      ],
+      "a": 0,
+      "id": "histoire-c2-14"
     }
   ],
   "college": [
@@ -243,6 +363,66 @@
       ],
       "a": 0,
       "id": "histoire-college-8"
+    },
+    {
+      "q": "Quel congrès a structuré la revendication nationaliste algérienne en 1956 ?",
+      "options": [
+        "Le Congrès de la Soummam",
+        "Le Congrès de Vienne",
+        "Le Congrès de Berlin"
+      ],
+      "a": 0,
+      "id": "histoire-college-9"
+    },
+    {
+      "q": "Combien d'années a duré l'occupation française de l'Algérie ?",
+      "options": [
+        "132 ans",
+        "50 ans",
+        "20 ans"
+      ],
+      "a": 0,
+      "id": "histoire-college-10"
+    },
+    {
+      "q": "Quel écrivain algérien est l'auteur de « Nedjma » ?",
+      "options": [
+        "Kateb Yacine",
+        "Albert Camus",
+        "Victor Hugo"
+      ],
+      "a": 0,
+      "id": "histoire-college-11"
+    },
+    {
+      "q": "Quelle est la date de la proclamation officielle de l'indépendance algérienne ?",
+      "options": [
+        "Le 5 juillet 1962",
+        "Le 19 mars 1962",
+        "Le 1er novembre 1954"
+      ],
+      "a": 0,
+      "id": "histoire-college-12"
+    },
+    {
+      "q": "Quel roi berbère s'est allié puis opposé à Rome ?",
+      "options": [
+        "Jugurtha",
+        "Massinissa",
+        "Attila"
+      ],
+      "a": 0,
+      "id": "histoire-college-13"
+    },
+    {
+      "q": "Quelle guerre antique opposa Numides et Romains autour de Cirta ?",
+      "options": [
+        "La guerre de Jugurtha",
+        "La guerre des Gaules",
+        "La guerre Punique"
+      ],
+      "a": 0,
+      "id": "histoire-college-14"
     }
   ]
 }

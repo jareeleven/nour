@@ -79,6 +79,66 @@
       ],
       "a": 0,
       "id": "culture-c1-8"
+    },
+    {
+      "q": "Quel pays a pour capitale Berlin ?",
+      "options": [
+        "L'Allemagne",
+        "La Belgique",
+        "L'Autriche"
+      ],
+      "a": 0,
+      "id": "culture-c1-9"
+    },
+    {
+      "q": "Quel pays a pour capitale Pékin ?",
+      "options": [
+        "La Chine",
+        "Le Japon",
+        "La Corée"
+      ],
+      "a": 0,
+      "id": "culture-c1-10"
+    },
+    {
+      "q": "Quel pays a pour capitale Moscou ?",
+      "options": [
+        "La Russie",
+        "La Pologne",
+        "La Finlande"
+      ],
+      "a": 0,
+      "id": "culture-c1-11"
+    },
+    {
+      "q": "Quel pays a pour capitale Washington ?",
+      "options": [
+        "Les États-Unis",
+        "Le Canada",
+        "Le Mexique"
+      ],
+      "a": 0,
+      "id": "culture-c1-12"
+    },
+    {
+      "q": "Quelle est la langue la plus parlée au monde par nombre de locuteurs natifs ?",
+      "options": [
+        "Le mandarin",
+        "L'anglais",
+        "Le français"
+      ],
+      "a": 0,
+      "id": "culture-c1-13"
+    },
+    {
+      "q": "Quel sport est très populaire en Algérie, avec de grands clubs comme la JSK ou l'USMA ?",
+      "options": [
+        "Le football",
+        "Le hockey",
+        "Le rugby"
+      ],
+      "a": 0,
+      "id": "culture-c1-14"
     }
   ],
   "c2": [
@@ -161,6 +221,66 @@
       ],
       "a": 0,
       "id": "culture-c2-8"
+    },
+    {
+      "q": "Quelle est la capitale de la Jordanie ?",
+      "options": [
+        "Amman",
+        "Beyrouth",
+        "Damas"
+      ],
+      "a": 0,
+      "id": "culture-c2-9"
+    },
+    {
+      "q": "Quelle est la capitale du Liban ?",
+      "options": [
+        "Beyrouth",
+        "Amman",
+        "Bagdad"
+      ],
+      "a": 0,
+      "id": "culture-c2-10"
+    },
+    {
+      "q": "Quel pays est connu pour la Grande Muraille ?",
+      "options": [
+        "La Chine",
+        "Le Japon",
+        "L'Inde"
+      ],
+      "a": 0,
+      "id": "culture-c2-11"
+    },
+    {
+      "q": "Quelle est la capitale de l'Irak ?",
+      "options": [
+        "Bagdad",
+        "Damas",
+        "Amman"
+      ],
+      "a": 0,
+      "id": "culture-c2-12"
+    },
+    {
+      "q": "Quels continents regroupent le plus de pays arabophones ?",
+      "options": [
+        "L'Afrique et l'Asie (Moyen-Orient)",
+        "L'Europe",
+        "L'Amérique"
+      ],
+      "a": 0,
+      "id": "culture-c2-13"
+    },
+    {
+      "q": "Quelle mer sépare l'Afrique de l'Asie, bordée par l'Égypte et l'Arabie Saoudite ?",
+      "options": [
+        "La mer Rouge",
+        "La mer Noire",
+        "La mer Baltique"
+      ],
+      "a": 0,
+      "id": "culture-c2-14"
     }
   ],
   "college": [
@@ -243,6 +363,66 @@
       ],
       "a": 0,
       "id": "culture-college-8"
+    },
+    {
+      "q": "Quelle organisation regroupe les pays membres de la Ligue Arabe ?",
+      "options": [
+        "La Ligue des États arabes",
+        "L'Union Européenne",
+        "L'ASEAN"
+      ],
+      "a": 0,
+      "id": "culture-college-9"
+    },
+    {
+      "q": "Où se trouve le siège de l'Union Africaine ?",
+      "options": [
+        "Addis-Abeba",
+        "Le Caire",
+        "Alger"
+      ],
+      "a": 0,
+      "id": "culture-college-10"
+    },
+    {
+      "q": "Quelle est la monnaie utilisée dans la zone euro ?",
+      "options": [
+        "L'euro",
+        "Le dollar",
+        "La livre"
+      ],
+      "a": 0,
+      "id": "culture-college-11"
+    },
+    {
+      "q": "Quel est le pays le plus peuplé du continent africain ?",
+      "options": [
+        "Le Nigeria",
+        "L'Algérie",
+        "L'Égypte"
+      ],
+      "a": 0,
+      "id": "culture-college-12"
+    },
+    {
+      "q": "Quel pays africain a plusieurs capitales (administrative, législative, judiciaire) ?",
+      "options": [
+        "L'Afrique du Sud",
+        "Le Nigeria",
+        "Le Kenya"
+      ],
+      "a": 0,
+      "id": "culture-college-13"
+    },
+    {
+      "q": "Quelle organisation internationale décerne le prix Nobel ?",
+      "options": [
+        "Un comité basé en Suède et en Norvège",
+        "L'ONU",
+        "L'UNESCO"
+      ],
+      "a": 0,
+      "id": "culture-college-14"
     }
   ]
 }

@@ -1,0 +1,428 @@
+{
+  "c1": [
+    {
+      "q": "Combien de prières fait-on chaque jour en Islam ?",
+      "options": [
+        "5",
+        "3",
+        "7"
+      ],
+      "a": 0,
+      "id": "islam-c1-1"
+    },
+    {
+      "q": "Quel est le mois du jeûne dans l'Islam ?",
+      "options": [
+        "Ramadan",
+        "Chaabane",
+        "Chawwal"
+      ],
+      "a": 0,
+      "id": "islam-c1-2"
+    },
+    {
+      "q": "Quel livre saint est le livre sacré des musulmans ?",
+      "options": [
+        "Le Coran",
+        "La Torah",
+        "L'Évangile"
+      ],
+      "a": 0,
+      "id": "islam-c1-3"
+    },
+    {
+      "q": "Quelle formule dit-on avant de manger ?",
+      "options": [
+        "Bismillah",
+        "Alhamdulillah",
+        "Inch'Allah"
+      ],
+      "a": 0,
+      "id": "islam-c1-4"
+    },
+    {
+      "q": "Quel jour de la semaine est particulièrement important pour la prière collective ?",
+      "options": [
+        "Le vendredi",
+        "Le dimanche",
+        "Le samedi"
+      ],
+      "a": 0,
+      "id": "islam-c1-5"
+    },
+    {
+      "q": "Que signifie le mot « Ramadan » pour les musulmans ?",
+      "options": [
+        "Le mois du jeûne",
+        "Un jour férié",
+        "Une fête"
+      ],
+      "a": 0,
+      "id": "islam-c1-6"
+    },
+    {
+      "q": "Quelle formule dit-on pour remercier Dieu ?",
+      "options": [
+        "Alhamdulillah",
+        "Bismillah",
+        "Assalamou alaykoum"
+      ],
+      "a": 0,
+      "id": "islam-c1-7"
+    },
+    {
+      "q": "Comment salue-t-on poliment en Islam ?",
+      "options": [
+        "Assalamou alaykoum",
+        "Bonjour seulement",
+        "Au revoir"
+      ],
+      "a": 0,
+      "id": "islam-c1-8"
+    },
+    {
+      "q": "Quel geste fait-on avant la prière pour se purifier ?",
+      "options": [
+        "Les ablutions (woudou)",
+        "Se peigner",
+        "Manger"
+      ],
+      "a": 0,
+      "id": "islam-c1-9"
+    },
+    {
+      "q": "Quel est le nom de l'appel à la prière ?",
+      "options": [
+        "L'Adhan",
+        "Le Takbir",
+        "Le Salam"
+      ],
+      "a": 0,
+      "id": "islam-c1-10"
+    },
+    {
+      "q": "Vers quel lieu se dirigent les musulmans du monde entier pendant le Hajj ?",
+      "options": [
+        "La Mecque",
+        "Médine",
+        "Jérusalem"
+      ],
+      "a": 0,
+      "id": "islam-c1-11"
+    },
+    {
+      "q": "Quelle attitude est encouragée envers les animaux en Islam ?",
+      "options": [
+        "La bienveillance et le bon traitement",
+        "L'indifférence",
+        "La cruauté"
+      ],
+      "a": 0,
+      "id": "islam-c1-12"
+    },
+    {
+      "q": "Quel mot dit-on en pensant à l'avenir, signifiant « si Dieu le veut » ?",
+      "options": [
+        "Inch'Allah",
+        "Alhamdulillah",
+        "Soubhanallah"
+      ],
+      "a": 0,
+      "id": "islam-c1-13"
+    },
+    {
+      "q": "Quelle formule dit-on pour exprimer l'émerveillement ?",
+      "options": [
+        "Soubhanallah",
+        "Bismillah",
+        "Wa alaykoum assalam"
+      ],
+      "a": 0,
+      "id": "islam-c1-14"
+    }
+  ],
+  "c2": [
+    {
+      "q": "Quel est le premier pilier de l'Islam ?",
+      "options": [
+        "La Chahada (attestation de foi)",
+        "La prière",
+        "Le jeûne"
+      ],
+      "a": 0,
+      "id": "islam-c2-1"
+    },
+    {
+      "q": "Vers quelle ville se tourne-t-on pour la prière ?",
+      "options": [
+        "La Mecque",
+        "Médine",
+        "Jérusalem"
+      ],
+      "a": 0,
+      "id": "islam-c2-2"
+    },
+    {
+      "q": "Quel mois précède le Ramadan dans le calendrier musulman ?",
+      "options": [
+        "Chaabane",
+        "Chawwal",
+        "Dhou al-Hijja"
+      ],
+      "a": 0,
+      "id": "islam-c2-3"
+    },
+    {
+      "q": "Comment appelle-t-on l'aumône obligatoire en Islam ?",
+      "options": [
+        "La Zakat",
+        "Le Hajj",
+        "Le Sawm"
+      ],
+      "a": 0,
+      "id": "islam-c2-4"
+    },
+    {
+      "q": "Quel repas marque la fin du jeûne quotidien pendant le Ramadan ?",
+      "options": [
+        "Le ftour (iftar)",
+        "Le suhoor",
+        "Le déjeuner"
+      ],
+      "a": 0,
+      "id": "islam-c2-5"
+    },
+    {
+      "q": "Quelle fête suit immédiatement la fin du mois de Ramadan ?",
+      "options": [
+        "L'Aïd el-Fitr",
+        "L'Aïd el-Adha",
+        "Achoura"
+      ],
+      "a": 0,
+      "id": "islam-c2-6"
+    },
+    {
+      "q": "Quelle valeur est particulièrement encouragée envers les parents en Islam ?",
+      "options": [
+        "Le respect et la bonté",
+        "L'indifférence",
+        "La compétition"
+      ],
+      "a": 0,
+      "id": "islam-c2-7"
+    },
+    {
+      "q": "Quel geste est recommandé avant et après un repas ?",
+      "options": [
+        "Se laver les mains et remercier Dieu",
+        "Ne rien faire de particulier",
+        "Manger vite"
+      ],
+      "a": 0,
+      "id": "islam-c2-8"
+    },
+    {
+      "q": "Comment appelle-t-on le recueil des paroles et actes du Prophète Muhammad ﷺ ?",
+      "options": [
+        "Le Hadith",
+        "Le Coran",
+        "La Torah"
+      ],
+      "a": 0,
+      "id": "islam-c2-9"
+    },
+    {
+      "q": "Quelle nuit du Ramadan est considérée comme la plus importante ?",
+      "options": [
+        "La Nuit du Destin (Laylat al-Qadr)",
+        "La première nuit",
+        "La dernière nuit du mois précédent"
+      ],
+      "a": 0,
+      "id": "islam-c2-10"
+    },
+    {
+      "q": "Comment appelle-t-on un don volontaire, en plus de la Zakat obligatoire ?",
+      "options": [
+        "La Sadaqa",
+        "Le Hajj",
+        "Le Sawm"
+      ],
+      "a": 0,
+      "id": "islam-c2-11"
+    },
+    {
+      "q": "Quelle valeur est centrale dans le don volontaire (Sadaqa) ?",
+      "options": [
+        "La générosité envers les autres",
+        "L'économie personnelle",
+        "La compétition"
+      ],
+      "a": 0,
+      "id": "islam-c2-12"
+    },
+    {
+      "q": "Comment appelle-t-on la profession de foi musulmane ?",
+      "options": [
+        "La Chahada",
+        "Le Sawm",
+        "La Salat"
+      ],
+      "a": 0,
+      "id": "islam-c2-13"
+    },
+    {
+      "q": "Quelle attitude le Prophète Muhammad ﷺ encourageait-il envers les enfants ?",
+      "options": [
+        "La douceur et la bienveillance",
+        "L'indifférence",
+        "La sévérité systématique"
+      ],
+      "a": 0,
+      "id": "islam-c2-14"
+    }
+  ],
+  "college": [
+    {
+      "q": "Combien de piliers compte l'Islam ?",
+      "options": [
+        "5",
+        "4",
+        "6"
+      ],
+      "a": 0,
+      "id": "islam-college-1"
+    },
+    {
+      "q": "Comment appelle-t-on le pèlerinage à la Mecque ?",
+      "options": [
+        "Le Hajj",
+        "L'Omra seulement",
+        "Le Ramadan"
+      ],
+      "a": 0,
+      "id": "islam-college-2"
+    },
+    {
+      "q": "Quel est le nom du pèlerinage annuel obligatoire pour qui en a les moyens ?",
+      "options": [
+        "Le Hajj",
+        "L'Omra",
+        "Le Sawm"
+      ],
+      "a": 0,
+      "id": "islam-college-3"
+    },
+    {
+      "q": "Quelle est la fête liée au sacrifice, après l'Aïd el-Fitr ?",
+      "options": [
+        "L'Aïd el-Adha",
+        "Achoura",
+        "Al-Isra wal-Mi'raj"
+      ],
+      "a": 0,
+      "id": "islam-college-4"
+    },
+    {
+      "q": "Quel terme désigne l'aumône obligatoire calculée sur l'épargne ?",
+      "options": [
+        "La Zakat",
+        "La Sadaqa",
+        "Le Waqf"
+      ],
+      "a": 0,
+      "id": "islam-college-5"
+    },
+    {
+      "q": "Quelle qualité est mise en avant dans le principe de la Zakat ?",
+      "options": [
+        "La solidarité envers les plus démunis",
+        "L'accumulation de richesse",
+        "La compétition"
+      ],
+      "a": 0,
+      "id": "islam-college-6"
+    },
+    {
+      "q": "Quel est le nom du jeûne pratiqué pendant le mois de Ramadan ?",
+      "options": [
+        "Le Sawm",
+        "Le Hajj",
+        "La Salat"
+      ],
+      "a": 0,
+      "id": "islam-college-7"
+    },
+    {
+      "q": "Quelle attitude envers les voisins est encouragée dans la tradition islamique ?",
+      "options": [
+        "La bienveillance et le bon voisinage",
+        "L'indifférence",
+        "La méfiance"
+      ],
+      "a": 0,
+      "id": "islam-college-8"
+    },
+    {
+      "q": "Quel calendrier utilisent les musulmans pour les dates religieuses ?",
+      "options": [
+        "Le calendrier hégirien (lunaire)",
+        "Le calendrier grégorien",
+        "Le calendrier chinois"
+      ],
+      "a": 0,
+      "id": "islam-college-9"
+    },
+    {
+      "q": "Quelle année marque le début du calendrier musulman (l'Hégire) ?",
+      "options": [
+        "622 après J.-C.",
+        "610 après J.-C.",
+        "632 après J.-C."
+      ],
+      "a": 0,
+      "id": "islam-college-10"
+    },
+    {
+      "q": "Comment appelle-t-on la migration du Prophète Muhammad ﷺ de la Mecque à Médine ?",
+      "options": [
+        "L'Hégire",
+        "Le Hajj",
+        "L'Isra"
+      ],
+      "a": 0,
+      "id": "islam-college-11"
+    },
+    {
+      "q": "Quelles sont les deux villes saintes principales de l'Islam ?",
+      "options": [
+        "La Mecque et Médine",
+        "Jérusalem et Damas",
+        "Bagdad et Le Caire"
+      ],
+      "a": 0,
+      "id": "islam-college-12"
+    },
+    {
+      "q": "Quel principe éthique encourage à traiter les gens comme on aimerait être traité ?",
+      "options": [
+        "La bienveillance réciproque",
+        "L'indifférence",
+        "La compétition"
+      ],
+      "a": 0,
+      "id": "islam-college-13"
+    },
+    {
+      "q": "Quelle valeur est associée au respect de la parole donnée en Islam ?",
+      "options": [
+        "La fiabilité (al-amāna)",
+        "L'oubli",
+        "La négligence"
+      ],
+      "a": 0,
+      "id": "islam-college-14"
+    }
+  ]
+}

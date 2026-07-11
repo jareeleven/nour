@@ -79,6 +79,66 @@
       ],
       "a": 0,
       "id": "islam-c1-8"
+    },
+    {
+      "q": "Quel geste fait-on avant la prière pour se purifier ?",
+      "options": [
+        "Les ablutions (woudou)",
+        "Se peigner",
+        "Manger"
+      ],
+      "a": 0,
+      "id": "islam-c1-9"
+    },
+    {
+      "q": "Quel est le nom de l'appel à la prière ?",
+      "options": [
+        "L'Adhan",
+        "Le Takbir",
+        "Le Salam"
+      ],
+      "a": 0,
+      "id": "islam-c1-10"
+    },
+    {
+      "q": "Vers quel lieu se dirigent les musulmans du monde entier pendant le Hajj ?",
+      "options": [
+        "La Mecque",
+        "Médine",
+        "Jérusalem"
+      ],
+      "a": 0,
+      "id": "islam-c1-11"
+    },
+    {
+      "q": "Quelle attitude est encouragée envers les animaux en Islam ?",
+      "options": [
+        "La bienveillance et le bon traitement",
+        "L'indifférence",
+        "La cruauté"
+      ],
+      "a": 0,
+      "id": "islam-c1-12"
+    },
+    {
+      "q": "Quel mot dit-on en pensant à l'avenir, signifiant « si Dieu le veut » ?",
+      "options": [
+        "Inch'Allah",
+        "Alhamdulillah",
+        "Soubhanallah"
+      ],
+      "a": 0,
+      "id": "islam-c1-13"
+    },
+    {
+      "q": "Quelle formule dit-on pour exprimer l'émerveillement ?",
+      "options": [
+        "Soubhanallah",
+        "Bismillah",
+        "Wa alaykoum assalam"
+      ],
+      "a": 0,
+      "id": "islam-c1-14"
     }
   ],
   "c2": [
@@ -161,6 +221,66 @@
       ],
       "a": 0,
       "id": "islam-c2-8"
+    },
+    {
+      "q": "Comment appelle-t-on le recueil des paroles et actes du Prophète Muhammad ﷺ ?",
+      "options": [
+        "Le Hadith",
+        "Le Coran",
+        "La Torah"
+      ],
+      "a": 0,
+      "id": "islam-c2-9"
+    },
+    {
+      "q": "Quelle nuit du Ramadan est considérée comme la plus importante ?",
+      "options": [
+        "La Nuit du Destin (Laylat al-Qadr)",
+        "La première nuit",
+        "La dernière nuit du mois précédent"
+      ],
+      "a": 0,
+      "id": "islam-c2-10"
+    },
+    {
+      "q": "Comment appelle-t-on un don volontaire, en plus de la Zakat obligatoire ?",
+      "options": [
+        "La Sadaqa",
+        "Le Hajj",
+        "Le Sawm"
+      ],
+      "a": 0,
+      "id": "islam-c2-11"
+    },
+    {
+      "q": "Quelle valeur est centrale dans le don volontaire (Sadaqa) ?",
+      "options": [
+        "La générosité envers les autres",
+        "L'économie personnelle",
+        "La compétition"
+      ],
+      "a": 0,
+      "id": "islam-c2-12"
+    },
+    {
+      "q": "Comment appelle-t-on la profession de foi musulmane ?",
+      "options": [
+        "La Chahada",
+        "Le Sawm",
+        "La Salat"
+      ],
+      "a": 0,
+      "id": "islam-c2-13"
+    },
+    {
+      "q": "Quelle attitude le Prophète Muhammad ﷺ encourageait-il envers les enfants ?",
+      "options": [
+        "La douceur et la bienveillance",
+        "L'indifférence",
+        "La sévérité systématique"
+      ],
+      "a": 0,
+      "id": "islam-c2-14"
     }
   ],
   "college": [
@@ -185,7 +305,7 @@
       "id": "islam-college-2"
     },
     {
-      "q": "Quel est le nom du pèlerinage annuel obligatoire à la Mecque pour qui en a les moyens ?",
+      "q": "Quel est le nom du pèlerinage annuel obligatoire pour qui en a les moyens ?",
       "options": [
         "Le Hajj",
         "L'Omra",
@@ -243,6 +363,66 @@
       ],
       "a": 0,
       "id": "islam-college-8"
+    },
+    {
+      "q": "Quel calendrier utilisent les musulmans pour les dates religieuses ?",
+      "options": [
+        "Le calendrier hégirien (lunaire)",
+        "Le calendrier grégorien",
+        "Le calendrier chinois"
+      ],
+      "a": 0,
+      "id": "islam-college-9"
+    },
+    {
+      "q": "Quelle année marque le début du calendrier musulman (l'Hégire) ?",
+      "options": [
+        "622 après J.-C.",
+        "610 après J.-C.",
+        "632 après J.-C."
+      ],
+      "a": 0,
+      "id": "islam-college-10"
+    },
+    {
+      "q": "Comment appelle-t-on la migration du Prophète Muhammad ﷺ de la Mecque à Médine ?",
+      "options": [
+        "L'Hégire",
+        "Le Hajj",
+        "L'Isra"
+      ],
+      "a": 0,
+      "id": "islam-college-11"
+    },
+    {
+      "q": "Quelles sont les deux villes saintes principales de l'Islam ?",
+      "options": [
+        "La Mecque et Médine",
+        "Jérusalem et Damas",
+        "Bagdad et Le Caire"
+      ],
+      "a": 0,
+      "id": "islam-college-12"
+    },
+    {
+      "q": "Quel principe éthique encourage à traiter les gens comme on aimerait être traité ?",
+      "options": [
+        "La bienveillance réciproque",
+        "L'indifférence",
+        "La compétition"
+      ],
+      "a": 0,
+      "id": "islam-college-13"
+    },
+    {
+      "q": "Quelle valeur est associée au respect de la parole donnée en Islam ?",
+      "options": [
+        "La fiabilité (al-amāna)",
+        "L'oubli",
+        "La négligence"
+      ],
+      "a": 0,
+      "id": "islam-college-14"
     }
   ]
 }

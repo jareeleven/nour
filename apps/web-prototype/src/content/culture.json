@@ -1,0 +1,428 @@
+{
+  "c1": [
+    {
+      "q": "Quel pays a pour capitale Paris ?",
+      "options": [
+        "La France",
+        "L'Espagne",
+        "L'Italie"
+      ],
+      "a": 0,
+      "id": "culture-c1-1"
+    },
+    {
+      "q": "Quel pays a pour capitale Le Caire ?",
+      "options": [
+        "L'Égypte",
+        "La Tunisie",
+        "Le Maroc"
+      ],
+      "a": 0,
+      "id": "culture-c1-2"
+    },
+    {
+      "q": "Quel pays a pour capitale Madrid ?",
+      "options": [
+        "L'Espagne",
+        "Le Portugal",
+        "L'Italie"
+      ],
+      "a": 0,
+      "id": "culture-c1-3"
+    },
+    {
+      "q": "Quel pays a pour capitale Londres ?",
+      "options": [
+        "Le Royaume-Uni",
+        "La France",
+        "L'Allemagne"
+      ],
+      "a": 0,
+      "id": "culture-c1-4"
+    },
+    {
+      "q": "Quel pays a pour capitale Rome ?",
+      "options": [
+        "L'Italie",
+        "La Grèce",
+        "L'Espagne"
+      ],
+      "a": 0,
+      "id": "culture-c1-5"
+    },
+    {
+      "q": "Quelle est la monnaie utilisée en Algérie ?",
+      "options": [
+        "Le dinar algérien",
+        "L'euro",
+        "Le dollar"
+      ],
+      "a": 0,
+      "id": "culture-c1-6"
+    },
+    {
+      "q": "Quel sport se joue avec un ballon rond et deux équipes de 11 joueurs ?",
+      "options": [
+        "Le football",
+        "Le tennis",
+        "Le basketball"
+      ],
+      "a": 0,
+      "id": "culture-c1-7"
+    },
+    {
+      "q": "Quel est le plus long fleuve du monde ?",
+      "options": [
+        "Le Nil",
+        "L'Amazone",
+        "Le Mississippi"
+      ],
+      "a": 0,
+      "id": "culture-c1-8"
+    },
+    {
+      "q": "Quel pays a pour capitale Berlin ?",
+      "options": [
+        "L'Allemagne",
+        "La Belgique",
+        "L'Autriche"
+      ],
+      "a": 0,
+      "id": "culture-c1-9"
+    },
+    {
+      "q": "Quel pays a pour capitale Pékin ?",
+      "options": [
+        "La Chine",
+        "Le Japon",
+        "La Corée"
+      ],
+      "a": 0,
+      "id": "culture-c1-10"
+    },
+    {
+      "q": "Quel pays a pour capitale Moscou ?",
+      "options": [
+        "La Russie",
+        "La Pologne",
+        "La Finlande"
+      ],
+      "a": 0,
+      "id": "culture-c1-11"
+    },
+    {
+      "q": "Quel pays a pour capitale Washington ?",
+      "options": [
+        "Les États-Unis",
+        "Le Canada",
+        "Le Mexique"
+      ],
+      "a": 0,
+      "id": "culture-c1-12"
+    },
+    {
+      "q": "Quelle est la langue la plus parlée au monde par nombre de locuteurs natifs ?",
+      "options": [
+        "Le mandarin",
+        "L'anglais",
+        "Le français"
+      ],
+      "a": 0,
+      "id": "culture-c1-13"
+    },
+    {
+      "q": "Quel sport est très populaire en Algérie, avec de grands clubs comme la JSK ou l'USMA ?",
+      "options": [
+        "Le football",
+        "Le hockey",
+        "Le rugby"
+      ],
+      "a": 0,
+      "id": "culture-c1-14"
+    }
+  ],
+  "c2": [
+    {
+      "q": "Quelle est la capitale du Maroc ?",
+      "options": [
+        "Rabat",
+        "Casablanca",
+        "Marrakech"
+      ],
+      "a": 0,
+      "id": "culture-c2-1"
+    },
+    {
+      "q": "Quelle est la capitale de la Tunisie ?",
+      "options": [
+        "Tunis",
+        "Sfax",
+        "Sousse"
+      ],
+      "a": 0,
+      "id": "culture-c2-2"
+    },
+    {
+      "q": "Quelle est la capitale de l'Arabie Saoudite ?",
+      "options": [
+        "Riyad",
+        "Djeddah",
+        "La Mecque"
+      ],
+      "a": 0,
+      "id": "culture-c2-3"
+    },
+    {
+      "q": "Quelle est la capitale de l'Égypte ?",
+      "options": [
+        "Le Caire",
+        "Alexandrie",
+        "Louxor"
+      ],
+      "a": 0,
+      "id": "culture-c2-4"
+    },
+    {
+      "q": "Quel est le plus grand pays du monde par sa superficie ?",
+      "options": [
+        "La Russie",
+        "Le Canada",
+        "La Chine"
+      ],
+      "a": 0,
+      "id": "culture-c2-5"
+    },
+    {
+      "q": "Quelle est la capitale de la Libye ?",
+      "options": [
+        "Tripoli",
+        "Benghazi",
+        "Misrata"
+      ],
+      "a": 0,
+      "id": "culture-c2-6"
+    },
+    {
+      "q": "Quelle organisation régionale regroupe les pays du Maghreb ?",
+      "options": [
+        "L'Union du Maghreb Arabe",
+        "L'Union Africaine",
+        "La Ligue Arabe"
+      ],
+      "a": 0,
+      "id": "culture-c2-7"
+    },
+    {
+      "q": "Quels sont deux des pays les plus peuplés du monde ?",
+      "options": [
+        "L'Inde et la Chine",
+        "Le Brésil et le Canada",
+        "Les États-Unis et le Mexique"
+      ],
+      "a": 0,
+      "id": "culture-c2-8"
+    },
+    {
+      "q": "Quelle est la capitale de la Jordanie ?",
+      "options": [
+        "Amman",
+        "Beyrouth",
+        "Damas"
+      ],
+      "a": 0,
+      "id": "culture-c2-9"
+    },
+    {
+      "q": "Quelle est la capitale du Liban ?",
+      "options": [
+        "Beyrouth",
+        "Amman",
+        "Bagdad"
+      ],
+      "a": 0,
+      "id": "culture-c2-10"
+    },
+    {
+      "q": "Quel pays est connu pour la Grande Muraille ?",
+      "options": [
+        "La Chine",
+        "Le Japon",
+        "L'Inde"
+      ],
+      "a": 0,
+      "id": "culture-c2-11"
+    },
+    {
+      "q": "Quelle est la capitale de l'Irak ?",
+      "options": [
+        "Bagdad",
+        "Damas",
+        "Amman"
+      ],
+      "a": 0,
+      "id": "culture-c2-12"
+    },
+    {
+      "q": "Quels continents regroupent le plus de pays arabophones ?",
+      "options": [
+        "L'Afrique et l'Asie (Moyen-Orient)",
+        "L'Europe",
+        "L'Amérique"
+      ],
+      "a": 0,
+      "id": "culture-c2-13"
+    },
+    {
+      "q": "Quelle mer sépare l'Afrique de l'Asie, bordée par l'Égypte et l'Arabie Saoudite ?",
+      "options": [
+        "La mer Rouge",
+        "La mer Noire",
+        "La mer Baltique"
+      ],
+      "a": 0,
+      "id": "culture-c2-14"
+    }
+  ],
+  "college": [
+    {
+      "q": "Quelle est la capitale de la Turquie ?",
+      "options": [
+        "Ankara",
+        "Istanbul",
+        "Izmir"
+      ],
+      "a": 0,
+      "id": "culture-college-1"
+    },
+    {
+      "q": "Quelle organisation continentale l'Algérie a-t-elle rejointe dès 1963 ?",
+      "options": [
+        "L'Union Africaine (ex-OUA)",
+        "L'Union Européenne",
+        "L'ASEAN"
+      ],
+      "a": 0,
+      "id": "culture-college-2"
+    },
+    {
+      "q": "Quelle organisation internationale a son siège à New York ?",
+      "options": [
+        "L'ONU",
+        "L'Union Africaine",
+        "La Ligue Arabe"
+      ],
+      "a": 0,
+      "id": "culture-college-3"
+    },
+    {
+      "q": "Quelle est la capitale du Japon ?",
+      "options": [
+        "Tokyo",
+        "Kyoto",
+        "Osaka"
+      ],
+      "a": 0,
+      "id": "culture-college-4"
+    },
+    {
+      "q": "Quel continent est le plus grand du monde ?",
+      "options": [
+        "L'Asie",
+        "L'Afrique",
+        "L'Europe"
+      ],
+      "a": 0,
+      "id": "culture-college-5"
+    },
+    {
+      "q": "Quelle organisation regroupe des pays producteurs de pétrole, dont l'Algérie ?",
+      "options": [
+        "L'OPEP",
+        "L'OTAN",
+        "L'Union Européenne"
+      ],
+      "a": 0,
+      "id": "culture-college-6"
+    },
+    {
+      "q": "Quelle est la capitale de l'Allemagne ?",
+      "options": [
+        "Berlin",
+        "Munich",
+        "Hambourg"
+      ],
+      "a": 0,
+      "id": "culture-college-7"
+    },
+    {
+      "q": "Quel océan est le plus grand du monde ?",
+      "options": [
+        "L'océan Pacifique",
+        "L'océan Atlantique",
+        "L'océan Indien"
+      ],
+      "a": 0,
+      "id": "culture-college-8"
+    },
+    {
+      "q": "Quelle organisation regroupe les pays membres de la Ligue Arabe ?",
+      "options": [
+        "La Ligue des États arabes",
+        "L'Union Européenne",
+        "L'ASEAN"
+      ],
+      "a": 0,
+      "id": "culture-college-9"
+    },
+    {
+      "q": "Où se trouve le siège de l'Union Africaine ?",
+      "options": [
+        "Addis-Abeba",
+        "Le Caire",
+        "Alger"
+      ],
+      "a": 0,
+      "id": "culture-college-10"
+    },
+    {
+      "q": "Quelle est la monnaie utilisée dans la zone euro ?",
+      "options": [
+        "L'euro",
+        "Le dollar",
+        "La livre"
+      ],
+      "a": 0,
+      "id": "culture-college-11"
+    },
+    {
+      "q": "Quel est le pays le plus peuplé du continent africain ?",
+      "options": [
+        "Le Nigeria",
+        "L'Algérie",
+        "L'Égypte"
+      ],
+      "a": 0,
+      "id": "culture-college-12"
+    },
+    {
+      "q": "Quel pays africain a plusieurs capitales (administrative, législative, judiciaire) ?",
+      "options": [
+        "L'Afrique du Sud",
+        "Le Nigeria",
+        "Le Kenya"
+      ],
+      "a": 0,
+      "id": "culture-college-13"
+    },
+    {
+      "q": "Quelle organisation internationale décerne le prix Nobel ?",
+      "options": [
+        "Un comité basé en Suède et en Norvège",
+        "L'ONU",
+        "L'UNESCO"
+      ],
+      "a": 0,
+      "id": "culture-college-14"
+    }
+  ]
+}

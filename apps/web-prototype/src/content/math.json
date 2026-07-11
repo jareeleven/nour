@@ -1,0 +1,428 @@
+{
+  "c1": [
+    {
+      "q": "Combien font 3 + 4 ?",
+      "options": [
+        "6",
+        "7",
+        "8"
+      ],
+      "a": 1,
+      "id": "math-c1-1"
+    },
+    {
+      "q": "Quel nombre vient après 9 ?",
+      "options": [
+        "10",
+        "11",
+        "8"
+      ],
+      "a": 0,
+      "id": "math-c1-2"
+    },
+    {
+      "q": "Combien font 5 + 5 ?",
+      "options": [
+        "10",
+        "9",
+        "11"
+      ],
+      "a": 0,
+      "id": "math-c1-3"
+    },
+    {
+      "q": "Quel est le plus grand nombre : 12 ou 21 ?",
+      "options": [
+        "21",
+        "12",
+        "Ils sont égaux"
+      ],
+      "a": 0,
+      "id": "math-c1-4"
+    },
+    {
+      "q": "Combien font 8 - 3 ?",
+      "options": [
+        "5",
+        "6",
+        "4"
+      ],
+      "a": 0,
+      "id": "math-c1-5"
+    },
+    {
+      "q": "Combien de coins a un carré ?",
+      "options": [
+        "4",
+        "3",
+        "5"
+      ],
+      "a": 0,
+      "id": "math-c1-6"
+    },
+    {
+      "q": "Quel nombre vient avant 15 ?",
+      "options": [
+        "14",
+        "16",
+        "13"
+      ],
+      "a": 0,
+      "id": "math-c1-7"
+    },
+    {
+      "q": "Combien font 2 + 2 + 2 ?",
+      "options": [
+        "6",
+        "4",
+        "8"
+      ],
+      "a": 0,
+      "id": "math-c1-8"
+    },
+    {
+      "q": "Combien font 6 + 6 ?",
+      "options": [
+        "12",
+        "11",
+        "13"
+      ],
+      "a": 0,
+      "id": "math-c1-9"
+    },
+    {
+      "q": "Quel est le double de 4 ?",
+      "options": [
+        "8",
+        "6",
+        "9"
+      ],
+      "a": 0,
+      "id": "math-c1-10"
+    },
+    {
+      "q": "Combien font 10 - 4 ?",
+      "options": [
+        "6",
+        "5",
+        "7"
+      ],
+      "a": 0,
+      "id": "math-c1-11"
+    },
+    {
+      "q": "Combien de côtés a un triangle ?",
+      "options": [
+        "3",
+        "4",
+        "2"
+      ],
+      "a": 0,
+      "id": "math-c1-12"
+    },
+    {
+      "q": "Quel nombre est entre 7 et 9 ?",
+      "options": [
+        "8",
+        "10",
+        "6"
+      ],
+      "a": 0,
+      "id": "math-c1-13"
+    },
+    {
+      "q": "Combien font 3 × 3 ?",
+      "options": [
+        "9",
+        "6",
+        "12"
+      ],
+      "a": 0,
+      "id": "math-c1-14"
+    }
+  ],
+  "c2": [
+    {
+      "q": "Combien font 7 × 6 ?",
+      "options": [
+        "42",
+        "36",
+        "48"
+      ],
+      "a": 0,
+      "id": "math-c2-1"
+    },
+    {
+      "q": "Quelle est la moitié de 84 ?",
+      "options": [
+        "42",
+        "44",
+        "40"
+      ],
+      "a": 0,
+      "id": "math-c2-2"
+    },
+    {
+      "q": "Combien font 9 × 8 ?",
+      "options": [
+        "72",
+        "63",
+        "81"
+      ],
+      "a": 0,
+      "id": "math-c2-3"
+    },
+    {
+      "q": "Quel est le double de 37 ?",
+      "options": [
+        "74",
+        "73",
+        "75"
+      ],
+      "a": 0,
+      "id": "math-c2-4"
+    },
+    {
+      "q": "Combien font 144 ÷ 12 ?",
+      "options": [
+        "12",
+        "14",
+        "11"
+      ],
+      "a": 0,
+      "id": "math-c2-5"
+    },
+    {
+      "q": "Quel est le tiers de 90 ?",
+      "options": [
+        "30",
+        "45",
+        "20"
+      ],
+      "a": 0,
+      "id": "math-c2-6"
+    },
+    {
+      "q": "Combien de côtés a un hexagone ?",
+      "options": [
+        "6",
+        "5",
+        "7"
+      ],
+      "a": 0,
+      "id": "math-c2-7"
+    },
+    {
+      "q": "Combien font 15 × 4 ?",
+      "options": [
+        "60",
+        "45",
+        "50"
+      ],
+      "a": 0,
+      "id": "math-c2-8"
+    },
+    {
+      "q": "Combien font 12 × 5 ?",
+      "options": [
+        "60",
+        "55",
+        "65"
+      ],
+      "a": 0,
+      "id": "math-c2-9"
+    },
+    {
+      "q": "Quel est le quart de 40 ?",
+      "options": [
+        "10",
+        "20",
+        "8"
+      ],
+      "a": 0,
+      "id": "math-c2-10"
+    },
+    {
+      "q": "Combien font 100 - 37 ?",
+      "options": [
+        "63",
+        "73",
+        "53"
+      ],
+      "a": 0,
+      "id": "math-c2-11"
+    },
+    {
+      "q": "Quel est le périmètre d'un rectangle de 5 cm sur 3 cm ?",
+      "options": [
+        "16 cm",
+        "15 cm",
+        "8 cm"
+      ],
+      "a": 0,
+      "id": "math-c2-12"
+    },
+    {
+      "q": "Combien font 9 × 9 ?",
+      "options": [
+        "81",
+        "72",
+        "90"
+      ],
+      "a": 0,
+      "id": "math-c2-13"
+    },
+    {
+      "q": "Quel est le double de 56 ?",
+      "options": [
+        "112",
+        "106",
+        "122"
+      ],
+      "a": 0,
+      "id": "math-c2-14"
+    }
+  ],
+  "college": [
+    {
+      "q": "Quel est le résultat de 15% de 200 ?",
+      "options": [
+        "30",
+        "20",
+        "15"
+      ],
+      "a": 0,
+      "id": "math-college-1"
+    },
+    {
+      "q": "Si x + 5 = 12, que vaut x ?",
+      "options": [
+        "7",
+        "6",
+        "17"
+      ],
+      "a": 0,
+      "id": "math-college-2"
+    },
+    {
+      "q": "Quel est le périmètre d'un carré de côté 6 cm ?",
+      "options": [
+        "24 cm",
+        "36 cm",
+        "12 cm"
+      ],
+      "a": 0,
+      "id": "math-college-3"
+    },
+    {
+      "q": "Combien font (-3) + 7 ?",
+      "options": [
+        "4",
+        "-4",
+        "10"
+      ],
+      "a": 0,
+      "id": "math-college-4"
+    },
+    {
+      "q": "Quelle est la racine carrée de 81 ?",
+      "options": [
+        "9",
+        "8",
+        "7"
+      ],
+      "a": 0,
+      "id": "math-college-5"
+    },
+    {
+      "q": "Si 3x = 21, que vaut x ?",
+      "options": [
+        "7",
+        "6",
+        "8"
+      ],
+      "a": 0,
+      "id": "math-college-6"
+    },
+    {
+      "q": "Quel est le résultat de 2³ ?",
+      "options": [
+        "8",
+        "6",
+        "9"
+      ],
+      "a": 0,
+      "id": "math-college-7"
+    },
+    {
+      "q": "Quelle fraction est équivalente à 1/2 ?",
+      "options": [
+        "2/4",
+        "1/3",
+        "3/5"
+      ],
+      "a": 0,
+      "id": "math-college-8"
+    },
+    {
+      "q": "Quel est le résultat de 3² + 4² ?",
+      "options": [
+        "25",
+        "12",
+        "49"
+      ],
+      "a": 0,
+      "id": "math-college-9"
+    },
+    {
+      "q": "Si y = 2x et x = 5, que vaut y ?",
+      "options": [
+        "10",
+        "7",
+        "15"
+      ],
+      "a": 0,
+      "id": "math-college-10"
+    },
+    {
+      "q": "Quelle est l'aire d'un carré de côté 7 cm ?",
+      "options": [
+        "49 cm²",
+        "28 cm²",
+        "14 cm²"
+      ],
+      "a": 0,
+      "id": "math-college-11"
+    },
+    {
+      "q": "Combien font -8 + 15 ?",
+      "options": [
+        "7",
+        "-7",
+        "23"
+      ],
+      "a": 0,
+      "id": "math-college-12"
+    },
+    {
+      "q": "Quel est 20% de 150 ?",
+      "options": [
+        "30",
+        "15",
+        "35"
+      ],
+      "a": 0,
+      "id": "math-college-13"
+    },
+    {
+      "q": "Quelle est la valeur de π arrondie à 2 décimales ?",
+      "options": [
+        "3,14",
+        "3,41",
+        "4,13"
+      ],
+      "a": 0,
+      "id": "math-college-14"
+    }
+  ]
+}

@@ -79,6 +79,66 @@
       ],
       "a": 0,
       "id": "espace-c1-8"
+    },
+    {
+      "q": "Combien de temps dure environ une journée sur Terre ?",
+      "options": [
+        "24 heures",
+        "12 heures",
+        "48 heures"
+      ],
+      "a": 0,
+      "id": "espace-c1-9"
+    },
+    {
+      "q": "Quel est le nom de notre planète ?",
+      "options": [
+        "La Terre",
+        "Mars",
+        "Vénus"
+      ],
+      "a": 0,
+      "id": "espace-c1-10"
+    },
+    {
+      "q": "Quel objet céleste illumine notre ciel la nuit le plus souvent ?",
+      "options": [
+        "La Lune",
+        "Le Soleil",
+        "Une comète"
+      ],
+      "a": 0,
+      "id": "espace-c1-11"
+    },
+    {
+      "q": "Quelle couleur est souvent associée au ciel de jour ?",
+      "options": [
+        "Bleu",
+        "Vert",
+        "Rouge"
+      ],
+      "a": 0,
+      "id": "espace-c1-12"
+    },
+    {
+      "q": "Quel est le nom de la combinaison portée par les astronautes ?",
+      "options": [
+        "Une combinaison spatiale",
+        "Un pyjama",
+        "Un uniforme"
+      ],
+      "a": 0,
+      "id": "espace-c1-13"
+    },
+    {
+      "q": "Quel engin permet d'observer les étoiles de près depuis la Terre ?",
+      "options": [
+        "Un télescope",
+        "Un microscope",
+        "Un stéthoscope"
+      ],
+      "a": 0,
+      "id": "espace-c1-14"
     }
   ],
   "c2": [
@@ -161,6 +221,66 @@
       ],
       "a": 0,
       "id": "espace-c2-8"
+    },
+    {
+      "q": "Quelle planète est la plus éloignée du Soleil dans notre système solaire ?",
+      "options": [
+        "Neptune",
+        "Mercure",
+        "Mars"
+      ],
+      "a": 0,
+      "id": "espace-c2-9"
+    },
+    {
+      "q": "Quel phénomène cause les saisons sur Terre ?",
+      "options": [
+        "L'inclinaison de l'axe terrestre",
+        "La distance au Soleil uniquement",
+        "La Lune"
+      ],
+      "a": 0,
+      "id": "espace-c2-10"
+    },
+    {
+      "q": "Quel est le nom de la station où vivent des astronautes en orbite ?",
+      "options": [
+        "La Station Spatiale Internationale",
+        "La Lune",
+        "Mars"
+      ],
+      "a": 0,
+      "id": "espace-c2-11"
+    },
+    {
+      "q": "Quelle planète est connue pour être la plus chaude du système solaire ?",
+      "options": [
+        "Vénus",
+        "Mercure",
+        "Mars"
+      ],
+      "a": 0,
+      "id": "espace-c2-12"
+    },
+    {
+      "q": "Quel phénomène se produit quand la Lune passe devant le Soleil ?",
+      "options": [
+        "Une éclipse solaire",
+        "Une éclipse lunaire",
+        "Une aurore boréale"
+      ],
+      "a": 0,
+      "id": "espace-c2-13"
+    },
+    {
+      "q": "Quel est le nom du satellite naturel de la Terre ?",
+      "options": [
+        "La Lune",
+        "Phobos",
+        "Titan"
+      ],
+      "a": 0,
+      "id": "espace-c2-14"
     }
   ],
   "college": [
@@ -243,6 +363,66 @@
       ],
       "a": 0,
       "id": "espace-college-8"
+    },
+    {
+      "q": "Quelle est la vitesse approximative de la lumière ?",
+      "options": [
+        "300 000 km/s",
+        "300 km/s",
+        "3 000 km/s"
+      ],
+      "a": 0,
+      "id": "espace-college-9"
+    },
+    {
+      "q": "Quel télescope spatial a permis d'observer des galaxies lointaines depuis les années 1990 ?",
+      "options": [
+        "Le télescope Hubble",
+        "Le télescope Galileo",
+        "Le microscope électronique"
+      ],
+      "a": 0,
+      "id": "espace-college-10"
+    },
+    {
+      "q": "Comment appelle-t-on l'explosion finale de certaines étoiles ?",
+      "options": [
+        "Une supernova",
+        "Une éclipse",
+        "Une comète"
+      ],
+      "a": 0,
+      "id": "espace-college-11"
+    },
+    {
+      "q": "Combien de temps met la lumière du Soleil pour atteindre Mars, environ ?",
+      "options": [
+        "Environ 13 minutes",
+        "Environ 1 minute",
+        "Environ 1 heure"
+      ],
+      "a": 0,
+      "id": "espace-college-12"
+    },
+    {
+      "q": "Quel est le nom de la galaxie la plus proche de la Voie lactée ?",
+      "options": [
+        "Andromède",
+        "Orion",
+        "La Croix du Sud"
+      ],
+      "a": 0,
+      "id": "espace-college-13"
+    },
+    {
+      "q": "Quelle mission a permis les premiers pas de l'homme sur la Lune, en 1969 ?",
+      "options": [
+        "Apollo 11",
+        "Spoutnik 1",
+        "Voyager 1"
+      ],
+      "a": 0,
+      "id": "espace-college-14"
     }
   ]
 }

@@ -1,0 +1,428 @@
+{
+  "c1": [
+    {
+      "q": "Quel est le pluriel de « chat » ?",
+      "options": [
+        "Chats",
+        "Chates",
+        "Chatux"
+      ],
+      "a": 0,
+      "id": "francais-c1-1"
+    },
+    {
+      "q": "Comment dit-on « ماء » en français ?",
+      "options": [
+        "De l'eau",
+        "Du pain",
+        "Du lait"
+      ],
+      "a": 0,
+      "id": "francais-c1-2"
+    },
+    {
+      "q": "Quel est le contraire de « grand » ?",
+      "options": [
+        "Petit",
+        "Gros",
+        "Rapide"
+      ],
+      "a": 0,
+      "id": "francais-c1-3"
+    },
+    {
+      "q": "Comment appelle-t-on la maman du chat ?",
+      "options": [
+        "La chatte",
+        "La chienne",
+        "La vache"
+      ],
+      "a": 0,
+      "id": "francais-c1-4"
+    },
+    {
+      "q": "Complète : Le soleil ... le matin. (se lever)",
+      "options": [
+        "Se lève",
+        "Se couche",
+        "Se cache"
+      ],
+      "a": 0,
+      "id": "francais-c1-5"
+    },
+    {
+      "q": "Quel est le pluriel de « animal » ?",
+      "options": [
+        "Animaux",
+        "Animals",
+        "Animales"
+      ],
+      "a": 0,
+      "id": "francais-c1-6"
+    },
+    {
+      "q": "Quel mot rime avec « maison » ?",
+      "options": [
+        "Poisson",
+        "Table",
+        "Chaise"
+      ],
+      "a": 0,
+      "id": "francais-c1-7"
+    },
+    {
+      "q": "Comment dit-on « كتاب » en français ?",
+      "options": [
+        "Un livre",
+        "Un stylo",
+        "Une porte"
+      ],
+      "a": 0,
+      "id": "francais-c1-8"
+    },
+    {
+      "q": "Quel est le contraire de « rapide » ?",
+      "options": [
+        "Lent",
+        "Fort",
+        "Grand"
+      ],
+      "a": 0,
+      "id": "francais-c1-9"
+    },
+    {
+      "q": "Comment appelle-t-on le petit du chien ?",
+      "options": [
+        "Le chiot",
+        "Le poulain",
+        "L'agneau"
+      ],
+      "a": 0,
+      "id": "francais-c1-10"
+    },
+    {
+      "q": "Quel est le pluriel de « oiseau » ?",
+      "options": [
+        "Oiseaux",
+        "Oiseaus",
+        "Oisaux"
+      ],
+      "a": 0,
+      "id": "francais-c1-11"
+    },
+    {
+      "q": "Complète : Il fait ... aujourd'hui. (beau)",
+      "options": [
+        "Beau",
+        "Belle",
+        "Beaux"
+      ],
+      "a": 0,
+      "id": "francais-c1-12"
+    },
+    {
+      "q": "Quel mot désigne une personne qui enseigne ?",
+      "options": [
+        "Un enseignant",
+        "Un élève",
+        "Un docteur"
+      ],
+      "a": 0,
+      "id": "francais-c1-13"
+    },
+    {
+      "q": "Quel est le féminin de « garçon » ?",
+      "options": [
+        "Fille",
+        "Garçonne",
+        "Femme"
+      ],
+      "a": 0,
+      "id": "francais-c1-14"
+    }
+  ],
+  "c2": [
+    {
+      "q": "Quel est le féminin de « acteur » ?",
+      "options": [
+        "Actrice",
+        "Acteure",
+        "Actriste"
+      ],
+      "a": 0,
+      "id": "francais-c2-1"
+    },
+    {
+      "q": "Complète : Elle ... à l'école tous les jours.",
+      "options": [
+        "Va",
+        "Vais",
+        "Vont"
+      ],
+      "a": 0,
+      "id": "francais-c2-2"
+    },
+    {
+      "q": "Quel est le synonyme de « rapide » ?",
+      "options": [
+        "Vite",
+        "Lent",
+        "Fort"
+      ],
+      "a": 0,
+      "id": "francais-c2-3"
+    },
+    {
+      "q": "Complète : Nous ... à la piscine hier. (aller, passé composé)",
+      "options": [
+        "Sommes allés",
+        "Allons",
+        "Irons"
+      ],
+      "a": 0,
+      "id": "francais-c2-4"
+    },
+    {
+      "q": "Quel est le pluriel de « journal » ?",
+      "options": [
+        "Journaux",
+        "Journals",
+        "Journales"
+      ],
+      "a": 0,
+      "id": "francais-c2-5"
+    },
+    {
+      "q": "Quel est l'antonyme de « content » ?",
+      "options": [
+        "Triste",
+        "Joyeux",
+        "Heureux"
+      ],
+      "a": 0,
+      "id": "francais-c2-6"
+    },
+    {
+      "q": "Quel mot est un adjectif dans « une belle maison » ?",
+      "options": [
+        "Belle",
+        "Maison",
+        "Une"
+      ],
+      "a": 0,
+      "id": "francais-c2-7"
+    },
+    {
+      "q": "Complète : Elles ... leurs devoirs chaque soir. (faire)",
+      "options": [
+        "Font",
+        "Fais",
+        "Fait"
+      ],
+      "a": 0,
+      "id": "francais-c2-8"
+    },
+    {
+      "q": "Quel est le pluriel de « cheval » ?",
+      "options": [
+        "Chevaux",
+        "Chevals",
+        "Chevaus"
+      ],
+      "a": 0,
+      "id": "francais-c2-9"
+    },
+    {
+      "q": "Complète : Ils ... au parc chaque dimanche. (jouer)",
+      "options": [
+        "Jouent",
+        "Joue",
+        "Joues"
+      ],
+      "a": 0,
+      "id": "francais-c2-10"
+    },
+    {
+      "q": "Quel est le contraire de « facile » ?",
+      "options": [
+        "Difficile",
+        "Simple",
+        "Rapide"
+      ],
+      "a": 0,
+      "id": "francais-c2-11"
+    },
+    {
+      "q": "Quel est le sujet dans « Le chat dort sur le tapis » ?",
+      "options": [
+        "Le chat",
+        "Le tapis",
+        "Dort"
+      ],
+      "a": 0,
+      "id": "francais-c2-12"
+    },
+    {
+      "q": "Quel mot est un verbe dans « Elle chante une belle chanson » ?",
+      "options": [
+        "Chante",
+        "Belle",
+        "Chanson"
+      ],
+      "a": 0,
+      "id": "francais-c2-13"
+    },
+    {
+      "q": "Quel est le pluriel de « bijou » ?",
+      "options": [
+        "Bijoux",
+        "Bijous",
+        "Bijoutes"
+      ],
+      "a": 0,
+      "id": "francais-c2-14"
+    }
+  ],
+  "college": [
+    {
+      "q": "Quel est le synonyme de « joyeux » ?",
+      "options": [
+        "Heureux",
+        "Triste",
+        "Fatigué"
+      ],
+      "a": 0,
+      "id": "francais-college-1"
+    },
+    {
+      "q": "Quel temps voit-on dans « Il a mangé » ?",
+      "options": [
+        "Le passé composé",
+        "Le futur simple",
+        "Le présent"
+      ],
+      "a": 0,
+      "id": "francais-college-2"
+    },
+    {
+      "q": "Quel est le temps du verbe dans « Il mangera demain » ?",
+      "options": [
+        "Le futur simple",
+        "Le passé composé",
+        "L'imparfait"
+      ],
+      "a": 0,
+      "id": "francais-college-3"
+    },
+    {
+      "q": "Quelle figure de style compare deux éléments avec « comme » ?",
+      "options": [
+        "La comparaison",
+        "La métaphore",
+        "L'hyperbole"
+      ],
+      "a": 0,
+      "id": "francais-college-4"
+    },
+    {
+      "q": "Quel est le complément d'objet direct dans « Elle lit un livre » ?",
+      "options": [
+        "Un livre",
+        "Elle",
+        "Lit"
+      ],
+      "a": 0,
+      "id": "francais-college-5"
+    },
+    {
+      "q": "Quel est le rôle d'un adverbe dans une phrase ?",
+      "options": [
+        "Modifier un verbe, un adjectif ou un autre adverbe",
+        "Remplacer un nom",
+        "Relier deux phrases"
+      ],
+      "a": 0,
+      "id": "francais-college-6"
+    },
+    {
+      "q": "Quel est le contraire de « généreux » ?",
+      "options": [
+        "Avare",
+        "Gentil",
+        "Poli"
+      ],
+      "a": 0,
+      "id": "francais-college-7"
+    },
+    {
+      "q": "Quel mode verbal exprime un ordre, comme dans « Viens ici » ?",
+      "options": [
+        "L'impératif",
+        "L'indicatif",
+        "Le conditionnel"
+      ],
+      "a": 0,
+      "id": "francais-college-8"
+    },
+    {
+      "q": "Quel est le rôle d'un pronom relatif comme « qui » ou « que » ?",
+      "options": [
+        "Relier deux propositions",
+        "Remplacer un verbe",
+        "Indiquer un lieu"
+      ],
+      "a": 0,
+      "id": "francais-college-9"
+    },
+    {
+      "q": "Quel est le contraire de « courageux » ?",
+      "options": [
+        "Peureux",
+        "Fort",
+        "Rapide"
+      ],
+      "a": 0,
+      "id": "francais-college-10"
+    },
+    {
+      "q": "Quel temps exprime une action en train de se dérouler dans le passé, comme « il chantait » ?",
+      "options": [
+        "L'imparfait",
+        "Le passé simple",
+        "Le futur"
+      ],
+      "a": 0,
+      "id": "francais-college-11"
+    },
+    {
+      "q": "Quelle figure de style attribue des sentiments humains à un objet, comme « le vent chuchote » ?",
+      "options": [
+        "La personnification",
+        "La comparaison",
+        "La métaphore"
+      ],
+      "a": 0,
+      "id": "francais-college-12"
+    },
+    {
+      "q": "Quel est le complément circonstanciel de lieu dans « Il travaille à Alger » ?",
+      "options": [
+        "À Alger",
+        "Il",
+        "Travaille"
+      ],
+      "a": 0,
+      "id": "francais-college-13"
+    },
+    {
+      "q": "Quel mode exprime une hypothèse, comme dans « Je viendrais si j'avais le temps » ?",
+      "options": [
+        "Le conditionnel",
+        "L'indicatif",
+        "L'impératif"
+      ],
+      "a": 0,
+      "id": "francais-college-14"
+    }
+  ]
+}

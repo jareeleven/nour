@@ -3,6 +3,7 @@ import {
   Star, Gem, Trophy, Home, BookOpen, ArrowLeft, Sparkles,
   Lock, Check, X, ChevronRight, Users, MapPin, Volume2, Globe
 } from "lucide-react";
+import STORIES from "./stories/stories.json";
 
 /* ---------------------------------------------------------
    NOUR — L'Univers Éducatif Intelligent
@@ -53,194 +54,34 @@ const LEVELS = [
   { id: "college", label: { fr: "Collège", ar: "المتوسط", en: "Middle School" }, sub: { fr: "12-14 ans", ar: "12-14 سنة", en: "Ages 12-14" } },
 ];
 
-const KINGDOMS = [
-  {
-    id: "math", name: { fr: "Mathématiques", ar: "الرياضيات", en: "Mathematics" }, icon: "🧮", grad: ["#1976FF", "#00D4FF"],
-    questions: {
-      c1: [
-        { q: "Combien font 3 + 4 ?", options: ["6", "7", "8"], a: 1 },
-        { q: "Quel nombre vient après 9 ?", options: ["10", "11", "8"], a: 0 },
-      ],
-      c2: [
-        { q: "Combien font 7 × 6 ?", options: ["42", "36", "48"], a: 0 },
-        { q: "Quelle est la moitié de 84 ?", options: ["42", "44", "40"], a: 0 },
-      ],
-      college: [
-        { q: "Quel est le résultat de 15% de 200 ?", options: ["30", "20", "15"], a: 0 },
-        { q: "Si x + 5 = 12, que vaut x ?", options: ["7", "6", "17"], a: 0 },
-      ],
-    },
-  },
-  {
-    id: "sciences", name: { fr: "Sciences", ar: "العلوم", en: "Science" }, icon: "🔬", grad: ["#00D4FF", "#2ECC71"],
-    questions: {
-      c1: [
-        { q: "Combien de pattes a un chat ?", options: ["4", "2", "6"], a: 0 },
-        { q: "Quel astre nous donne la lumière du jour ?", options: ["Le Soleil", "La Lune", "Une étoile"], a: 0 },
-      ],
-      c2: [
-        { q: "Quel organe pompe le sang dans le corps ?", options: ["Le cœur", "Le foie", "Le poumon"], a: 0 },
-        { q: "Quel est l'état de l'eau à 0°C ?", options: ["Solide (glace)", "Liquide", "Gazeux"], a: 0 },
-      ],
-      college: [
-        { q: "Quel gaz les plantes absorbent-elles pour la photosynthèse ?", options: ["Le dioxyde de carbone", "L'oxygène", "L'azote"], a: 0 },
-        { q: "Combien d'os compte le corps humain adulte, environ ?", options: ["206", "150", "300"], a: 0 },
-      ],
-    },
-  },
-  {
-    id: "histoire", name: { fr: "Histoire d'Algérie", ar: "تاريخ الجزائر", en: "Algerian History" }, icon: "📜", grad: ["#FF8C42", "#FFD93D"],
-    questions: {
-      c1: [
-        { q: "Quelles sont les couleurs du drapeau algérien ?", options: ["Rouge, blanc et vert", "Bleu et blanc", "Noir et jaune"], a: 0 },
-        { q: "Quel jour fête-t-on l'indépendance de l'Algérie ?", options: ["Le 5 juillet", "Le 1er novembre", "Le 19 mars"], a: 0 },
-      ],
-      c2: [
-        { q: "Qui était l'Émir Abdelkader ?", options: ["Un résistant à la colonisation française", "Un roi numide", "Un explorateur"], a: 0 },
-        { q: "En quelle année a commencé la Révolution algérienne ?", options: ["1954", "1962", "1830"], a: 0 },
-      ],
-      college: [
-        { q: "Quel roi numide a unifié le royaume de Numidie ?", options: ["Massinissa", "Jugurtha", "Syphax"], a: 0 },
-        { q: "Que marque le 19 mars 1962 ?", options: ["Les accords d'Évian / le cessez-le-feu", "L'indépendance officielle", "Le début de la colonisation"], a: 0 },
-      ],
-    },
-  },
-  {
-    id: "geo", name: { fr: "Géographie & Wilayas", ar: "الجغرافيا والولايات", en: "Geography & Provinces" }, icon: "🌍", grad: ["#2ECC71", "#56CCF2"],
-    questions: {
-      c1: [
-        { q: "Quelle est la capitale de l'Algérie ?", options: ["Alger", "Oran", "Constantine"], a: 0 },
-        { q: "Comment s'appelle la deuxième plus grande ville d'Algérie, surnommée « El Bahia » ?", options: ["Oran", "Annaba", "Sétif"], a: 0 },
-        { q: "Dans quel continent se trouve l'Algérie ?", options: ["L'Afrique", "L'Asie", "L'Europe"], a: 0 },
-      ],
-      c2: [
-        { q: "Quel est le plus grand désert chaud du monde, dont une partie est en Algérie ?", options: ["Le Sahara", "Le Gobi", "Le Kalahari"], a: 0 },
-        { q: "Quelle wilaya abrite les célèbres ruines romaines de Timgad ?", options: ["Batna", "Tlemcen", "Béjaïa"], a: 0 },
-        { q: "Quelle mer borde le nord de l'Algérie ?", options: ["La Méditerranée", "La mer Rouge", "La mer Noire"], a: 0 },
-      ],
-      college: [
-        { q: "Quelle chaîne de montagnes traverse le nord de l'Algérie ?", options: ["L'Atlas", "L'Himalaya", "Les Alpes"], a: 0 },
-        { q: "Quelle wilaya du grand Sud est connue pour le plateau de l'Assekrem ?", options: ["Tamanrasset", "Ouargla", "Adrar"], a: 0 },
-        { q: "Quel est le pays le plus vaste d'Afrique par sa superficie ?", options: ["L'Algérie", "L'Égypte", "Le Nigeria"], a: 0 },
-      ],
-    },
-  },
-  {
-    id: "islam", name: { fr: "Éducation Islamique", ar: "التربية الإسلامية", en: "Islamic Education" }, icon: "🕌", grad: ["#2ECC71", "#1976FF"],
-    questions: {
-      c1: [
-        { q: "Combien de prières fait-on chaque jour en Islam ?", options: ["5", "3", "7"], a: 0 },
-        { q: "Quel est le mois du jeûne dans l'Islam ?", options: ["Ramadan", "Chaabane", "Chawwal"], a: 0 },
-      ],
-      c2: [
-        { q: "Quel est le premier pilier de l'Islam ?", options: ["La Chahada (attestation de foi)", "La prière", "Le jeûne"], a: 0 },
-        { q: "Vers quelle ville se tourne-t-on pour la prière ?", options: ["La Mecque", "Médine", "Jérusalem"], a: 0 },
-      ],
-      college: [
-        { q: "Combien de piliers compte l'Islam ?", options: ["5", "4", "6"], a: 0 },
-        { q: "Comment appelle-t-on le pèlerinage à la Mecque ?", options: ["Le Hajj", "L'Omra seulement", "Le Ramadan"], a: 0 },
-      ],
-    },
-  },
-  {
-    id: "arabe", name: { fr: "Langue Arabe", ar: "اللغة العربية", en: "Arabic Language" }, icon: "📖", grad: ["#FF6B6B", "#FF8C42"],
-    questions: {
-      c1: [
-        { q: "Combien de lettres compte l'alphabet arabe ?", options: ["28", "26", "30"], a: 0 },
-        { q: "Comment dit-on « livre » en arabe ?", options: ["كتاب", "قلم", "باب"], a: 0 },
-      ],
-      c2: [
-        { q: "Quel est le pluriel de « ولد » (garçon) ?", options: ["أولاد", "بنات", "رجال"], a: 0 },
-        { q: "Complète : السماء ... (Le ciel est ...)", options: ["زرقاء", "أحمر", "أخضر"], a: 0 },
-      ],
-      college: [
-        { q: "Quelle est la nature du mot « يكتب » (il écrit) ?", options: ["Un verbe au présent", "Un nom", "Un adjectif"], a: 0 },
-        { q: "Quel est l'antonyme de « كبير » (grand) ?", options: ["صغير", "طويل", "جميل"], a: 0 },
-      ],
-    },
-  },
-  {
-    id: "francais", name: { fr: "Langue Française", ar: "اللغة الفرنسية", en: "French Language" }, icon: "📘", grad: ["#1976FF", "#FF6B6B"],
-    questions: {
-      c1: [
-        { q: "Quel est le pluriel de « chat » ?", options: ["Chats", "Chates", "Chatux"], a: 0 },
-        { q: "Comment dit-on « ماء » en français ?", options: ["De l'eau", "Du pain", "Du lait"], a: 0 },
-      ],
-      c2: [
-        { q: "Quel est le féminin de « acteur » ?", options: ["Actrice", "Acteure", "Actriste"], a: 0 },
-        { q: "Complète : Elle ... à l'école tous les jours.", options: ["Va", "Vais", "Vont"], a: 0 },
-      ],
-      college: [
-        { q: "Quel est le synonyme de « joyeux » ?", options: ["Heureux", "Triste", "Fatigué"], a: 0 },
-        { q: "Quel temps voit-on dans « Il a mangé » ?", options: ["Le passé composé", "Le futur simple", "Le présent"], a: 0 },
-      ],
-    },
-  },
-  {
-    id: "nature", name: { fr: "Nature", ar: "الطبيعة", en: "Nature" }, icon: "🌳", grad: ["#2ECC71", "#FFD93D"],
-    questions: {
-      c1: [
-        { q: "Que produisent les abeilles ?", options: ["Du miel", "Du lait", "Du sucre"], a: 0 },
-        { q: "Quel animal est surnommé le roi de la savane ?", options: ["Le lion", "Le tigre", "L'éléphant"], a: 0 },
-      ],
-      c2: [
-        { q: "Combien de pattes a une araignée ?", options: ["8", "6", "10"], a: 0 },
-        { q: "Quel arbre est typique des oasis algériennes ?", options: ["Le palmier dattier", "Le sapin", "Le bouleau"], a: 0 },
-      ],
-      college: [
-        { q: "Quel phénomène explique la formation de la pluie ?", options: ["Le cycle de l'eau", "La photosynthèse", "La gravité seule"], a: 0 },
-        { q: "Quel animal du Sahara a de grandes oreilles pour évacuer la chaleur ?", options: ["Le fennec", "Le chameau", "Le scorpion"], a: 0 },
-      ],
-    },
-  },
-  {
-    id: "espace", name: { fr: "Espace", ar: "الفضاء", en: "Space" }, icon: "🚀", grad: ["#0047AB", "#56CCF2"],
-    questions: {
-      c1: [
-        { q: "Quelle est la planète la plus proche du Soleil ?", options: ["Mercure", "Vénus", "Mars"], a: 0 },
-        { q: "Combien y a-t-il de planètes dans le système solaire ?", options: ["8", "9", "7"], a: 0 },
-      ],
-      c2: [
-        { q: "Comment s'appelle notre galaxie ?", options: ["La Voie lactée", "Andromède", "Orion"], a: 0 },
-        { q: "Quelle planète est surnommée « la planète rouge » ?", options: ["Mars", "Jupiter", "Vénus"], a: 0 },
-      ],
-      college: [
-        { q: "Quelle est l'étoile la plus proche de la Terre ?", options: ["Le Soleil", "Proxima Centauri", "Sirius"], a: 0 },
-        { q: "Combien de temps la lumière du Soleil met-elle à atteindre la Terre ?", options: ["Environ 8 minutes", "Environ 8 secondes", "Environ 8 heures"], a: 0 },
-      ],
-    },
-  },
-  {
-    id: "culture", name: { fr: "Culture Générale", ar: "الثقافة العامة", en: "General Knowledge" }, icon: "🌐", grad: ["#00D4FF", "#FF8C42"],
-    questions: {
-      c1: [
-        { q: "Quel pays a pour capitale Paris ?", options: ["La France", "L'Espagne", "L'Italie"], a: 0 },
-        { q: "Quel pays a pour capitale Le Caire ?", options: ["L'Égypte", "La Tunisie", "Le Maroc"], a: 0 },
-      ],
-      c2: [
-        { q: "Quelle est la capitale du Maroc ?", options: ["Rabat", "Casablanca", "Marrakech"], a: 0 },
-        { q: "Quelle est la capitale de la Tunisie ?", options: ["Tunis", "Sfax", "Sousse"], a: 0 },
-      ],
-      college: [
-        { q: "Quelle est la capitale de la Turquie ?", options: ["Ankara", "Istanbul", "Izmir"], a: 0 },
-        { q: "Quelle organisation continentale l'Algérie a-t-elle rejointe dès 1963 ?", options: ["L'Union Africaine (ex-OUA)", "L'Union Européenne", "L'ASEAN"], a: 0 },
-      ],
-    },
-  },
+const KINGDOM_META = [
+  { id: "math", name: { fr: "Mathématiques", ar: "الرياضيات", en: "Mathematics" }, icon: "🧮", grad: ["#1976FF", "#00D4FF"] },
+  { id: "sciences", name: { fr: "Sciences", ar: "العلوم", en: "Science" }, icon: "🔬", grad: ["#00D4FF", "#2ECC71"] },
+  { id: "histoire", name: { fr: "Histoire d'Algérie", ar: "تاريخ الجزائر", en: "Algerian History" }, icon: "📜", grad: ["#FF8C42", "#FFD93D"] },
+  { id: "geo", name: { fr: "Géographie & Wilayas", ar: "الجغرافيا والولايات", en: "Geography & Provinces" }, icon: "🌍", grad: ["#2ECC71", "#56CCF2"] },
+  { id: "islam", name: { fr: "Éducation Islamique", ar: "التربية الإسلامية", en: "Islamic Education" }, icon: "🕌", grad: ["#2ECC71", "#1976FF"] },
+  { id: "arabe", name: { fr: "Langue Arabe", ar: "اللغة العربية", en: "Arabic Language" }, icon: "📖", grad: ["#FF6B6B", "#FF8C42"] },
+  { id: "francais", name: { fr: "Langue Française", ar: "اللغة الفرنسية", en: "French Language" }, icon: "📘", grad: ["#1976FF", "#FF6B6B"] },
+  { id: "nature", name: { fr: "Nature", ar: "الطبيعة", en: "Nature" }, icon: "🌳", grad: ["#2ECC71", "#FFD93D"] },
+  { id: "espace", name: { fr: "Espace", ar: "الفضاء", en: "Space" }, icon: "🚀", grad: ["#0047AB", "#56CCF2"] },
+  { id: "culture", name: { fr: "Culture Générale", ar: "الثقافة العامة", en: "General Knowledge" }, icon: "🌐", grad: ["#00D4FF", "#FF8C42"] },
 ];
 
-const STORIES = [
-  { id: "fennec-puits", icon: "🦊", title: "Le Petit Fennec et le Puits du Désert",
-    text: "Dans les dunes dorées du Sahara, un jeune fennec trouva un puits presque à sec. Plutôt que de garder l'eau pour lui seul, il appela les autres animaux de l'oasis à venir partager. « L'eau, comme le savoir, grandit quand on la partage », lui avait appris sa mère. Ce jour-là, la caravane d'un vieux chamelier passa par là, épuisée par la chaleur. Le fennec les guida vers le puits sans hésiter. Le chamelier, reconnaissant, lui offrit une datte et un sourire. Depuis, on raconte que les fennecs généreux ne manquent jamais d'amis dans le désert." },
-  { id: "yasmine-aid", icon: "🌙", title: "Yasmine et le Jour de l'Aïd",
-    text: "La veille de l'Aïd, Yasmine aidait sa grand-mère à préparer des gâteaux au miel et aux amandes. « Pourquoi en faire autant ? » demanda-t-elle. Sa grand-mère sourit : « Une part pour nous, une part pour la famille, et une part pour ceux qui ont moins que nous. » Le lendemain, Yasmine porta elle-même un plateau chez une voisine âgée qui vivait seule. En voyant le sourire de la vieille dame, Yasmine comprit que la vraie joie de l'Aïd n'était pas dans les gâteaux, mais dans les cœurs que l'on réchauffe." },
-  { id: "olivier-kabylie", icon: "🫒", title: "La Légende de l'Olivier de Kabylie",
-    text: "Sur une colline de Kabylie poussait un olivier planté par un grand-père pour son petit-fils, Mounir. « Il ne donnera pas de fruits avant des années », grommela Mounir, impatient. « La patience est aussi une récolte », répondit le grand-père. Chaque année, Mounir arrosait l'arbre sans faute. Le jour où l'olivier donna enfin ses premières olives, Mounir comprit que certaines des plus belles choses de la vie demandent du temps, du soin, et le respect de ceux qui nous ont montré le chemin." },
-  { id: "amine-vendredi", icon: "🕌", title: "Amine et la Prière du Vendredi",
-    text: "Chaque vendredi, Amine accompagnait son père à la mosquée du quartier. Il aimait s'asseoir près de lui, écouter le silence avant la prière, et saluer les voisins qu'il connaissait depuis toujours. Un jour, il demanda à son père pourquoi tant de gens se rassemblaient au même endroit. « Pour se souvenir, ensemble, que nous faisons tous partie d'une même communauté », dit son père. Amine repartit ce jour-là un peu plus grand, fier de faire partie de quelque chose de plus vaste que lui." },
-  { id: "marche-casbah", icon: "🏺", title: "Le Marché de la Casbah",
-    text: "Au marché de la Casbah, le jeune Karim aidait son oncle épicier. Un client lui tendit un billet et repartit vite sans attendre sa monnaie. Karim aurait pu la garder, mais il courut dans la ruelle pour la lui rendre. « La confiance vaut plus que quelques pièces », lui avait toujours dit son oncle. Le client, touché, revint chaque semaine acheter chez eux, et raconta à tout le quartier l'honnêteté du jeune Karim." },
-];
+// Question banks live in ./content/<kingdom-id>.json (one file per kingdom,
+// each with a c1 / c2 / college array). This is the same JSON consumed by
+// scripts/seed_firestore.js, so growing the bank in content/ automatically
+// flows into this app after `python3 scripts/generate_content.py` is re-run.
+const contentModules = import.meta.glob("./content/*.json", { eager: true });
+const questionsByKingdom = {};
+for (const path in contentModules) {
+  const id = path.split("/").pop().replace(".json", "");
+  questionsByKingdom[id] = contentModules[path].default || contentModules[path];
+}
+
+const KINGDOMS = KINGDOM_META.map((meta) => ({
+  ...meta,
+  questions: questionsByKingdom[meta.id] || { c1: [], c2: [], college: [] },
+}));
 
 const T = {
   fr: {

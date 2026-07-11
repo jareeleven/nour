@@ -16,11 +16,15 @@ nour-repo/
 │                             à reproduire sur mobile (Flutter).
 ├── content/                 Banque de questions, par royaume, par cycle
 │                             (c1 = 6-8 ans, c2 = 9-11 ans, college = 12-14 ans).
-│                             240 questions au lancement de ce repo — voir
-│                             "Faire grandir le contenu" ci-dessous.
+│                             420 questions (10 royaumes × 3 cycles × 14) — voir
+│                             "Faire grandir le contenu" ci-dessous. Une copie
+│                             identique vit dans apps/web-prototype/src/content/
+│                             (générée automatiquement, voir plus bas).
 ├── stories/                 Histoires courtes à valeur éducative
 │                             (sagesse, solidarité, courage, respect, valeurs
-│                             islamiques générales). 15 histoires pilotes.
+│                             islamiques générales). 25 histoires pilotes.
+│                             Copie synchronisée dans
+│                             apps/web-prototype/src/stories/.
 ├── functions/                Cloud Functions Firebase (calcul du score et
 │                             des récompenses côté serveur — jamais côté client,
 │                             pour éviter la triche).
@@ -42,10 +46,13 @@ nour-repo/
   passeport, histoires, espace parent), interface 100% bascule AR/FR/EN
   avec RTL en arabe, et narration audio de la mascotte via la synthèse
   vocale du navigateur, qui change de langue automatiquement.
-- **La banque de contenu** (`content/`, `stories/`) : 240 questions
-  vérifiables (10 royaumes × 3 cycles × 8 questions), 15 histoires
+- **La banque de contenu** (`content/`, `stories/`) : 420 questions
+  vérifiables (10 royaumes × 3 cycles × 14 questions), 25 histoires
   originales. C'est un socle solide, pas encore "des milliers" — voir plus
-  bas comment l'étendre correctement.
+  bas comment l'étendre correctement. Le prototype web charge ce contenu
+  dynamiquement (`import.meta.glob`) depuis `apps/web-prototype/src/content/`
+  — il n'est plus codé en dur dans le composant, donc régénérer `content/`
+  (via le script Python) met l'app à jour automatiquement.
 - **Le schéma Firestore + les règles de sécurité** : structure prête à
   recevoir ce contenu et à protéger les profils enfants.
 - **Les Cloud Functions** : le calcul du score/XP se fait côté serveur

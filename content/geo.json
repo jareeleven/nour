@@ -79,6 +79,66 @@
       ],
       "a": 0,
       "id": "geo-c1-8"
+    },
+    {
+      "q": "Quel climat domine les côtes algériennes ?",
+      "options": [
+        "Le climat méditerranéen",
+        "Le climat polaire",
+        "Le climat tropical humide"
+      ],
+      "a": 0,
+      "id": "geo-c1-9"
+    },
+    {
+      "q": "Quelle grande ville portuaire se trouve à l'est de l'Algérie ?",
+      "options": [
+        "Annaba",
+        "Tamanrasset",
+        "Djelfa"
+      ],
+      "a": 0,
+      "id": "geo-c1-10"
+    },
+    {
+      "q": "Quel type de paysage domine dans le sud de l'Algérie ?",
+      "options": [
+        "Le désert",
+        "La forêt tropicale",
+        "La banquise"
+      ],
+      "a": 0,
+      "id": "geo-c1-11"
+    },
+    {
+      "q": "Quelle ville est surnommée « la porte du désert » ?",
+      "options": [
+        "Laghouat",
+        "Sétif",
+        "Béjaïa"
+      ],
+      "a": 0,
+      "id": "geo-c1-12"
+    },
+    {
+      "q": "Quel type d'habitat traditionnel trouve-t-on dans le M'Zab, à Ghardaïa ?",
+      "options": [
+        "Les ksour",
+        "Les gratte-ciel",
+        "Les igloos"
+      ],
+      "a": 0,
+      "id": "geo-c1-13"
+    },
+    {
+      "q": "Quelle wilaya est connue pour ses plages près d'Alger ?",
+      "options": [
+        "Tipaza",
+        "Tamanrasset",
+        "Adrar"
+      ],
+      "a": 0,
+      "id": "geo-c1-14"
     }
   ],
   "c2": [
@@ -161,6 +221,66 @@
       ],
       "a": 0,
       "id": "geo-c2-8"
+    },
+    {
+      "q": "Quelle chaîne montagneuse sépare le Tell du Sahara ?",
+      "options": [
+        "L'Atlas saharien",
+        "Les Alpes",
+        "L'Himalaya"
+      ],
+      "a": 0,
+      "id": "geo-c2-9"
+    },
+    {
+      "q": "Quel est le nom du plus grand lac salé (chott) d'Algérie ?",
+      "options": [
+        "Chott Melghir",
+        "Lac Léman",
+        "Lac Titicaca"
+      ],
+      "a": 0,
+      "id": "geo-c2-10"
+    },
+    {
+      "q": "Quelle wilaya est célèbre pour ses vestiges romains de Djemila ?",
+      "options": [
+        "Sétif",
+        "Tlemcen",
+        "Mostaganem"
+      ],
+      "a": 0,
+      "id": "geo-c2-11"
+    },
+    {
+      "q": "Quelle ressource est fortement exportée par l'Algérie, extraite dans le désert ?",
+      "options": [
+        "Le pétrole et le gaz",
+        "Le café",
+        "Le cacao"
+      ],
+      "a": 0,
+      "id": "geo-c2-12"
+    },
+    {
+      "q": "Quelle ville est un grand centre universitaire de l'est algérien ?",
+      "options": [
+        "Constantine",
+        "Tindouf",
+        "Béchar"
+      ],
+      "a": 0,
+      "id": "geo-c2-13"
+    },
+    {
+      "q": "Quelle région est célèbre pour ses bijoux traditionnels en argent ?",
+      "options": [
+        "La Kabylie",
+        "Le Hoggar",
+        "L'Oranie"
+      ],
+      "a": 0,
+      "id": "geo-c2-14"
     }
   ],
   "college": [
@@ -243,6 +363,66 @@
       ],
       "a": 0,
       "id": "geo-college-8"
+    },
+    {
+      "q": "Quelle est la superficie approximative de l'Algérie en km² ?",
+      "options": [
+        "Environ 2,4 millions",
+        "Environ 500 000",
+        "Environ 10 millions"
+      ],
+      "a": 0,
+      "id": "geo-college-9"
+    },
+    {
+      "q": "Quel type de climat domine le Grand Sud algérien ?",
+      "options": [
+        "Désertique",
+        "Océanique",
+        "Équatorial"
+      ],
+      "a": 0,
+      "id": "geo-college-10"
+    },
+    {
+      "q": "Quel phénomène explique la formation des dunes dans le Sahara ?",
+      "options": [
+        "Le vent",
+        "Les volcans",
+        "Les tremblements de terre"
+      ],
+      "a": 0,
+      "id": "geo-college-11"
+    },
+    {
+      "q": "Quelle est la principale ressource énergétique exploitée à Hassi Messaoud ?",
+      "options": [
+        "Le pétrole",
+        "Le charbon",
+        "L'énergie solaire uniquement"
+      ],
+      "a": 0,
+      "id": "geo-college-12"
+    },
+    {
+      "q": "Quel massif montagneux de l'est algérien est connu pour ses gorges ?",
+      "options": [
+        "Les Aurès",
+        "Le Hoggar",
+        "Le Tassili"
+      ],
+      "a": 0,
+      "id": "geo-college-13"
+    },
+    {
+      "q": "Quel site algérien classé à l'UNESCO est célèbre pour ses peintures rupestres préhistoriques ?",
+      "options": [
+        "Le Tassili n'Ajjer",
+        "La Casbah d'Alger",
+        "Timgad"
+      ],
+      "a": 0,
+      "id": "geo-college-14"
     }
   ]
 }

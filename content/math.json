@@ -79,6 +79,66 @@
       ],
       "a": 0,
       "id": "math-c1-8"
+    },
+    {
+      "q": "Combien font 6 + 6 ?",
+      "options": [
+        "12",
+        "11",
+        "13"
+      ],
+      "a": 0,
+      "id": "math-c1-9"
+    },
+    {
+      "q": "Quel est le double de 4 ?",
+      "options": [
+        "8",
+        "6",
+        "9"
+      ],
+      "a": 0,
+      "id": "math-c1-10"
+    },
+    {
+      "q": "Combien font 10 - 4 ?",
+      "options": [
+        "6",
+        "5",
+        "7"
+      ],
+      "a": 0,
+      "id": "math-c1-11"
+    },
+    {
+      "q": "Combien de côtés a un triangle ?",
+      "options": [
+        "3",
+        "4",
+        "2"
+      ],
+      "a": 0,
+      "id": "math-c1-12"
+    },
+    {
+      "q": "Quel nombre est entre 7 et 9 ?",
+      "options": [
+        "8",
+        "10",
+        "6"
+      ],
+      "a": 0,
+      "id": "math-c1-13"
+    },
+    {
+      "q": "Combien font 3 × 3 ?",
+      "options": [
+        "9",
+        "6",
+        "12"
+      ],
+      "a": 0,
+      "id": "math-c1-14"
     }
   ],
   "c2": [
@@ -161,6 +221,66 @@
       ],
       "a": 0,
       "id": "math-c2-8"
+    },
+    {
+      "q": "Combien font 12 × 5 ?",
+      "options": [
+        "60",
+        "55",
+        "65"
+      ],
+      "a": 0,
+      "id": "math-c2-9"
+    },
+    {
+      "q": "Quel est le quart de 40 ?",
+      "options": [
+        "10",
+        "20",
+        "8"
+      ],
+      "a": 0,
+      "id": "math-c2-10"
+    },
+    {
+      "q": "Combien font 100 - 37 ?",
+      "options": [
+        "63",
+        "73",
+        "53"
+      ],
+      "a": 0,
+      "id": "math-c2-11"
+    },
+    {
+      "q": "Quel est le périmètre d'un rectangle de 5 cm sur 3 cm ?",
+      "options": [
+        "16 cm",
+        "15 cm",
+        "8 cm"
+      ],
+      "a": 0,
+      "id": "math-c2-12"
+    },
+    {
+      "q": "Combien font 9 × 9 ?",
+      "options": [
+        "81",
+        "72",
+        "90"
+      ],
+      "a": 0,
+      "id": "math-c2-13"
+    },
+    {
+      "q": "Quel est le double de 56 ?",
+      "options": [
+        "112",
+        "106",
+        "122"
+      ],
+      "a": 0,
+      "id": "math-c2-14"
     }
   ],
   "college": [
@@ -243,6 +363,66 @@
       ],
       "a": 0,
       "id": "math-college-8"
+    },
+    {
+      "q": "Quel est le résultat de 3² + 4² ?",
+      "options": [
+        "25",
+        "12",
+        "49"
+      ],
+      "a": 0,
+      "id": "math-college-9"
+    },
+    {
+      "q": "Si y = 2x et x = 5, que vaut y ?",
+      "options": [
+        "10",
+        "7",
+        "15"
+      ],
+      "a": 0,
+      "id": "math-college-10"
+    },
+    {
+      "q": "Quelle est l'aire d'un carré de côté 7 cm ?",
+      "options": [
+        "49 cm²",
+        "28 cm²",
+        "14 cm²"
+      ],
+      "a": 0,
+      "id": "math-college-11"
+    },
+    {
+      "q": "Combien font -8 + 15 ?",
+      "options": [
+        "7",
+        "-7",
+        "23"
+      ],
+      "a": 0,
+      "id": "math-college-12"
+    },
+    {
+      "q": "Quel est 20% de 150 ?",
+      "options": [
+        "30",
+        "15",
+        "35"
+      ],
+      "a": 0,
+      "id": "math-college-13"
+    },
+    {
+      "q": "Quelle est la valeur de π arrondie à 2 décimales ?",
+      "options": [
+        "3,14",
+        "3,41",
+        "4,13"
+      ],
+      "a": 0,
+      "id": "math-college-14"
     }
   ]
 }

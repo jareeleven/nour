@@ -1,8 +1,11 @@
 # -*- coding: utf-8 -*-
+# Second wave of content: ~14 questions per kingdom per level (was 8).
 import json, os
 
 OUT = "/home/claude/nour-repo/content"
+OUT_APP = "/home/claude/nour-repo/apps/web-prototype/src/content"
 os.makedirs(OUT, exist_ok=True)
+os.makedirs(OUT_APP, exist_ok=True)
 
 def Q(q, options, a):
     return {"q": q, "options": options, "a": a}
@@ -19,6 +22,12 @@ KINGDOMS["math"] = {
         Q("Combien de coins a un carré ?", ["4", "3", "5"], 0),
         Q("Quel nombre vient avant 15 ?", ["14", "16", "13"], 0),
         Q("Combien font 2 + 2 + 2 ?", ["6", "4", "8"], 0),
+        Q("Combien font 6 + 6 ?", ["12", "11", "13"], 0),
+        Q("Quel est le double de 4 ?", ["8", "6", "9"], 0),
+        Q("Combien font 10 - 4 ?", ["6", "5", "7"], 0),
+        Q("Combien de côtés a un triangle ?", ["3", "4", "2"], 0),
+        Q("Quel nombre est entre 7 et 9 ?", ["8", "10", "6"], 0),
+        Q("Combien font 3 × 3 ?", ["9", "6", "12"], 0),
     ],
     "c2": [
         Q("Combien font 7 × 6 ?", ["42", "36", "48"], 0),
@@ -29,6 +38,12 @@ KINGDOMS["math"] = {
         Q("Quel est le tiers de 90 ?", ["30", "45", "20"], 0),
         Q("Combien de côtés a un hexagone ?", ["6", "5", "7"], 0),
         Q("Combien font 15 × 4 ?", ["60", "45", "50"], 0),
+        Q("Combien font 12 × 5 ?", ["60", "55", "65"], 0),
+        Q("Quel est le quart de 40 ?", ["10", "20", "8"], 0),
+        Q("Combien font 100 - 37 ?", ["63", "73", "53"], 0),
+        Q("Quel est le périmètre d'un rectangle de 5 cm sur 3 cm ?", ["16 cm", "15 cm", "8 cm"], 0),
+        Q("Combien font 9 × 9 ?", ["81", "72", "90"], 0),
+        Q("Quel est le double de 56 ?", ["112", "106", "122"], 0),
     ],
     "college": [
         Q("Quel est le résultat de 15% de 200 ?", ["30", "20", "15"], 0),
@@ -39,6 +54,12 @@ KINGDOMS["math"] = {
         Q("Si 3x = 21, que vaut x ?", ["7", "6", "8"], 0),
         Q("Quel est le résultat de 2³ ?", ["8", "6", "9"], 0),
         Q("Quelle fraction est équivalente à 1/2 ?", ["2/4", "1/3", "3/5"], 0),
+        Q("Quel est le résultat de 3² + 4² ?", ["25", "12", "49"], 0),
+        Q("Si y = 2x et x = 5, que vaut y ?", ["10", "7", "15"], 0),
+        Q("Quelle est l'aire d'un carré de côté 7 cm ?", ["49 cm²", "28 cm²", "14 cm²"], 0),
+        Q("Combien font -8 + 15 ?", ["7", "-7", "23"], 0),
+        Q("Quel est 20% de 150 ?", ["30", "15", "35"], 0),
+        Q("Quelle est la valeur de π arrondie à 2 décimales ?", ["3,14", "3,41", "4,13"], 0),
     ],
 }
 
@@ -52,6 +73,12 @@ KINGDOMS["sciences"] = {
         Q("Comment appelle-t-on le petit du chat ?", ["Le chaton", "Le poussin", "Le veau"], 0),
         Q("Quelle saison vient après l'hiver ?", ["Le printemps", "L'été", "L'automne"], 0),
         Q("Combien de repas équilibrés faut-il environ par jour ?", ["3", "1", "6"], 0),
+        Q("Quel est l'organe qui nous permet de voir ?", ["Les yeux", "Les oreilles", "Le nez"], 0),
+        Q("Quel est l'organe qui nous permet d'entendre ?", ["Les oreilles", "Les yeux", "La bouche"], 0),
+        Q("Quel liquide essentiel à la vie buvons-nous chaque jour ?", ["L'eau", "Le sable", "L'huile"], 0),
+        Q("Quel animal pond des œufs parmi ceux-ci ?", ["La poule", "Le chat", "Le chien"], 0),
+        Q("Quelle partie du corps utilisons-nous pour marcher ?", ["Les jambes", "Les bras", "Les oreilles"], 0),
+        Q("Quel est le contraire de « chaud » ?", ["Froid", "Mouillé", "Dur"], 0),
     ],
     "c2": [
         Q("Quel organe pompe le sang dans le corps ?", ["Le cœur", "Le foie", "Le poumon"], 0),
@@ -62,6 +89,12 @@ KINGDOMS["sciences"] = {
         Q("Quel est l'état de l'eau à 100°C ?", ["Gazeux (vapeur)", "Solide", "Liquide"], 0),
         Q("Quel muscle fait battre le cœur ?", ["Le muscle cardiaque", "Le biceps", "Le mollet"], 0),
         Q("Qu'est-ce que la digestion ?", ["Transformer les aliments en énergie", "Faire circuler le sang", "Faire respirer"], 0),
+        Q("Quel est le rôle du cerveau ?", ["Contrôler le corps et penser", "Digérer les aliments", "Filtrer le sang"], 0),
+        Q("Quel gaz respirons-nous pour vivre ?", ["L'oxygène", "Le dioxyde de carbone", "L'azote seul"], 0),
+        Q("Comment appelle-t-on l'étude des êtres vivants ?", ["La biologie", "La géologie", "La chimie"], 0),
+        Q("Quel est le rôle de la peau ?", ["Protéger le corps", "Digérer", "Voir"], 0),
+        Q("Quel sens nous permet de sentir les odeurs ?", ["L'odorat", "La vue", "Le toucher"], 0),
+        Q("Quel organe produit l'insuline dans le corps ?", ["Le pancréas", "Le cœur", "Le poumon"], 0),
     ],
     "college": [
         Q("Quel gaz les plantes absorbent-elles pour la photosynthèse ?", ["Le dioxyde de carbone", "L'oxygène", "L'azote"], 0),
@@ -72,6 +105,12 @@ KINGDOMS["sciences"] = {
         Q("Quelle partie de la cellule contient l'ADN ?", ["Le noyau", "La membrane", "Le cytoplasme"], 0),
         Q("Quel est le gaz le plus abondant dans l'air que nous respirons ?", ["L'azote", "L'oxygène", "Le dioxyde de carbone"], 0),
         Q("Quelle énergie provient du Soleil et est captée par les panneaux solaires ?", ["L'énergie solaire", "L'énergie éolienne", "L'énergie hydraulique"], 0),
+        Q("Quel est le nom du processus de division cellulaire ?", ["La mitose", "La photosynthèse", "L'évaporation"], 0),
+        Q("Quelle force attire les objets vers le sol ?", ["La gravité", "Le magnétisme", "La friction"], 0),
+        Q("Quel est le symbole chimique de l'eau ?", ["H2O", "CO2", "O2"], 0),
+        Q("Quelle unité de température est la plus utilisée en Algérie ?", ["Le degré Celsius", "Le Fahrenheit", "Le Kelvin"], 0),
+        Q("Combien de fois environ le cœur bat-il par jour ?", ["Environ 100 000 fois", "Environ 1 000 fois", "Environ 1 million de fois"], 0),
+        Q("Quel est le nom du gaz que l'on expire principalement ?", ["Le dioxyde de carbone", "L'oxygène", "L'hydrogène"], 0),
     ],
 }
 
@@ -85,6 +124,12 @@ KINGDOMS["histoire"] = {
         Q("Comment appelle-t-on les combattants de la guerre de libération ?", ["Les moudjahidine", "Les colons", "Les explorateurs"], 0),
         Q("Quelle ville est surnommée « la ville des Ziban » ?", ["Biskra", "Tlemcen", "Skikda"], 0),
         Q("Quel monument à Alger rend hommage aux martyrs de la révolution ?", ["Le Maqam Echahid", "La Tour Eiffel", "Le Colisée"], 0),
+        Q("Quel est le nom du chant patriotique algérien joué lors des grandes occasions ?", ["Kassaman", "La Marseillaise", "Nashid"], 0),
+        Q("Quelle ville est connue pour ses traditions artisanales (poterie, tapis) ?", ["Tlemcen", "Oran", "Annaba"], 0),
+        Q("Comment appelle-t-on la fête nationale du 5 juillet ?", ["La fête de l'indépendance", "L'Aïd", "Le nouvel an"], 0),
+        Q("Quel monument historique de Constantine relie les rochers de la ville ?", ["Les ponts suspendus", "La Tour Eiffel", "Le Colisée"], 0),
+        Q("Quel peuple ancien est à l'origine des premiers habitants de l'Algérie ?", ["Les Berbères (Amazighs)", "Les Vikings", "Les Aztèques"], 0),
+        Q("Quelle langue berbère est reconnue langue nationale en Algérie ?", ["Le tamazight", "Le swahili", "Le turc"], 0),
     ],
     "c2": [
         Q("Qui était l'Émir Abdelkader ?", ["Un résistant à la colonisation française", "Un roi numide", "Un explorateur"], 0),
@@ -95,6 +140,12 @@ KINGDOMS["histoire"] = {
         Q("Quelle bataille de 1957 s'est déroulée dans la capitale ?", ["La Bataille d'Alger", "La Bataille de Verdun", "La Bataille des Pyramides"], 0),
         Q("Quel roi berbère est connu pour sa résistance aux Romains ?", ["Jugurtha", "Massinissa", "Hannibal"], 0),
         Q("Quel corsaire ottoman célèbre a gouverné Alger au 16e siècle ?", ["Khair ad-Din Barberousse", "Napoléon", "Jules César"], 0),
+        Q("Comment appelle-t-on la période de domination ottomane à Alger ?", ["La régence d'Alger", "Le protectorat", "La colonie"], 0),
+        Q("Quelle figure féminine algérienne est connue pour sa résistance pendant la guerre de libération ?", ["Djamila Bouhired", "Cléopâtre", "Jeanne d'Arc"], 0),
+        Q("Que marque le 1er novembre 1954 ?", ["Le déclenchement de l'insurrection armée", "La signature d'un traité", "Une élection"], 0),
+        Q("Quelle ville a été le théâtre d'une bataille urbaine majeure en 1957 ?", ["Alger", "Oran", "Ghardaïa"], 0),
+        Q("Qui est devenu le premier président de l'Algérie indépendante ?", ["Ahmed Ben Bella", "Houari Boumédiène", "Chadli Bendjedid"], 0),
+        Q("Quelle région a vu naître de nombreux moudjahidine célèbres, dans les Aurès ?", ["Batna", "Oran", "Alger"], 0),
     ],
     "college": [
         Q("Quel roi numide a unifié le royaume de Numidie ?", ["Massinissa", "Jugurtha", "Syphax"], 0),
@@ -105,6 +156,12 @@ KINGDOMS["histoire"] = {
         Q("Quelle wilaya est le lieu de naissance de l'Émir Abdelkader ?", ["Mascara", "Tlemcen", "Constantine"], 0),
         Q("Quel royaume antique berbère avait pour capitale Cirta (actuelle Constantine) ?", ["La Numidie", "L'Empire romain", "L'Empire ottoman"], 0),
         Q("Quelle est la devise inscrite sur les armoiries de l'Algérie ?", ["« Par le peuple et pour le peuple »", "« Liberté, égalité, fraternité »", "« In God we trust »"], 0),
+        Q("Quel congrès a structuré la revendication nationaliste algérienne en 1956 ?", ["Le Congrès de la Soummam", "Le Congrès de Vienne", "Le Congrès de Berlin"], 0),
+        Q("Combien d'années a duré l'occupation française de l'Algérie ?", ["132 ans", "50 ans", "20 ans"], 0),
+        Q("Quel écrivain algérien est l'auteur de « Nedjma » ?", ["Kateb Yacine", "Albert Camus", "Victor Hugo"], 0),
+        Q("Quelle est la date de la proclamation officielle de l'indépendance algérienne ?", ["Le 5 juillet 1962", "Le 19 mars 1962", "Le 1er novembre 1954"], 0),
+        Q("Quel roi berbère s'est allié puis opposé à Rome ?", ["Jugurtha", "Massinissa", "Attila"], 0),
+        Q("Quelle guerre antique opposa Numides et Romains autour de Cirta ?", ["La guerre de Jugurtha", "La guerre des Gaules", "La guerre Punique"], 0),
     ],
 }
 
@@ -118,6 +175,12 @@ KINGDOMS["geo"] = {
         Q("Quel est le pays voisin à l'ouest de l'Algérie ?", ["Le Maroc", "La Libye", "L'Égypte"], 0),
         Q("Quel est le pays voisin à l'est de l'Algérie ?", ["La Tunisie", "Le Maroc", "L'Espagne"], 0),
         Q("Comment appelle-t-on les habitants de l'Algérie ?", ["Les Algériens", "Les Algérois", "Les Sahariens"], 0),
+        Q("Quel climat domine les côtes algériennes ?", ["Le climat méditerranéen", "Le climat polaire", "Le climat tropical humide"], 0),
+        Q("Quelle grande ville portuaire se trouve à l'est de l'Algérie ?", ["Annaba", "Tamanrasset", "Djelfa"], 0),
+        Q("Quel type de paysage domine dans le sud de l'Algérie ?", ["Le désert", "La forêt tropicale", "La banquise"], 0),
+        Q("Quelle ville est surnommée « la porte du désert » ?", ["Laghouat", "Sétif", "Béjaïa"], 0),
+        Q("Quel type d'habitat traditionnel trouve-t-on dans le M'Zab, à Ghardaïa ?", ["Les ksour", "Les gratte-ciel", "Les igloos"], 0),
+        Q("Quelle wilaya est connue pour ses plages près d'Alger ?", ["Tipaza", "Tamanrasset", "Adrar"], 0),
     ],
     "c2": [
         Q("Quel est le plus grand désert chaud du monde, dont une partie est en Algérie ?", ["Le Sahara", "Le Gobi", "Le Kalahari"], 0),
@@ -128,6 +191,12 @@ KINGDOMS["geo"] = {
         Q("Quelle wilaya produit le plus de dattes en Algérie ?", ["Biskra", "Tizi Ouzou", "Chlef"], 0),
         Q("Quel est le plus long fleuve d'Algérie ?", ["Le Chelif", "Le Nil", "Le Niger"], 0),
         Q("Quelle région montagneuse est peuplée majoritairement de Kabyles ?", ["La Kabylie", "Le Hoggar", "Les Aurès"], 0),
+        Q("Quelle chaîne montagneuse sépare le Tell du Sahara ?", ["L'Atlas saharien", "Les Alpes", "L'Himalaya"], 0),
+        Q("Quel est le nom du plus grand lac salé (chott) d'Algérie ?", ["Chott Melghir", "Lac Léman", "Lac Titicaca"], 0),
+        Q("Quelle wilaya est célèbre pour ses vestiges romains de Djemila ?", ["Sétif", "Tlemcen", "Mostaganem"], 0),
+        Q("Quelle ressource est fortement exportée par l'Algérie, extraite dans le désert ?", ["Le pétrole et le gaz", "Le café", "Le cacao"], 0),
+        Q("Quelle ville est un grand centre universitaire de l'est algérien ?", ["Constantine", "Tindouf", "Béchar"], 0),
+        Q("Quelle région est célèbre pour ses bijoux traditionnels en argent ?", ["La Kabylie", "Le Hoggar", "L'Oranie"], 0),
     ],
     "college": [
         Q("Quelle chaîne de montagnes traverse le nord de l'Algérie ?", ["L'Atlas", "L'Himalaya", "Les Alpes"], 0),
@@ -138,6 +207,12 @@ KINGDOMS["geo"] = {
         Q("Quel désert algérien est connu pour ses dunes du Grand Erg Oriental ?", ["Le Sahara", "Le Sahel", "Le Kalahari"], 0),
         Q("Quelle mer sépare l'Algérie de l'Europe ?", ["La Méditerranée", "La mer Rouge", "La mer Noire"], 0),
         Q("Combien de wilayas compte l'Algérie aujourd'hui, environ ?", ["58", "48", "38"], 0),
+        Q("Quelle est la superficie approximative de l'Algérie en km² ?", ["Environ 2,4 millions", "Environ 500 000", "Environ 10 millions"], 0),
+        Q("Quel type de climat domine le Grand Sud algérien ?", ["Désertique", "Océanique", "Équatorial"], 0),
+        Q("Quel phénomène explique la formation des dunes dans le Sahara ?", ["Le vent", "Les volcans", "Les tremblements de terre"], 0),
+        Q("Quelle est la principale ressource énergétique exploitée à Hassi Messaoud ?", ["Le pétrole", "Le charbon", "L'énergie solaire uniquement"], 0),
+        Q("Quel massif montagneux de l'est algérien est connu pour ses gorges ?", ["Les Aurès", "Le Hoggar", "Le Tassili"], 0),
+        Q("Quel site algérien classé à l'UNESCO est célèbre pour ses peintures rupestres préhistoriques ?", ["Le Tassili n'Ajjer", "La Casbah d'Alger", "Timgad"], 0),
     ],
 }
 
@@ -151,6 +226,12 @@ KINGDOMS["islam"] = {
         Q("Que signifie le mot « Ramadan » pour les musulmans ?", ["Le mois du jeûne", "Un jour férié", "Une fête"], 0),
         Q("Quelle formule dit-on pour remercier Dieu ?", ["Alhamdulillah", "Bismillah", "Assalamou alaykoum"], 0),
         Q("Comment salue-t-on poliment en Islam ?", ["Assalamou alaykoum", "Bonjour seulement", "Au revoir"], 0),
+        Q("Quel geste fait-on avant la prière pour se purifier ?", ["Les ablutions (woudou)", "Se peigner", "Manger"], 0),
+        Q("Quel est le nom de l'appel à la prière ?", ["L'Adhan", "Le Takbir", "Le Salam"], 0),
+        Q("Vers quel lieu se dirigent les musulmans du monde entier pendant le Hajj ?", ["La Mecque", "Médine", "Jérusalem"], 0),
+        Q("Quelle attitude est encouragée envers les animaux en Islam ?", ["La bienveillance et le bon traitement", "L'indifférence", "La cruauté"], 0),
+        Q("Quel mot dit-on en pensant à l'avenir, signifiant « si Dieu le veut » ?", ["Inch'Allah", "Alhamdulillah", "Soubhanallah"], 0),
+        Q("Quelle formule dit-on pour exprimer l'émerveillement ?", ["Soubhanallah", "Bismillah", "Wa alaykoum assalam"], 0),
     ],
     "c2": [
         Q("Quel est le premier pilier de l'Islam ?", ["La Chahada (attestation de foi)", "La prière", "Le jeûne"], 0),
@@ -161,16 +242,28 @@ KINGDOMS["islam"] = {
         Q("Quelle fête suit immédiatement la fin du mois de Ramadan ?", ["L'Aïd el-Fitr", "L'Aïd el-Adha", "Achoura"], 0),
         Q("Quelle valeur est particulièrement encouragée envers les parents en Islam ?", ["Le respect et la bonté", "L'indifférence", "La compétition"], 0),
         Q("Quel geste est recommandé avant et après un repas ?", ["Se laver les mains et remercier Dieu", "Ne rien faire de particulier", "Manger vite"], 0),
+        Q("Comment appelle-t-on le recueil des paroles et actes du Prophète Muhammad ﷺ ?", ["Le Hadith", "Le Coran", "La Torah"], 0),
+        Q("Quelle nuit du Ramadan est considérée comme la plus importante ?", ["La Nuit du Destin (Laylat al-Qadr)", "La première nuit", "La dernière nuit du mois précédent"], 0),
+        Q("Comment appelle-t-on un don volontaire, en plus de la Zakat obligatoire ?", ["La Sadaqa", "Le Hajj", "Le Sawm"], 0),
+        Q("Quelle valeur est centrale dans le don volontaire (Sadaqa) ?", ["La générosité envers les autres", "L'économie personnelle", "La compétition"], 0),
+        Q("Comment appelle-t-on la profession de foi musulmane ?", ["La Chahada", "Le Sawm", "La Salat"], 0),
+        Q("Quelle attitude le Prophète Muhammad ﷺ encourageait-il envers les enfants ?", ["La douceur et la bienveillance", "L'indifférence", "La sévérité systématique"], 0),
     ],
     "college": [
         Q("Combien de piliers compte l'Islam ?", ["5", "4", "6"], 0),
         Q("Comment appelle-t-on le pèlerinage à la Mecque ?", ["Le Hajj", "L'Omra seulement", "Le Ramadan"], 0),
-        Q("Quel est le nom du pèlerinage annuel obligatoire à la Mecque pour qui en a les moyens ?", ["Le Hajj", "L'Omra", "Le Sawm"], 0),
+        Q("Quel est le nom du pèlerinage annuel obligatoire pour qui en a les moyens ?", ["Le Hajj", "L'Omra", "Le Sawm"], 0),
         Q("Quelle est la fête liée au sacrifice, après l'Aïd el-Fitr ?", ["L'Aïd el-Adha", "Achoura", "Al-Isra wal-Mi'raj"], 0),
         Q("Quel terme désigne l'aumône obligatoire calculée sur l'épargne ?", ["La Zakat", "La Sadaqa", "Le Waqf"], 0),
         Q("Quelle qualité est mise en avant dans le principe de la Zakat ?", ["La solidarité envers les plus démunis", "L'accumulation de richesse", "La compétition"], 0),
         Q("Quel est le nom du jeûne pratiqué pendant le mois de Ramadan ?", ["Le Sawm", "Le Hajj", "La Salat"], 0),
         Q("Quelle attitude envers les voisins est encouragée dans la tradition islamique ?", ["La bienveillance et le bon voisinage", "L'indifférence", "La méfiance"], 0),
+        Q("Quel calendrier utilisent les musulmans pour les dates religieuses ?", ["Le calendrier hégirien (lunaire)", "Le calendrier grégorien", "Le calendrier chinois"], 0),
+        Q("Quelle année marque le début du calendrier musulman (l'Hégire) ?", ["622 après J.-C.", "610 après J.-C.", "632 après J.-C."], 0),
+        Q("Comment appelle-t-on la migration du Prophète Muhammad ﷺ de la Mecque à Médine ?", ["L'Hégire", "Le Hajj", "L'Isra"], 0),
+        Q("Quelles sont les deux villes saintes principales de l'Islam ?", ["La Mecque et Médine", "Jérusalem et Damas", "Bagdad et Le Caire"], 0),
+        Q("Quel principe éthique encourage à traiter les gens comme on aimerait être traité ?", ["La bienveillance réciproque", "L'indifférence", "La compétition"], 0),
+        Q("Quelle valeur est associée au respect de la parole donnée en Islam ?", ["La fiabilité (al-amāna)", "L'oubli", "La négligence"], 0),
     ],
 }
 
@@ -184,6 +277,12 @@ KINGDOMS["arabe"] = {
         Q("Comment dit-on « merci » en arabe ?", ["شكرا", "من فضلك", "آسف"], 0),
         Q("Comment dit-on « eau » en arabe ?", ["ماء", "نار", "هواء"], 0),
         Q("Quel mot signifie « école » en arabe ?", ["مدرسة", "مكتبة", "حديقة"], 0),
+        Q("Comment dit-on « chat » en arabe ?", ["قطة", "كلب", "طائر"], 0),
+        Q("Comment dit-on « un » en arabe ?", ["واحد", "اثنان", "ثلاثة"], 0),
+        Q("Comment dit-on « bonjour » en arabe ?", ["صباح الخير", "مساء الخير", "مع السلامة"], 0),
+        Q("Quel mot signifie « fleur » en arabe ?", ["زهرة", "شجرة", "ورقة"], 0),
+        Q("Comment dit-on « pomme » en arabe ?", ["تفاحة", "برتقالة", "موزة"], 0),
+        Q("Quel mot signifie « ami » en arabe ?", ["صديق", "غريب", "معلم"], 0),
     ],
     "c2": [
         Q("Quel est le pluriel de « ولد » (garçon) ?", ["أولاد", "بنات", "رجال"], 0),
@@ -194,6 +293,12 @@ KINGDOMS["arabe"] = {
         Q("Quel est le pluriel de « كتاب » (livre) ?", ["كتب", "كتابات", "كاتبون"], 0),
         Q("Quelle phrase signifie « je vais à l'école » ?", ["أذهب إلى المدرسة", "أذهب إلى البيت", "أذهب إلى الحديقة"], 0),
         Q("Quel est le contraire de « كبير » (grand) au féminin ?", ["صغيرة", "كبيرة", "طويلة"], 0),
+        Q("Quel est le pluriel de « بنت » (fille) ?", ["بنات", "أولاد", "رجال"], 0),
+        Q("Complète : أنا ... إلى السوق (Je vais au marché)", ["أذهب", "يذهب", "تذهب"], 0),
+        Q("Quel est le contraire de « فوق » (au-dessus) ?", ["تحت", "بجانب", "أمام"], 0),
+        Q("Quel est le mot pour « professeur » (homme) en arabe ?", ["معلم", "معلمة", "طالب"], 0),
+        Q("Comment dit-on « aujourd'hui » en arabe ?", ["اليوم", "غدا", "أمس"], 0),
+        Q("Quel est le pluriel de « مدينة » (ville) ?", ["مدن", "مدينات", "مدينون"], 0),
     ],
     "college": [
         Q("Quelle est la nature du mot « يكتب » (il écrit) ?", ["Un verbe au présent", "Un nom", "Un adjectif"], 0),
@@ -204,6 +309,12 @@ KINGDOMS["arabe"] = {
         Q("Quelle est la fonction du mot « اليوم » dans « أذهب اليوم إلى المدرسة » ?", ["Un complément de temps", "Un sujet", "Un verbe"], 0),
         Q("Quel est le sens du mot « الصبر » ?", ["La patience", "La colère", "La rapidité"], 0),
         Q("Quel est le pluriel brisé de « رجل » (homme) ?", ["رجال", "رجول", "أرجل"], 0),
+        Q("Quel est le temps du verbe dans « ذهبَ » (il est allé) ?", ["Le passé", "Le présent", "L'impératif"], 0),
+        Q("Quelle est la fonction de « الكتابَ » dans « قرأ الولدُ الكتابَ » ?", ["Complément d'objet direct", "Sujet", "Adjectif"], 0),
+        Q("Quel est le sens du mot « الأمانة » ?", ["La fiabilité / l'honnêteté", "La colère", "La rapidité"], 0),
+        Q("Quelle est la forme correcte du duel de « طالب » (étudiant) ?", ["طالبان", "طلاب", "طالبات"], 0),
+        Q("Quel est l'antonyme de « النجاح » (le succès) ?", ["الفشل", "السعادة", "القوة"], 0),
+        Q("Quel est le sens du mot « التعاون » ?", ["التعاون", "الوحدة", "الكسل"], 1),
     ],
 }
 
@@ -217,6 +328,12 @@ KINGDOMS["francais"] = {
         Q("Quel est le pluriel de « animal » ?", ["Animaux", "Animals", "Animales"], 0),
         Q("Quel mot rime avec « maison » ?", ["Poisson", "Table", "Chaise"], 0),
         Q("Comment dit-on « كتاب » en français ?", ["Un livre", "Un stylo", "Une porte"], 0),
+        Q("Quel est le contraire de « rapide » ?", ["Lent", "Fort", "Grand"], 0),
+        Q("Comment appelle-t-on le petit du chien ?", ["Le chiot", "Le poulain", "L'agneau"], 0),
+        Q("Quel est le pluriel de « oiseau » ?", ["Oiseaux", "Oiseaus", "Oisaux"], 0),
+        Q("Complète : Il fait ... aujourd'hui. (beau)", ["Beau", "Belle", "Beaux"], 0),
+        Q("Quel mot désigne une personne qui enseigne ?", ["Un enseignant", "Un élève", "Un docteur"], 0),
+        Q("Quel est le féminin de « garçon » ?", ["Fille", "Garçonne", "Femme"], 0),
     ],
     "c2": [
         Q("Quel est le féminin de « acteur » ?", ["Actrice", "Acteure", "Actriste"], 0),
@@ -227,6 +344,12 @@ KINGDOMS["francais"] = {
         Q("Quel est l'antonyme de « content » ?", ["Triste", "Joyeux", "Heureux"], 0),
         Q("Quel mot est un adjectif dans « une belle maison » ?", ["Belle", "Maison", "Une"], 0),
         Q("Complète : Elles ... leurs devoirs chaque soir. (faire)", ["Font", "Fais", "Fait"], 0),
+        Q("Quel est le pluriel de « cheval » ?", ["Chevaux", "Chevals", "Chevaus"], 0),
+        Q("Complète : Ils ... au parc chaque dimanche. (jouer)", ["Jouent", "Joue", "Joues"], 0),
+        Q("Quel est le contraire de « facile » ?", ["Difficile", "Simple", "Rapide"], 0),
+        Q("Quel est le sujet dans « Le chat dort sur le tapis » ?", ["Le chat", "Le tapis", "Dort"], 0),
+        Q("Quel mot est un verbe dans « Elle chante une belle chanson » ?", ["Chante", "Belle", "Chanson"], 0),
+        Q("Quel est le pluriel de « bijou » ?", ["Bijoux", "Bijous", "Bijoutes"], 0),
     ],
     "college": [
         Q("Quel est le synonyme de « joyeux » ?", ["Heureux", "Triste", "Fatigué"], 0),
@@ -237,6 +360,12 @@ KINGDOMS["francais"] = {
         Q("Quel est le rôle d'un adverbe dans une phrase ?", ["Modifier un verbe, un adjectif ou un autre adverbe", "Remplacer un nom", "Relier deux phrases"], 0),
         Q("Quel est le contraire de « généreux » ?", ["Avare", "Gentil", "Poli"], 0),
         Q("Quel mode verbal exprime un ordre, comme dans « Viens ici » ?", ["L'impératif", "L'indicatif", "Le conditionnel"], 0),
+        Q("Quel est le rôle d'un pronom relatif comme « qui » ou « que » ?", ["Relier deux propositions", "Remplacer un verbe", "Indiquer un lieu"], 0),
+        Q("Quel est le contraire de « courageux » ?", ["Peureux", "Fort", "Rapide"], 0),
+        Q("Quel temps exprime une action en train de se dérouler dans le passé, comme « il chantait » ?", ["L'imparfait", "Le passé simple", "Le futur"], 0),
+        Q("Quelle figure de style attribue des sentiments humains à un objet, comme « le vent chuchote » ?", ["La personnification", "La comparaison", "La métaphore"], 0),
+        Q("Quel est le complément circonstanciel de lieu dans « Il travaille à Alger » ?", ["À Alger", "Il", "Travaille"], 0),
+        Q("Quel mode exprime une hypothèse, comme dans « Je viendrais si j'avais le temps » ?", ["Le conditionnel", "L'indicatif", "L'impératif"], 0),
     ],
 }
 
@@ -250,6 +379,12 @@ KINGDOMS["nature"] = {
         Q("Quel oiseau ne sait pas voler mais nage très bien ?", ["Le pingouin", "L'aigle", "Le moineau"], 0),
         Q("De quoi les plantes ont-elles besoin pour fabriquer leur nourriture ?", ["La lumière du soleil", "L'obscurité", "Le froid"], 0),
         Q("Quel est le petit du mouton ?", ["L'agneau", "Le poulain", "Le chevreau"], 0),
+        Q("Quel animal donne du lait que nous buvons souvent ?", ["La vache", "Le lion", "Le poisson"], 0),
+        Q("Quelle est la couleur des feuilles en général ?", ["Vert", "Bleu", "Rouge"], 0),
+        Q("Quel animal vit dans une ruche ?", ["L'abeille", "Le poisson", "Le lion"], 0),
+        Q("Quel astre donne de la chaleur à la Terre ?", ["Le Soleil", "La Lune", "Une étoile filante"], 0),
+        Q("Quel animal est connu pour sa carapace ?", ["La tortue", "Le chat", "Le cheval"], 0),
+        Q("Quelle saison est la plus chaude de l'année ?", ["L'été", "L'hiver", "L'automne"], 0),
     ],
     "c2": [
         Q("Combien de pattes a une araignée ?", ["8", "6", "10"], 0),
@@ -260,6 +395,12 @@ KINGDOMS["nature"] = {
         Q("Quel insecte se transforme en papillon ?", ["La chenille", "La fourmi", "L'abeille"], 0),
         Q("Quel phénomène permet aux graines de germer ?", ["L'eau et la chaleur", "Le froid seulement", "L'obscurité totale"], 0),
         Q("Quel animal du Sahara vit en troupeaux et résiste très bien à la chaleur ?", ["Le dromadaire", "Le manchot", "L'ours polaire"], 0),
+        Q("Quel est le rôle des racines d'une plante ?", ["Absorber l'eau et les nutriments", "Faire de l'ombre", "Attirer les insectes"], 0),
+        Q("Quel phénomène marque le passage de l'hiver au printemps pour les arbres ?", ["Le bourgeonnement", "La chute des feuilles", "Le gel"], 0),
+        Q("Quel est un prédateur du désert saharien parmi ceux-ci ?", ["Le chacal", "Le panda", "Le manchot"], 0),
+        Q("Quel animal marin respire grâce à des branchies ?", ["Le poisson", "Le dauphin", "La baleine"], 0),
+        Q("Quel est le rôle des vers de terre dans le sol ?", ["Aérer et fertiliser le sol", "Détruire les plantes", "Rien de particulier"], 0),
+        Q("Quel phénomène explique la migration de certains oiseaux en hiver ?", ["La recherche de chaleur et de nourriture", "Le jeu", "Le hasard"], 0),
     ],
     "college": [
         Q("Quel phénomène explique la formation de la pluie ?", ["Le cycle de l'eau", "La photosynthèse", "La gravité seule"], 0),
@@ -270,6 +411,12 @@ KINGDOMS["nature"] = {
         Q("Que décrit la chaîne : herbe → lapin → renard ?", ["Une chaîne alimentaire", "Un cycle de l'eau", "Une chaîne de montagnes"], 0),
         Q("Quel est l'impact de la déforestation sur le climat ?", ["Elle augmente le réchauffement climatique", "Elle refroidit la planète", "Elle n'a aucun effet"], 0),
         Q("Quel animal est un symbole de l'Algérie et vit dans le Grand Sud ?", ["Le fennec", "Le panda", "Le kangourou"], 0),
+        Q("Qu'est-ce que la biodiversité ?", ["La variété des êtres vivants sur Terre", "Le nombre d'habitants d'un pays", "Le climat d'une région"], 0),
+        Q("Quel est l'effet principal de la surpêche sur les océans ?", ["La diminution des populations de poissons", "L'augmentation du sel dans l'eau", "Aucun effet"], 0),
+        Q("Quel gaz à effet de serre est principalement responsable du réchauffement climatique ?", ["Le dioxyde de carbone", "L'oxygène", "L'azote"], 0),
+        Q("Quel type de sol est dominant dans le Sahara ?", ["Sableux et rocailleux", "Très fertile et humide", "Marécageux"], 0),
+        Q("Quelle pratique agricole aide à préserver la fertilité des sols en zones arides ?", ["L'irrigation raisonnée", "Le surpâturage", "La déforestation"], 0),
+        Q("Quel est le rôle des zones protégées comme le parc national du Djurdjura ?", ["Préserver la faune et la flore", "Construire des usines", "Développer le tourisme uniquement"], 0),
     ],
 }
 
@@ -283,6 +430,12 @@ KINGDOMS["espace"] = {
         Q("Sur quelle planète vivons-nous ?", ["La Terre", "Mars", "Vénus"], 0),
         Q("Quel est le nom du premier homme à avoir marché sur la Lune ?", ["Neil Armstrong", "Youri Gagarine", "Albert Einstein"], 0),
         Q("Combien de temps met la Terre à faire le tour du Soleil ?", ["Un an", "Un mois", "Un jour"], 0),
+        Q("Combien de temps dure environ une journée sur Terre ?", ["24 heures", "12 heures", "48 heures"], 0),
+        Q("Quel est le nom de notre planète ?", ["La Terre", "Mars", "Vénus"], 0),
+        Q("Quel objet céleste illumine notre ciel la nuit le plus souvent ?", ["La Lune", "Le Soleil", "Une comète"], 0),
+        Q("Quelle couleur est souvent associée au ciel de jour ?", ["Bleu", "Vert", "Rouge"], 0),
+        Q("Quel est le nom de la combinaison portée par les astronautes ?", ["Une combinaison spatiale", "Un pyjama", "Un uniforme"], 0),
+        Q("Quel engin permet d'observer les étoiles de près depuis la Terre ?", ["Un télescope", "Un microscope", "Un stéthoscope"], 0),
     ],
     "c2": [
         Q("Comment s'appelle notre galaxie ?", ["La Voie lactée", "Andromède", "Orion"], 0),
@@ -293,6 +446,12 @@ KINGDOMS["espace"] = {
         Q("Quelle agence a envoyé le premier homme dans l'espace ?", ["L'agence spatiale soviétique", "La NASA", "L'ESA"], 0),
         Q("Quelle planète est la plus proche de la Terre ?", ["Vénus", "Mars", "Mercure"], 0),
         Q("Quel phénomène cause le jour et la nuit sur Terre ?", ["La rotation de la Terre sur elle-même", "La rotation de la Lune", "La position des étoiles"], 0),
+        Q("Quelle planète est la plus éloignée du Soleil dans notre système solaire ?", ["Neptune", "Mercure", "Mars"], 0),
+        Q("Quel phénomène cause les saisons sur Terre ?", ["L'inclinaison de l'axe terrestre", "La distance au Soleil uniquement", "La Lune"], 0),
+        Q("Quel est le nom de la station où vivent des astronautes en orbite ?", ["La Station Spatiale Internationale", "La Lune", "Mars"], 0),
+        Q("Quelle planète est connue pour être la plus chaude du système solaire ?", ["Vénus", "Mercure", "Mars"], 0),
+        Q("Quel phénomène se produit quand la Lune passe devant le Soleil ?", ["Une éclipse solaire", "Une éclipse lunaire", "Une aurore boréale"], 0),
+        Q("Quel est le nom du satellite naturel de la Terre ?", ["La Lune", "Phobos", "Titan"], 0),
     ],
     "college": [
         Q("Quelle est l'étoile la plus proche de la Terre ?", ["Le Soleil", "Proxima Centauri", "Sirius"], 0),
@@ -303,6 +462,12 @@ KINGDOMS["espace"] = {
         Q("Quelle est l'étoile autour de laquelle tourne notre système solaire ?", ["Le Soleil", "Sirius", "Proxima Centauri"], 0),
         Q("Quel gaz compose principalement le Soleil ?", ["L'hydrogène", "L'oxygène", "Le carbone"], 0),
         Q("Quel satellite artificiel permet le GPS et les communications ?", ["Un satellite", "Une comète", "Un astéroïde"], 0),
+        Q("Quelle est la vitesse approximative de la lumière ?", ["300 000 km/s", "300 km/s", "3 000 km/s"], 0),
+        Q("Quel télescope spatial a permis d'observer des galaxies lointaines depuis les années 1990 ?", ["Le télescope Hubble", "Le télescope Galileo", "Le microscope électronique"], 0),
+        Q("Comment appelle-t-on l'explosion finale de certaines étoiles ?", ["Une supernova", "Une éclipse", "Une comète"], 0),
+        Q("Combien de temps met la lumière du Soleil pour atteindre Mars, environ ?", ["Environ 13 minutes", "Environ 1 minute", "Environ 1 heure"], 0),
+        Q("Quel est le nom de la galaxie la plus proche de la Voie lactée ?", ["Andromède", "Orion", "La Croix du Sud"], 0),
+        Q("Quelle mission a permis les premiers pas de l'homme sur la Lune, en 1969 ?", ["Apollo 11", "Spoutnik 1", "Voyager 1"], 0),
     ],
 }
 
@@ -316,6 +481,12 @@ KINGDOMS["culture"] = {
         Q("Quelle est la monnaie utilisée en Algérie ?", ["Le dinar algérien", "L'euro", "Le dollar"], 0),
         Q("Quel sport se joue avec un ballon rond et deux équipes de 11 joueurs ?", ["Le football", "Le tennis", "Le basketball"], 0),
         Q("Quel est le plus long fleuve du monde ?", ["Le Nil", "L'Amazone", "Le Mississippi"], 0),
+        Q("Quel pays a pour capitale Berlin ?", ["L'Allemagne", "La Belgique", "L'Autriche"], 0),
+        Q("Quel pays a pour capitale Pékin ?", ["La Chine", "Le Japon", "La Corée"], 0),
+        Q("Quel pays a pour capitale Moscou ?", ["La Russie", "La Pologne", "La Finlande"], 0),
+        Q("Quel pays a pour capitale Washington ?", ["Les États-Unis", "Le Canada", "Le Mexique"], 0),
+        Q("Quelle est la langue la plus parlée au monde par nombre de locuteurs natifs ?", ["Le mandarin", "L'anglais", "Le français"], 0),
+        Q("Quel sport est très populaire en Algérie, avec de grands clubs comme la JSK ou l'USMA ?", ["Le football", "Le hockey", "Le rugby"], 0),
     ],
     "c2": [
         Q("Quelle est la capitale du Maroc ?", ["Rabat", "Casablanca", "Marrakech"], 0),
@@ -326,6 +497,12 @@ KINGDOMS["culture"] = {
         Q("Quelle est la capitale de la Libye ?", ["Tripoli", "Benghazi", "Misrata"], 0),
         Q("Quelle organisation régionale regroupe les pays du Maghreb ?", ["L'Union du Maghreb Arabe", "L'Union Africaine", "La Ligue Arabe"], 0),
         Q("Quels sont deux des pays les plus peuplés du monde ?", ["L'Inde et la Chine", "Le Brésil et le Canada", "Les États-Unis et le Mexique"], 0),
+        Q("Quelle est la capitale de la Jordanie ?", ["Amman", "Beyrouth", "Damas"], 0),
+        Q("Quelle est la capitale du Liban ?", ["Beyrouth", "Amman", "Bagdad"], 0),
+        Q("Quel pays est connu pour la Grande Muraille ?", ["La Chine", "Le Japon", "L'Inde"], 0),
+        Q("Quelle est la capitale de l'Irak ?", ["Bagdad", "Damas", "Amman"], 0),
+        Q("Quels continents regroupent le plus de pays arabophones ?", ["L'Afrique et l'Asie (Moyen-Orient)", "L'Europe", "L'Amérique"], 0),
+        Q("Quelle mer sépare l'Afrique de l'Asie, bordée par l'Égypte et l'Arabie Saoudite ?", ["La mer Rouge", "La mer Noire", "La mer Baltique"], 0),
     ],
     "college": [
         Q("Quelle est la capitale de la Turquie ?", ["Ankara", "Istanbul", "Izmir"], 0),
@@ -336,6 +513,12 @@ KINGDOMS["culture"] = {
         Q("Quelle organisation regroupe des pays producteurs de pétrole, dont l'Algérie ?", ["L'OPEP", "L'OTAN", "L'Union Européenne"], 0),
         Q("Quelle est la capitale de l'Allemagne ?", ["Berlin", "Munich", "Hambourg"], 0),
         Q("Quel océan est le plus grand du monde ?", ["L'océan Pacifique", "L'océan Atlantique", "L'océan Indien"], 0),
+        Q("Quelle organisation regroupe les pays membres de la Ligue Arabe ?", ["La Ligue des États arabes", "L'Union Européenne", "L'ASEAN"], 0),
+        Q("Où se trouve le siège de l'Union Africaine ?", ["Addis-Abeba", "Le Caire", "Alger"], 0),
+        Q("Quelle est la monnaie utilisée dans la zone euro ?", ["L'euro", "Le dollar", "La livre"], 0),
+        Q("Quel est le pays le plus peuplé du continent africain ?", ["Le Nigeria", "L'Algérie", "L'Égypte"], 0),
+        Q("Quel pays africain a plusieurs capitales (administrative, législative, judiciaire) ?", ["L'Afrique du Sud", "Le Nigeria", "Le Kenya"], 0),
+        Q("Quelle organisation internationale décerne le prix Nobel ?", ["Un comité basé en Suède et en Norvège", "L'ONU", "L'UNESCO"], 0),
     ],
 }
 
@@ -347,5 +530,7 @@ for kid, levels in KINGDOMS.items():
             count += 1
     with open(os.path.join(OUT, f"{kid}.json"), "w", encoding="utf-8") as f:
         json.dump(levels, f, ensure_ascii=False, indent=2)
+    with open(os.path.join(OUT_APP, f"{kid}.json"), "w", encoding="utf-8") as f:
+        json.dump(levels, f, ensure_ascii=False, indent=2)
 
-print(f"Wrote {len(KINGDOMS)} kingdom files, {count} questions total.")
+print(f"Wrote {len(KINGDOMS)} kingdom files, {count} questions total (content/ + app copy).")

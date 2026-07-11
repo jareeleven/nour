@@ -79,6 +79,66 @@
       ],
       "a": 0,
       "id": "francais-c1-8"
+    },
+    {
+      "q": "Quel est le contraire de « rapide » ?",
+      "options": [
+        "Lent",
+        "Fort",
+        "Grand"
+      ],
+      "a": 0,
+      "id": "francais-c1-9"
+    },
+    {
+      "q": "Comment appelle-t-on le petit du chien ?",
+      "options": [
+        "Le chiot",
+        "Le poulain",
+        "L'agneau"
+      ],
+      "a": 0,
+      "id": "francais-c1-10"
+    },
+    {
+      "q": "Quel est le pluriel de « oiseau » ?",
+      "options": [
+        "Oiseaux",
+        "Oiseaus",
+        "Oisaux"
+      ],
+      "a": 0,
+      "id": "francais-c1-11"
+    },
+    {
+      "q": "Complète : Il fait ... aujourd'hui. (beau)",
+      "options": [
+        "Beau",
+        "Belle",
+        "Beaux"
+      ],
+      "a": 0,
+      "id": "francais-c1-12"
+    },
+    {
+      "q": "Quel mot désigne une personne qui enseigne ?",
+      "options": [
+        "Un enseignant",
+        "Un élève",
+        "Un docteur"
+      ],
+      "a": 0,
+      "id": "francais-c1-13"
+    },
+    {
+      "q": "Quel est le féminin de « garçon » ?",
+      "options": [
+        "Fille",
+        "Garçonne",
+        "Femme"
+      ],
+      "a": 0,
+      "id": "francais-c1-14"
     }
   ],
   "c2": [
@@ -161,6 +221,66 @@
       ],
       "a": 0,
       "id": "francais-c2-8"
+    },
+    {
+      "q": "Quel est le pluriel de « cheval » ?",
+      "options": [
+        "Chevaux",
+        "Chevals",
+        "Chevaus"
+      ],
+      "a": 0,
+      "id": "francais-c2-9"
+    },
+    {
+      "q": "Complète : Ils ... au parc chaque dimanche. (jouer)",
+      "options": [
+        "Jouent",
+        "Joue",
+        "Joues"
+      ],
+      "a": 0,
+      "id": "francais-c2-10"
+    },
+    {
+      "q": "Quel est le contraire de « facile » ?",
+      "options": [
+        "Difficile",
+        "Simple",
+        "Rapide"
+      ],
+      "a": 0,
+      "id": "francais-c2-11"
+    },
+    {
+      "q": "Quel est le sujet dans « Le chat dort sur le tapis » ?",
+      "options": [
+        "Le chat",
+        "Le tapis",
+        "Dort"
+      ],
+      "a": 0,
+      "id": "francais-c2-12"
+    },
+    {
+      "q": "Quel mot est un verbe dans « Elle chante une belle chanson » ?",
+      "options": [
+        "Chante",
+        "Belle",
+        "Chanson"
+      ],
+      "a": 0,
+      "id": "francais-c2-13"
+    },
+    {
+      "q": "Quel est le pluriel de « bijou » ?",
+      "options": [
+        "Bijoux",
+        "Bijous",
+        "Bijoutes"
+      ],
+      "a": 0,
+      "id": "francais-c2-14"
     }
   ],
   "college": [
@@ -243,6 +363,66 @@
       ],
       "a": 0,
       "id": "francais-college-8"
+    },
+    {
+      "q": "Quel est le rôle d'un pronom relatif comme « qui » ou « que » ?",
+      "options": [
+        "Relier deux propositions",
+        "Remplacer un verbe",
+        "Indiquer un lieu"
+      ],
+      "a": 0,
+      "id": "francais-college-9"
+    },
+    {
+      "q": "Quel est le contraire de « courageux » ?",
+      "options": [
+        "Peureux",
+        "Fort",
+        "Rapide"
+      ],
+      "a": 0,
+      "id": "francais-college-10"
+    },
+    {
+      "q": "Quel temps exprime une action en train de se dérouler dans le passé, comme « il chantait » ?",
+      "options": [
+        "L'imparfait",
+        "Le passé simple",
+        "Le futur"
+      ],
+      "a": 0,
+      "id": "francais-college-11"
+    },
+    {
+      "q": "Quelle figure de style attribue des sentiments humains à un objet, comme « le vent chuchote » ?",
+      "options": [
+        "La personnification",
+        "La comparaison",
+        "La métaphore"
+      ],
+      "a": 0,
+      "id": "francais-college-12"
+    },
+    {
+      "q": "Quel est le complément circonstanciel de lieu dans « Il travaille à Alger » ?",
+      "options": [
+        "À Alger",
+        "Il",
+        "Travaille"
+      ],
+      "a": 0,
+      "id": "francais-college-13"
+    },
+    {
+      "q": "Quel mode exprime une hypothèse, comme dans « Je viendrais si j'avais le temps » ?",
+      "options": [
+        "Le conditionnel",
+        "L'indicatif",
+        "L'impératif"
+      ],
+      "a": 0,
+      "id": "francais-college-14"
     }
   ]
 }

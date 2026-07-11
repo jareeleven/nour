@@ -79,6 +79,66 @@
       ],
       "a": 0,
       "id": "sciences-c1-8"
+    },
+    {
+      "q": "Quel est l'organe qui nous permet de voir ?",
+      "options": [
+        "Les yeux",
+        "Les oreilles",
+        "Le nez"
+      ],
+      "a": 0,
+      "id": "sciences-c1-9"
+    },
+    {
+      "q": "Quel est l'organe qui nous permet d'entendre ?",
+      "options": [
+        "Les oreilles",
+        "Les yeux",
+        "La bouche"
+      ],
+      "a": 0,
+      "id": "sciences-c1-10"
+    },
+    {
+      "q": "Quel liquide essentiel à la vie buvons-nous chaque jour ?",
+      "options": [
+        "L'eau",
+        "Le sable",
+        "L'huile"
+      ],
+      "a": 0,
+      "id": "sciences-c1-11"
+    },
+    {
+      "q": "Quel animal pond des œufs parmi ceux-ci ?",
+      "options": [
+        "La poule",
+        "Le chat",
+        "Le chien"
+      ],
+      "a": 0,
+      "id": "sciences-c1-12"
+    },
+    {
+      "q": "Quelle partie du corps utilisons-nous pour marcher ?",
+      "options": [
+        "Les jambes",
+        "Les bras",
+        "Les oreilles"
+      ],
+      "a": 0,
+      "id": "sciences-c1-13"
+    },
+    {
+      "q": "Quel est le contraire de « chaud » ?",
+      "options": [
+        "Froid",
+        "Mouillé",
+        "Dur"
+      ],
+      "a": 0,
+      "id": "sciences-c1-14"
     }
   ],
   "c2": [
@@ -161,6 +221,66 @@
       ],
       "a": 0,
       "id": "sciences-c2-8"
+    },
+    {
+      "q": "Quel est le rôle du cerveau ?",
+      "options": [
+        "Contrôler le corps et penser",
+        "Digérer les aliments",
+        "Filtrer le sang"
+      ],
+      "a": 0,
+      "id": "sciences-c2-9"
+    },
+    {
+      "q": "Quel gaz respirons-nous pour vivre ?",
+      "options": [
+        "L'oxygène",
+        "Le dioxyde de carbone",
+        "L'azote seul"
+      ],
+      "a": 0,
+      "id": "sciences-c2-10"
+    },
+    {
+      "q": "Comment appelle-t-on l'étude des êtres vivants ?",
+      "options": [
+        "La biologie",
+        "La géologie",
+        "La chimie"
+      ],
+      "a": 0,
+      "id": "sciences-c2-11"
+    },
+    {
+      "q": "Quel est le rôle de la peau ?",
+      "options": [
+        "Protéger le corps",
+        "Digérer",
+        "Voir"
+      ],
+      "a": 0,
+      "id": "sciences-c2-12"
+    },
+    {
+      "q": "Quel sens nous permet de sentir les odeurs ?",
+      "options": [
+        "L'odorat",
+        "La vue",
+        "Le toucher"
+      ],
+      "a": 0,
+      "id": "sciences-c2-13"
+    },
+    {
+      "q": "Quel organe produit l'insuline dans le corps ?",
+      "options": [
+        "Le pancréas",
+        "Le cœur",
+        "Le poumon"
+      ],
+      "a": 0,
+      "id": "sciences-c2-14"
     }
   ],
   "college": [
@@ -243,6 +363,66 @@
       ],
       "a": 0,
       "id": "sciences-college-8"
+    },
+    {
+      "q": "Quel est le nom du processus de division cellulaire ?",
+      "options": [
+        "La mitose",
+        "La photosynthèse",
+        "L'évaporation"
+      ],
+      "a": 0,
+      "id": "sciences-college-9"
+    },
+    {
+      "q": "Quelle force attire les objets vers le sol ?",
+      "options": [
+        "La gravité",
+        "Le magnétisme",
+        "La friction"
+      ],
+      "a": 0,
+      "id": "sciences-college-10"
+    },
+    {
+      "q": "Quel est le symbole chimique de l'eau ?",
+      "options": [
+        "H2O",
+        "CO2",
+        "O2"
+      ],
+      "a": 0,
+      "id": "sciences-college-11"
+    },
+    {
+      "q": "Quelle unité de température est la plus utilisée en Algérie ?",
+      "options": [
+        "Le degré Celsius",
+        "Le Fahrenheit",
+        "Le Kelvin"
+      ],
+      "a": 0,
+      "id": "sciences-college-12"
+    },
+    {
+      "q": "Combien de fois environ le cœur bat-il par jour ?",
+      "options": [
+        "Environ 100 000 fois",
+        "Environ 1 000 fois",
+        "Environ 1 million de fois"
+      ],
+      "a": 0,
+      "id": "sciences-college-13"
+    },
+    {
+      "q": "Quel est le nom du gaz que l'on expire principalement ?",
+      "options": [
+        "Le dioxyde de carbone",
+        "L'oxygène",
+        "L'hydrogène"
+      ],
+      "a": 0,
+      "id": "sciences-college-14"
     }
   ]
 }

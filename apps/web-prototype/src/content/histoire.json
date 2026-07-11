@@ -1,0 +1,428 @@
+{
+  "c1": [
+    {
+      "q": "Quelles sont les couleurs du drapeau algérien ?",
+      "options": [
+        "Rouge, blanc et vert",
+        "Bleu et blanc",
+        "Noir et jaune"
+      ],
+      "a": 0,
+      "id": "histoire-c1-1"
+    },
+    {
+      "q": "Quel jour fête-t-on l'indépendance de l'Algérie ?",
+      "options": [
+        "Le 5 juillet",
+        "Le 1er novembre",
+        "Le 19 mars"
+      ],
+      "a": 0,
+      "id": "histoire-c1-2"
+    },
+    {
+      "q": "Quel symbole apparaît au centre du drapeau algérien ?",
+      "options": [
+        "Le croissant et l'étoile",
+        "Une colombe",
+        "Un soleil"
+      ],
+      "a": 0,
+      "id": "histoire-c1-3"
+    },
+    {
+      "q": "Comment appelle-t-on la capitale de l'Algérie ?",
+      "options": [
+        "Alger",
+        "Oran",
+        "Annaba"
+      ],
+      "a": 0,
+      "id": "histoire-c1-4"
+    },
+    {
+      "q": "Quel jour célèbre le début de la Révolution algérienne ?",
+      "options": [
+        "Le 1er novembre",
+        "Le 5 juillet",
+        "Le 8 mai"
+      ],
+      "a": 0,
+      "id": "histoire-c1-5"
+    },
+    {
+      "q": "Comment appelle-t-on les combattants de la guerre de libération ?",
+      "options": [
+        "Les moudjahidine",
+        "Les colons",
+        "Les explorateurs"
+      ],
+      "a": 0,
+      "id": "histoire-c1-6"
+    },
+    {
+      "q": "Quelle ville est surnommée « la ville des Ziban » ?",
+      "options": [
+        "Biskra",
+        "Tlemcen",
+        "Skikda"
+      ],
+      "a": 0,
+      "id": "histoire-c1-7"
+    },
+    {
+      "q": "Quel monument à Alger rend hommage aux martyrs de la révolution ?",
+      "options": [
+        "Le Maqam Echahid",
+        "La Tour Eiffel",
+        "Le Colisée"
+      ],
+      "a": 0,
+      "id": "histoire-c1-8"
+    },
+    {
+      "q": "Quel est le nom du chant patriotique algérien joué lors des grandes occasions ?",
+      "options": [
+        "Kassaman",
+        "La Marseillaise",
+        "Nashid"
+      ],
+      "a": 0,
+      "id": "histoire-c1-9"
+    },
+    {
+      "q": "Quelle ville est connue pour ses traditions artisanales (poterie, tapis) ?",
+      "options": [
+        "Tlemcen",
+        "Oran",
+        "Annaba"
+      ],
+      "a": 0,
+      "id": "histoire-c1-10"
+    },
+    {
+      "q": "Comment appelle-t-on la fête nationale du 5 juillet ?",
+      "options": [
+        "La fête de l'indépendance",
+        "L'Aïd",
+        "Le nouvel an"
+      ],
+      "a": 0,
+      "id": "histoire-c1-11"
+    },
+    {
+      "q": "Quel monument historique de Constantine relie les rochers de la ville ?",
+      "options": [
+        "Les ponts suspendus",
+        "La Tour Eiffel",
+        "Le Colisée"
+      ],
+      "a": 0,
+      "id": "histoire-c1-12"
+    },
+    {
+      "q": "Quel peuple ancien est à l'origine des premiers habitants de l'Algérie ?",
+      "options": [
+        "Les Berbères (Amazighs)",
+        "Les Vikings",
+        "Les Aztèques"
+      ],
+      "a": 0,
+      "id": "histoire-c1-13"
+    },
+    {
+      "q": "Quelle langue berbère est reconnue langue nationale en Algérie ?",
+      "options": [
+        "Le tamazight",
+        "Le swahili",
+        "Le turc"
+      ],
+      "a": 0,
+      "id": "histoire-c1-14"
+    }
+  ],
+  "c2": [
+    {
+      "q": "Qui était l'Émir Abdelkader ?",
+      "options": [
+        "Un résistant à la colonisation française",
+        "Un roi numide",
+        "Un explorateur"
+      ],
+      "a": 0,
+      "id": "histoire-c2-1"
+    },
+    {
+      "q": "En quelle année a commencé la Révolution algérienne ?",
+      "options": [
+        "1954",
+        "1962",
+        "1830"
+      ],
+      "a": 0,
+      "id": "histoire-c2-2"
+    },
+    {
+      "q": "En quelle année l'Algérie a-t-elle été colonisée par la France ?",
+      "options": [
+        "1830",
+        "1930",
+        "1962"
+      ],
+      "a": 0,
+      "id": "histoire-c2-3"
+    },
+    {
+      "q": "Quel événement est commémoré le 8 mai 1945 ?",
+      "options": [
+        "Les massacres de Sétif, Guelma et Kherrata",
+        "L'indépendance",
+        "La bataille d'Alger"
+      ],
+      "a": 0,
+      "id": "histoire-c2-4"
+    },
+    {
+      "q": "Quel parti a mené la guerre de libération nationale ?",
+      "options": [
+        "Le Front de Libération Nationale",
+        "Le Parti Socialiste",
+        "L'Union Africaine"
+      ],
+      "a": 0,
+      "id": "histoire-c2-5"
+    },
+    {
+      "q": "Quelle bataille de 1957 s'est déroulée dans la capitale ?",
+      "options": [
+        "La Bataille d'Alger",
+        "La Bataille de Verdun",
+        "La Bataille des Pyramides"
+      ],
+      "a": 0,
+      "id": "histoire-c2-6"
+    },
+    {
+      "q": "Quel roi berbère est connu pour sa résistance aux Romains ?",
+      "options": [
+        "Jugurtha",
+        "Massinissa",
+        "Hannibal"
+      ],
+      "a": 0,
+      "id": "histoire-c2-7"
+    },
+    {
+      "q": "Quel corsaire ottoman célèbre a gouverné Alger au 16e siècle ?",
+      "options": [
+        "Khair ad-Din Barberousse",
+        "Napoléon",
+        "Jules César"
+      ],
+      "a": 0,
+      "id": "histoire-c2-8"
+    },
+    {
+      "q": "Comment appelle-t-on la période de domination ottomane à Alger ?",
+      "options": [
+        "La régence d'Alger",
+        "Le protectorat",
+        "La colonie"
+      ],
+      "a": 0,
+      "id": "histoire-c2-9"
+    },
+    {
+      "q": "Quelle figure féminine algérienne est connue pour sa résistance pendant la guerre de libération ?",
+      "options": [
+        "Djamila Bouhired",
+        "Cléopâtre",
+        "Jeanne d'Arc"
+      ],
+      "a": 0,
+      "id": "histoire-c2-10"
+    },
+    {
+      "q": "Que marque le 1er novembre 1954 ?",
+      "options": [
+        "Le déclenchement de l'insurrection armée",
+        "La signature d'un traité",
+        "Une élection"
+      ],
+      "a": 0,
+      "id": "histoire-c2-11"
+    },
+    {
+      "q": "Quelle ville a été le théâtre d'une bataille urbaine majeure en 1957 ?",
+      "options": [
+        "Alger",
+        "Oran",
+        "Ghardaïa"
+      ],
+      "a": 0,
+      "id": "histoire-c2-12"
+    },
+    {
+      "q": "Qui est devenu le premier président de l'Algérie indépendante ?",
+      "options": [
+        "Ahmed Ben Bella",
+        "Houari Boumédiène",
+        "Chadli Bendjedid"
+      ],
+      "a": 0,
+      "id": "histoire-c2-13"
+    },
+    {
+      "q": "Quelle région a vu naître de nombreux moudjahidine célèbres, dans les Aurès ?",
+      "options": [
+        "Batna",
+        "Oran",
+        "Alger"
+      ],
+      "a": 0,
+      "id": "histoire-c2-14"
+    }
+  ],
+  "college": [
+    {
+      "q": "Quel roi numide a unifié le royaume de Numidie ?",
+      "options": [
+        "Massinissa",
+        "Jugurtha",
+        "Syphax"
+      ],
+      "a": 0,
+      "id": "histoire-college-1"
+    },
+    {
+      "q": "Que marque le 19 mars 1962 ?",
+      "options": [
+        "Les accords d'Évian / le cessez-le-feu",
+        "L'indépendance officielle",
+        "Le début de la colonisation"
+      ],
+      "a": 0,
+      "id": "histoire-college-2"
+    },
+    {
+      "q": "Quel traité a mis fin à la guerre d'Algérie ?",
+      "options": [
+        "Les accords d'Évian",
+        "Le traité de Versailles",
+        "Le traité de Tlemcen"
+      ],
+      "a": 0,
+      "id": "histoire-college-3"
+    },
+    {
+      "q": "Quelle organisation a mené les négociations d'indépendance côté algérien ?",
+      "options": [
+        "Le GPRA (Gouvernement provisoire)",
+        "Le Sénat français",
+        "L'ONU seule"
+      ],
+      "a": 0,
+      "id": "histoire-college-4"
+    },
+    {
+      "q": "Quel penseur algérien est célèbre pour son essai « Les Damnés de la Terre » ?",
+      "options": [
+        "Frantz Fanon",
+        "Albert Camus",
+        "Victor Hugo"
+      ],
+      "a": 0,
+      "id": "histoire-college-5"
+    },
+    {
+      "q": "Quelle wilaya est le lieu de naissance de l'Émir Abdelkader ?",
+      "options": [
+        "Mascara",
+        "Tlemcen",
+        "Constantine"
+      ],
+      "a": 0,
+      "id": "histoire-college-6"
+    },
+    {
+      "q": "Quel royaume antique berbère avait pour capitale Cirta (actuelle Constantine) ?",
+      "options": [
+        "La Numidie",
+        "L'Empire romain",
+        "L'Empire ottoman"
+      ],
+      "a": 0,
+      "id": "histoire-college-7"
+    },
+    {
+      "q": "Quelle est la devise inscrite sur les armoiries de l'Algérie ?",
+      "options": [
+        "« Par le peuple et pour le peuple »",
+        "« Liberté, égalité, fraternité »",
+        "« In God we trust »"
+      ],
+      "a": 0,
+      "id": "histoire-college-8"
+    },
+    {
+      "q": "Quel congrès a structuré la revendication nationaliste algérienne en 1956 ?",
+      "options": [
+        "Le Congrès de la Soummam",
+        "Le Congrès de Vienne",
+        "Le Congrès de Berlin"
+      ],
+      "a": 0,
+      "id": "histoire-college-9"
+    },
+    {
+      "q": "Combien d'années a duré l'occupation française de l'Algérie ?",
+      "options": [
+        "132 ans",
+        "50 ans",
+        "20 ans"
+      ],
+      "a": 0,
+      "id": "histoire-college-10"
+    },
+    {
+      "q": "Quel écrivain algérien est l'auteur de « Nedjma » ?",
+      "options": [
+        "Kateb Yacine",
+        "Albert Camus",
+        "Victor Hugo"
+      ],
+      "a": 0,
+      "id": "histoire-college-11"
+    },
+    {
+      "q": "Quelle est la date de la proclamation officielle de l'indépendance algérienne ?",
+      "options": [
+        "Le 5 juillet 1962",
+        "Le 19 mars 1962",
+        "Le 1er novembre 1954"
+      ],
+      "a": 0,
+      "id": "histoire-college-12"
+    },
+    {
+      "q": "Quel roi berbère s'est allié puis opposé à Rome ?",
+      "options": [
+        "Jugurtha",
+        "Massinissa",
+        "Attila"
+      ],
+      "a": 0,
+      "id": "histoire-college-13"
+    },
+    {
+      "q": "Quelle guerre antique opposa Numides et Romains autour de Cirta ?",
+      "options": [
+        "La guerre de Jugurtha",
+        "La guerre des Gaules",
+        "La guerre Punique"
+      ],
+      "a": 0,
+      "id": "histoire-college-14"
+    }
+  ]
+}

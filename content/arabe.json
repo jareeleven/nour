@@ -79,6 +79,66 @@
       ],
       "a": 0,
       "id": "arabe-c1-8"
+    },
+    {
+      "q": "Comment dit-on « chat » en arabe ?",
+      "options": [
+        "قطة",
+        "كلب",
+        "طائر"
+      ],
+      "a": 0,
+      "id": "arabe-c1-9"
+    },
+    {
+      "q": "Comment dit-on « un » en arabe ?",
+      "options": [
+        "واحد",
+        "اثنان",
+        "ثلاثة"
+      ],
+      "a": 0,
+      "id": "arabe-c1-10"
+    },
+    {
+      "q": "Comment dit-on « bonjour » en arabe ?",
+      "options": [
+        "صباح الخير",
+        "مساء الخير",
+        "مع السلامة"
+      ],
+      "a": 0,
+      "id": "arabe-c1-11"
+    },
+    {
+      "q": "Quel mot signifie « fleur » en arabe ?",
+      "options": [
+        "زهرة",
+        "شجرة",
+        "ورقة"
+      ],
+      "a": 0,
+      "id": "arabe-c1-12"
+    },
+    {
+      "q": "Comment dit-on « pomme » en arabe ?",
+      "options": [
+        "تفاحة",
+        "برتقالة",
+        "موزة"
+      ],
+      "a": 0,
+      "id": "arabe-c1-13"
+    },
+    {
+      "q": "Quel mot signifie « ami » en arabe ?",
+      "options": [
+        "صديق",
+        "غريب",
+        "معلم"
+      ],
+      "a": 0,
+      "id": "arabe-c1-14"
     }
   ],
   "c2": [
@@ -161,6 +221,66 @@
       ],
       "a": 0,
       "id": "arabe-c2-8"
+    },
+    {
+      "q": "Quel est le pluriel de « بنت » (fille) ?",
+      "options": [
+        "بنات",
+        "أولاد",
+        "رجال"
+      ],
+      "a": 0,
+      "id": "arabe-c2-9"
+    },
+    {
+      "q": "Complète : أنا ... إلى السوق (Je vais au marché)",
+      "options": [
+        "أذهب",
+        "يذهب",
+        "تذهب"
+      ],
+      "a": 0,
+      "id": "arabe-c2-10"
+    },
+    {
+      "q": "Quel est le contraire de « فوق » (au-dessus) ?",
+      "options": [
+        "تحت",
+        "بجانب",
+        "أمام"
+      ],
+      "a": 0,
+      "id": "arabe-c2-11"
+    },
+    {
+      "q": "Quel est le mot pour « professeur » (homme) en arabe ?",
+      "options": [
+        "معلم",
+        "معلمة",
+        "طالب"
+      ],
+      "a": 0,
+      "id": "arabe-c2-12"
+    },
+    {
+      "q": "Comment dit-on « aujourd'hui » en arabe ?",
+      "options": [
+        "اليوم",
+        "غدا",
+        "أمس"
+      ],
+      "a": 0,
+      "id": "arabe-c2-13"
+    },
+    {
+      "q": "Quel est le pluriel de « مدينة » (ville) ?",
+      "options": [
+        "مدن",
+        "مدينات",
+        "مدينون"
+      ],
+      "a": 0,
+      "id": "arabe-c2-14"
     }
   ],
   "college": [
@@ -243,6 +363,66 @@
       ],
       "a": 0,
       "id": "arabe-college-8"
+    },
+    {
+      "q": "Quel est le temps du verbe dans « ذهبَ » (il est allé) ?",
+      "options": [
+        "Le passé",
+        "Le présent",
+        "L'impératif"
+      ],
+      "a": 0,
+      "id": "arabe-college-9"
+    },
+    {
+      "q": "Quelle est la fonction de « الكتابَ » dans « قرأ الولدُ الكتابَ » ?",
+      "options": [
+        "Complément d'objet direct",
+        "Sujet",
+        "Adjectif"
+      ],
+      "a": 0,
+      "id": "arabe-college-10"
+    },
+    {
+      "q": "Quel est le sens du mot « الأمانة » ?",
+      "options": [
+        "La fiabilité / l'honnêteté",
+        "La colère",
+        "La rapidité"
+      ],
+      "a": 0,
+      "id": "arabe-college-11"
+    },
+    {
+      "q": "Quelle est la forme correcte du duel de « طالب » (étudiant) ?",
+      "options": [
+        "طالبان",
+        "طلاب",
+        "طالبات"
+      ],
+      "a": 0,
+      "id": "arabe-college-12"
+    },
+    {
+      "q": "Quel est l'antonyme de « النجاح » (le succès) ?",
+      "options": [
+        "الفشل",
+        "السعادة",
+        "القوة"
+      ],
+      "a": 0,
+      "id": "arabe-college-13"
+    },
+    {
+      "q": "Quel est le sens du mot « التعاون » ?",
+      "options": [
+        "التعاون",
+        "الوحدة",
+        "الكسل"
+      ],
+      "a": 1,
+      "id": "arabe-college-14"
     }
   ]
 }

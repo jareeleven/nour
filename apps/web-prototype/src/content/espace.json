@@ -1,0 +1,428 @@
+{
+  "c1": [
+    {
+      "q": "Quelle est la planète la plus proche du Soleil ?",
+      "options": [
+        "Mercure",
+        "Vénus",
+        "Mars"
+      ],
+      "a": 0,
+      "id": "espace-c1-1"
+    },
+    {
+      "q": "Combien y a-t-il de planètes dans le système solaire ?",
+      "options": [
+        "8",
+        "9",
+        "7"
+      ],
+      "a": 0,
+      "id": "espace-c1-2"
+    },
+    {
+      "q": "Quelle est la plus grosse planète du système solaire ?",
+      "options": [
+        "Jupiter",
+        "Mercure",
+        "Terre"
+      ],
+      "a": 0,
+      "id": "espace-c1-3"
+    },
+    {
+      "q": "Comment appelle-t-on l'engin qui transporte les astronautes dans l'espace ?",
+      "options": [
+        "Une fusée",
+        "Un avion",
+        "Un bateau"
+      ],
+      "a": 0,
+      "id": "espace-c1-4"
+    },
+    {
+      "q": "Quel astre voit-on la nuit et qui change de forme ?",
+      "options": [
+        "La Lune",
+        "Le Soleil",
+        "Une comète"
+      ],
+      "a": 0,
+      "id": "espace-c1-5"
+    },
+    {
+      "q": "Sur quelle planète vivons-nous ?",
+      "options": [
+        "La Terre",
+        "Mars",
+        "Vénus"
+      ],
+      "a": 0,
+      "id": "espace-c1-6"
+    },
+    {
+      "q": "Quel est le nom du premier homme à avoir marché sur la Lune ?",
+      "options": [
+        "Neil Armstrong",
+        "Youri Gagarine",
+        "Albert Einstein"
+      ],
+      "a": 0,
+      "id": "espace-c1-7"
+    },
+    {
+      "q": "Combien de temps met la Terre à faire le tour du Soleil ?",
+      "options": [
+        "Un an",
+        "Un mois",
+        "Un jour"
+      ],
+      "a": 0,
+      "id": "espace-c1-8"
+    },
+    {
+      "q": "Combien de temps dure environ une journée sur Terre ?",
+      "options": [
+        "24 heures",
+        "12 heures",
+        "48 heures"
+      ],
+      "a": 0,
+      "id": "espace-c1-9"
+    },
+    {
+      "q": "Quel est le nom de notre planète ?",
+      "options": [
+        "La Terre",
+        "Mars",
+        "Vénus"
+      ],
+      "a": 0,
+      "id": "espace-c1-10"
+    },
+    {
+      "q": "Quel objet céleste illumine notre ciel la nuit le plus souvent ?",
+      "options": [
+        "La Lune",
+        "Le Soleil",
+        "Une comète"
+      ],
+      "a": 0,
+      "id": "espace-c1-11"
+    },
+    {
+      "q": "Quelle couleur est souvent associée au ciel de jour ?",
+      "options": [
+        "Bleu",
+        "Vert",
+        "Rouge"
+      ],
+      "a": 0,
+      "id": "espace-c1-12"
+    },
+    {
+      "q": "Quel est le nom de la combinaison portée par les astronautes ?",
+      "options": [
+        "Une combinaison spatiale",
+        "Un pyjama",
+        "Un uniforme"
+      ],
+      "a": 0,
+      "id": "espace-c1-13"
+    },
+    {
+      "q": "Quel engin permet d'observer les étoiles de près depuis la Terre ?",
+      "options": [
+        "Un télescope",
+        "Un microscope",
+        "Un stéthoscope"
+      ],
+      "a": 0,
+      "id": "espace-c1-14"
+    }
+  ],
+  "c2": [
+    {
+      "q": "Comment s'appelle notre galaxie ?",
+      "options": [
+        "La Voie lactée",
+        "Andromède",
+        "Orion"
+      ],
+      "a": 0,
+      "id": "espace-c2-1"
+    },
+    {
+      "q": "Quelle planète est surnommée « la planète rouge » ?",
+      "options": [
+        "Mars",
+        "Jupiter",
+        "Vénus"
+      ],
+      "a": 0,
+      "id": "espace-c2-2"
+    },
+    {
+      "q": "Quelle planète possède de magnifiques anneaux ?",
+      "options": [
+        "Saturne",
+        "Mercure",
+        "Terre"
+      ],
+      "a": 0,
+      "id": "espace-c2-3"
+    },
+    {
+      "q": "Combien de temps met la Lune à tourner autour de la Terre, environ ?",
+      "options": [
+        "Un mois",
+        "Un jour",
+        "Une semaine"
+      ],
+      "a": 0,
+      "id": "espace-c2-4"
+    },
+    {
+      "q": "Comment appelle-t-on un objet céleste avec une traînée lumineuse ?",
+      "options": [
+        "Une comète",
+        "Une planète",
+        "Un satellite"
+      ],
+      "a": 0,
+      "id": "espace-c2-5"
+    },
+    {
+      "q": "Quelle agence a envoyé le premier homme dans l'espace ?",
+      "options": [
+        "L'agence spatiale soviétique",
+        "La NASA",
+        "L'ESA"
+      ],
+      "a": 0,
+      "id": "espace-c2-6"
+    },
+    {
+      "q": "Quelle planète est la plus proche de la Terre ?",
+      "options": [
+        "Vénus",
+        "Mars",
+        "Mercure"
+      ],
+      "a": 0,
+      "id": "espace-c2-7"
+    },
+    {
+      "q": "Quel phénomène cause le jour et la nuit sur Terre ?",
+      "options": [
+        "La rotation de la Terre sur elle-même",
+        "La rotation de la Lune",
+        "La position des étoiles"
+      ],
+      "a": 0,
+      "id": "espace-c2-8"
+    },
+    {
+      "q": "Quelle planète est la plus éloignée du Soleil dans notre système solaire ?",
+      "options": [
+        "Neptune",
+        "Mercure",
+        "Mars"
+      ],
+      "a": 0,
+      "id": "espace-c2-9"
+    },
+    {
+      "q": "Quel phénomène cause les saisons sur Terre ?",
+      "options": [
+        "L'inclinaison de l'axe terrestre",
+        "La distance au Soleil uniquement",
+        "La Lune"
+      ],
+      "a": 0,
+      "id": "espace-c2-10"
+    },
+    {
+      "q": "Quel est le nom de la station où vivent des astronautes en orbite ?",
+      "options": [
+        "La Station Spatiale Internationale",
+        "La Lune",
+        "Mars"
+      ],
+      "a": 0,
+      "id": "espace-c2-11"
+    },
+    {
+      "q": "Quelle planète est connue pour être la plus chaude du système solaire ?",
+      "options": [
+        "Vénus",
+        "Mercure",
+        "Mars"
+      ],
+      "a": 0,
+      "id": "espace-c2-12"
+    },
+    {
+      "q": "Quel phénomène se produit quand la Lune passe devant le Soleil ?",
+      "options": [
+        "Une éclipse solaire",
+        "Une éclipse lunaire",
+        "Une aurore boréale"
+      ],
+      "a": 0,
+      "id": "espace-c2-13"
+    },
+    {
+      "q": "Quel est le nom du satellite naturel de la Terre ?",
+      "options": [
+        "La Lune",
+        "Phobos",
+        "Titan"
+      ],
+      "a": 0,
+      "id": "espace-c2-14"
+    }
+  ],
+  "college": [
+    {
+      "q": "Quelle est l'étoile la plus proche de la Terre ?",
+      "options": [
+        "Le Soleil",
+        "Proxima Centauri",
+        "Sirius"
+      ],
+      "a": 0,
+      "id": "espace-college-1"
+    },
+    {
+      "q": "Combien de temps la lumière du Soleil met-elle à atteindre la Terre ?",
+      "options": [
+        "Environ 8 minutes",
+        "Environ 8 secondes",
+        "Environ 8 heures"
+      ],
+      "a": 0,
+      "id": "espace-college-2"
+    },
+    {
+      "q": "Quel est le nom de la théorie qui explique l'origine de l'Univers ?",
+      "options": [
+        "Le Big Bang",
+        "La dérive des continents",
+        "La photosynthèse"
+      ],
+      "a": 0,
+      "id": "espace-college-3"
+    },
+    {
+      "q": "Quelle planète est surnommée « la jumelle de la Terre » en raison de sa taille ?",
+      "options": [
+        "Vénus",
+        "Mars",
+        "Jupiter"
+      ],
+      "a": 0,
+      "id": "espace-college-4"
+    },
+    {
+      "q": "Qu'est-ce qu'un trou noir ?",
+      "options": [
+        "Une région de l'espace à l'attraction gravitationnelle extrême",
+        "Une étoile filante",
+        "Un satellite artificiel"
+      ],
+      "a": 0,
+      "id": "espace-college-5"
+    },
+    {
+      "q": "Quelle est l'étoile autour de laquelle tourne notre système solaire ?",
+      "options": [
+        "Le Soleil",
+        "Sirius",
+        "Proxima Centauri"
+      ],
+      "a": 0,
+      "id": "espace-college-6"
+    },
+    {
+      "q": "Quel gaz compose principalement le Soleil ?",
+      "options": [
+        "L'hydrogène",
+        "L'oxygène",
+        "Le carbone"
+      ],
+      "a": 0,
+      "id": "espace-college-7"
+    },
+    {
+      "q": "Quel satellite artificiel permet le GPS et les communications ?",
+      "options": [
+        "Un satellite",
+        "Une comète",
+        "Un astéroïde"
+      ],
+      "a": 0,
+      "id": "espace-college-8"
+    },
+    {
+      "q": "Quelle est la vitesse approximative de la lumière ?",
+      "options": [
+        "300 000 km/s",
+        "300 km/s",
+        "3 000 km/s"
+      ],
+      "a": 0,
+      "id": "espace-college-9"
+    },
+    {
+      "q": "Quel télescope spatial a permis d'observer des galaxies lointaines depuis les années 1990 ?",
+      "options": [
+        "Le télescope Hubble",
+        "Le télescope Galileo",
+        "Le microscope électronique"
+      ],
+      "a": 0,
+      "id": "espace-college-10"
+    },
+    {
+      "q": "Comment appelle-t-on l'explosion finale de certaines étoiles ?",
+      "options": [
+        "Une supernova",
+        "Une éclipse",
+        "Une comète"
+      ],
+      "a": 0,
+      "id": "espace-college-11"
+    },
+    {
+      "q": "Combien de temps met la lumière du Soleil pour atteindre Mars, environ ?",
+      "options": [
+        "Environ 13 minutes",
+        "Environ 1 minute",
+        "Environ 1 heure"
+      ],
+      "a": 0,
+      "id": "espace-college-12"
+    },
+    {
+      "q": "Quel est le nom de la galaxie la plus proche de la Voie lactée ?",
+      "options": [
+        "Andromède",
+        "Orion",
+        "La Croix du Sud"
+      ],
+      "a": 0,
+      "id": "espace-college-13"
+    },
+    {
+      "q": "Quelle mission a permis les premiers pas de l'homme sur la Lune, en 1969 ?",
+      "options": [
+        "Apollo 11",
+        "Spoutnik 1",
+        "Voyager 1"
+      ],
+      "a": 0,
+      "id": "espace-college-14"
+    }
+  ]
+}
