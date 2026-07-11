@@ -1,67 +1,60 @@
 # -*- coding: utf-8 -*-
+"""
+Transforms the trilingual story source (scripts/data/nour-histoires-source.json
+— FR/AR/EN, 40 stories with theme/niveau/titre/texte/morale) into the app's
+stories.json schema: { id, theme, niveau, icon, title{fr,ar,en}, text{fr,ar,en},
+morale{fr,ar,en} }.
+
+Re-run this after editing scripts/data/nour-histoires-source.json (e.g. to add
+a next batch of stories) to refresh stories/stories.json and the app's bundled
+copy in one step.
+"""
 import json, os
 
+SRC = "/home/claude/nour-repo/scripts/data/nour-histoires-source.json"
 OUT = "/home/claude/nour-repo/stories"
 OUT_APP = "/home/claude/nour-repo/apps/web-prototype/src/stories"
 os.makedirs(OUT, exist_ok=True)
 os.makedirs(OUT_APP, exist_ok=True)
 
-STORIES = [
-    {"id": "fennec-puits", "icon": "🦊", "theme": "solidarité", "title": "Le Petit Fennec et le Puits du Désert",
-     "text": "Dans les dunes dorées du Sahara, un jeune fennec trouva un puits presque à sec. Plutôt que de garder l'eau pour lui seul, il appela les autres animaux de l'oasis à venir partager. « L'eau, comme le savoir, grandit quand on la partage », lui avait appris sa mère. Ce jour-là, la caravane d'un vieux chamelier passa par là, épuisée par la chaleur. Le fennec les guida vers le puits sans hésiter. Le chamelier, reconnaissant, lui offrit une datte et un sourire. Depuis, on raconte que les fennecs généreux ne manquent jamais d'amis dans le désert."},
-    {"id": "yasmine-aid", "icon": "🌙", "theme": "générosité", "title": "Yasmine et le Jour de l'Aïd",
-     "text": "La veille de l'Aïd, Yasmine aidait sa grand-mère à préparer des gâteaux au miel et aux amandes. « Pourquoi en faire autant ? » demanda-t-elle. Sa grand-mère sourit : « Une part pour nous, une part pour la famille, et une part pour ceux qui ont moins que nous. » Le lendemain, Yasmine porta elle-même un plateau chez une voisine âgée qui vivait seule. En voyant le sourire de la vieille dame, Yasmine comprit que la vraie joie de l'Aïd n'était pas dans les gâteaux, mais dans les cœurs que l'on réchauffe."},
-    {"id": "olivier-kabylie", "icon": "🫒", "theme": "patience", "title": "La Légende de l'Olivier de Kabylie",
-     "text": "Sur une colline de Kabylie poussait un olivier planté par un grand-père pour son petit-fils, Mounir. « Il ne donnera pas de fruits avant des années », grommela Mounir, impatient. « La patience est aussi une récolte », répondit le grand-père. Chaque année, Mounir arrosait l'arbre sans faute. Le jour où l'olivier donna enfin ses premières olives, Mounir comprit que certaines des plus belles choses de la vie demandent du temps, du soin, et le respect de ceux qui nous ont montré le chemin."},
-    {"id": "amine-vendredi", "icon": "🕌", "theme": "communauté", "title": "Amine et la Prière du Vendredi",
-     "text": "Chaque vendredi, Amine accompagnait son père à la mosquée du quartier. Il aimait s'asseoir près de lui, écouter le silence avant la prière, et saluer les voisins qu'il connaissait depuis toujours. Un jour, il demanda à son père pourquoi tant de gens se rassemblaient au même endroit. « Pour se souvenir, ensemble, que nous faisons tous partie d'une même communauté », dit son père. Amine repartit ce jour-là un peu plus grand, fier de faire partie de quelque chose de plus vaste que lui."},
-    {"id": "marche-casbah", "icon": "🏺", "theme": "honnêteté", "title": "Le Marché de la Casbah",
-     "text": "Au marché de la Casbah, le jeune Karim aidait son oncle épicier. Un client lui tendit un billet et repartit vite sans attendre sa monnaie. Karim aurait pu la garder, mais il courut dans la ruelle pour la lui rendre. « La confiance vaut plus que quelques pièces », lui avait toujours dit son oncle. Le client, touché, revint chaque semaine acheter chez eux, et raconta à tout le quartier l'honnêteté du jeune Karim."},
-    {"id": "djamila-courage", "icon": "🦁", "theme": "courage", "title": "Le Courage de Djamila",
-     "text": "À l'école, un groupe d'enfants se moquait souvent d'un nouvel élève à cause de son accent. Djamila, d'ordinaire discrète, sentit son cœur battre fort. Elle s'avança et dit calmement : « Ce n'est pas drôle, arrêtez. » Personne ne s'y attendait, pas même elle. Le silence tomba, puis un autre enfant vint s'asseoir à côté du nouvel élève. Djamila apprit ce jour-là que le courage n'est pas de ne jamais avoir peur, mais de faire ce qui est juste malgré la peur."},
-    {"id": "sami-partage", "icon": "🍞", "theme": "partage", "title": "Sami et le Secret du Partage",
-     "text": "Sami revenait de l'école avec un grand sandwich préparé par sa mère. En chemin, il croisa un camarade qui n'avait rien à manger ce jour-là. Sans hésiter, Sami coupa son sandwich en deux. « Ce n'est pas grand-chose », dit-il en souriant. Mais pour son camarade, ce geste comptait énormément. Le soir, Sami raconta l'histoire à son père, qui lui dit : « Le pain partagé nourrit deux fois : le corps, et le cœur de celui qui donne. »"},
-    {"id": "sage-medina", "icon": "📿", "theme": "sagesse", "title": "Le Vieux Sage de la Médina",
-     "text": "Dans une ruelle de la vieille ville, un vieil homme réparait des babouches depuis toujours. Les enfants venaient souvent lui poser des questions, car il avait réponse à tout, ou presque. Un jour, un garçon lui demanda : « Comment devient-on sage ? » Le vieil homme sourit : « En écoutant plus qu'on ne parle, en observant plus qu'on ne juge, et en apprenant de chaque erreur sans en avoir honte. » Le garçon repartit songeur, et revint souvent s'asseoir près de lui, simplement pour écouter."},
-    {"id": "riyad-promesse", "icon": "🤝", "theme": "parole donnée", "title": "La Promesse de Riyad",
-     "text": "Riyad avait promis à son petit frère de l'emmener jouer au ballon après l'école. Mais ses amis l'invitèrent à un match plus loin, bien plus tentant. Riyad hésita, puis se souvint des mots de sa grand-mère : « Une promesse tenue vaut plus qu'un plaisir immédiat. » Il joua avec son petit frère comme prévu, et ce dernier, fier et heureux, ne l'oublia jamais. Riyad comprit que la confiance des gens qu'on aime se construit précisément dans ces petits choix."},
-    {"id": "nour-etoile-sahara", "icon": "⭐", "theme": "persévérance", "title": "Nour et l'Étoile du Sahara",
-     "text": "Perdue loin de son campement un soir, la petite Nour eut peur dans l'immensité du désert. Son grand-père lui avait appris à repérer l'étoile polaire pour retrouver son chemin. Malgré la nuit et la fatigue, elle leva les yeux, chercha l'étoile la plus stable du ciel, et avança pas à pas dans sa direction. Elle retrouva le campement avant l'aube. « Même dans le noir, dit-elle plus tard, il y a toujours un point fixe si on prend le temps de le chercher. »"},
-    {"id": "puits-asseche", "icon": "🪣", "theme": "entraide", "title": "Les Trois Amis et le Puits Asséché",
-     "text": "Trois amis d'un même village découvrirent que leur puits s'était asséché après une longue sécheresse. Chacun voulait creuser de son côté, sans succès. Ils décidèrent finalement d'unir leurs forces et de creuser ensemble, au même endroit, en se relayant. Après des heures d'efforts partagés, l'eau jaillit enfin. « Seuls, nous aurions abandonné », dit l'un d'eux. Le village entier profita de cette eau, et les trois amis comprirent que l'union des efforts accomplit ce que la solitude ne peut réussir."},
-    {"id": "petit-berger", "icon": "🐑", "theme": "humilité", "title": "Le Petit Berger et la Patience",
-     "text": "Un jeune berger rêvait de posséder le plus grand troupeau de la région. Chaque jour, il comparait ses moutons à ceux des autres, frustré de ne pas en avoir davantage. Un vieux berger le vit un jour et lui dit : « Regarde plutôt comme tes moutons sont bien portants, toi qui prends soin d'eux avec tant d'attention. » Le jeune berger comprit alors que la vraie richesse n'était pas dans la comparaison, mais dans le soin apporté à ce que l'on a déjà."},
-    {"id": "aicha-aines", "icon": "🌿", "theme": "respect", "title": "Aïcha et le Respect des Aînés",
-     "text": "Aïcha trouvait parfois les histoires de sa grand-mère longues et répétitives. Un jour, pressée de sortir jouer, elle l'interrompit sans le vouloir. Sa mère lui rappela doucement : « Chaque histoire de grand-mère porte une leçon qu'elle a mis toute une vie à apprendre. » Aïcha revint s'asseoir et écouta jusqu'au bout. Ce jour-là, l'histoire parlait justement de patience envers les anciens. Aïcha sourit, comprenant que le respect des aînés était aussi une façon de recevoir leur sagesse."},
-    {"id": "marchand-ghardaia", "icon": "⚖️", "theme": "honnêteté", "title": "Le Marchand Honnête de Ghardaïa",
-     "text": "Au grand marché de Ghardaïa, un marchand de tissus était connu pour ne jamais tromper ses clients sur la qualité ou le prix, même quand personne ne pouvait vérifier. Un jeune apprenti lui demanda pourquoi il ne profitait jamais d'un client pressé ou peu attentif. Le marchand répondit : « Ma réputation vaut plus que le profit d'un seul jour. Un client honnêtement servi revient, et en amène dix autres. » Des années plus tard, sa boutique était la plus fréquentée de tout le marché."},
-    {"id": "karim-vendredi", "icon": "💛", "theme": "générosité", "title": "Karim et le Don du Vendredi",
-     "text": "Chaque vendredi, après la prière, Karim mettait de côté une petite pièce dans une boîte. Ce n'était pas grand-chose, mais avec le temps, la boîte se remplit. Quand l'hiver fut particulièrement rude, Karim et sa famille utilisèrent cet argent pour offrir des couvertures à une famille du quartier dans le besoin. « Ce n'est pas la taille du don qui compte, lui dit son père, c'est la régularité du cœur qui donne. » Karim continua sa boîte du vendredi, année après année."},
-    {"id": "malika-tisserand", "icon": "🧶", "theme": "savoir-faire", "title": "Malika et la Leçon du Tisserand",
-     "text": "Malika observait sa tante tisser un tapis kabyle depuis des semaines, fil après fil, motif après motif. « Ça prend tellement de temps ! » soupira-t-elle. Sa tante répondit sans lever les yeux : « Chaque geste que je fais aujourd'hui, ma propre grand-mère me l'a appris. Ce tapis porte notre histoire, pas seulement de la laine. » Des mois plus tard, en voyant le tapis fini, Malika comprit que le savoir-faire patient d'un artisan est une forme de mémoire vivante, transmise avec amour d'une génération à l'autre."},
-    {"id": "bilal-jeune", "icon": "🌅", "theme": "effort", "title": "Le Premier Jeûne de Bilal",
-     "text": "Pour la première fois, Bilal voulut essayer de jeûner une demi-journée pendant le Ramadan, comme les grands. Vers midi, il eut faim et fut tenté d'abandonner. Sa mère s'assit près de lui : « Tu peux t'arrêter si c'est trop difficile, l'important est d'essayer avec le cœur, pas de se forcer. » Encouragé, Bilal tint jusqu'au moment prévu. Le soir, toute la famille l'applaudit à table. Bilal comprit que la force ne venait pas de la faim endurée, mais du soutien de ceux qui l'entouraient."},
-    {"id": "amandiers-blida", "icon": "🌸", "theme": "courage", "title": "Les Amandiers de Blida",
-     "text": "Adam avait planté un amandier qui ne fleurit pas la première année. Déçu, il voulut l'arracher. Son grand-père l'en empêcha : « Un arbre qui ne fleurit pas encore n'est pas un arbre mort, c'est un arbre qui apprend son sol. » Adam patienta une saison de plus, arrosant sans grande conviction. Au printemps suivant, l'amandier se couvrit de fleurs roses et blanches. Adam apprit que recommencer après un échec demande souvent plus de courage que de réussir du premier coup."},
-    {"id": "nadia-classe", "icon": "🎓", "theme": "respect", "title": "Nadia et la Salle de Classe Silencieuse",
-     "text": "Nadia aimait bavarder pendant les explications de sa maîtresse. Un jour, celle-ci lui dit calmement : « Chaque minute où je parle et que tu n'écoutes pas, c'est une minute que je ne peux pas te redonner. » Nadia se sentit un peu honteuse, mais comprit le message. Le lendemain, elle écouta attentivement, et comprit enfin une leçon de mathématiques qui lui résistait depuis des semaines. Elle réalisa que le respect envers un enseignant est aussi un cadeau qu'on se fait à soi-même."},
-    {"id": "pecheur-annaba", "icon": "🎣", "theme": "responsabilité", "title": "Le Secret du Vieux Pêcheur d'Annaba",
-     "text": "En aidant un pêcheur d'Annaba à réparer son filet, le jeune Yacine le déchira encore plus par maladresse. Il eut envie de fuir sans rien dire. Mais il revint vers le pêcheur, penaud : « C'est moi qui ai abîmé le filet, je suis désolé. » Le vieil homme sourit : « Tu viens de me montrer quelque chose de plus précieux qu'un filet intact : un garçon honnête. » Ensemble, ils réparèrent le filet. Yacine comprit qu'assumer une erreur ouvre plus de portes qu'elle n'en ferme."},
-    {"id": "farid-chien", "icon": "🐾", "theme": "bienveillance", "title": "Farid et le Chien Perdu",
-     "text": "En rentrant de l'école, Farid trouva un chien errant, affamé et apeuré, caché sous une voiture. Certains enfants du quartier lui jetaient des pierres pour s'amuser. Farid, lui, lui apporta de l'eau et un morceau de pain. « Pourquoi tu fais ça pour un chien de la rue ? » lui demanda un camarade. « Parce qu'il a faim, et que je peux l'aider », répondit simplement Farid. Il apprit à son ami que la bienveillance envers les êtres vivants, même les plus petits, ne se mesure pas à ce qu'on reçoit en retour."},
-    {"id": "danse-dunes", "icon": "🏜️", "theme": "respect de la nature", "title": "La Danse des Dunes",
-     "text": "Lors d'un pique-nique familial dans le désert près de Timimoun, Sarah vit des touristes laisser des bouteilles en plastique derrière eux. Elle en parla à son grand-père, guide du désert depuis toujours. « Le Sahara nous nourrit et nous émerveille depuis toujours, dit-il, on ne salit pas la maison de ceux qui nous accueillent. » Ensemble, ils ramassèrent les déchets avant de repartir. Sarah comprit que respecter la nature, même dans l'immensité du désert, commence toujours par de petits gestes personnels."},
-    {"id": "cahier-sami", "icon": "📓", "theme": "diligence", "title": "Le Cahier de Sami",
-     "text": "Sami n'était pas le meilleur élève de sa classe, mais il tenait un cahier où il notait chaque erreur qu'il faisait pour ne pas la refaire. Un camarade se moqua : « À quoi bon, tu n'es pas doué de toute façon. » Sami continua malgré tout, patiemment, semaine après semaine. À la fin de l'année, ses notes avaient nettement progressé, plus que celles de certains élèves plus « doués » mais moins appliqués. Sami avait appris que la régularité et l'humilité valent souvent mieux qu'un talent qu'on n'entretient pas."},
-    {"id": "lina-questions", "icon": "❓", "theme": "curiosité", "title": "Lina et les Trois Questions du Vendredi",
-     "text": "Chaque vendredi après la prière, Lina posait trois questions à son grand-père : une sur le monde, une sur l'histoire, une sur la religion. « Tu poses beaucoup de questions », lui dit-il un jour en souriant. « C'est mal ? » demanda Lina, inquiète. « Au contraire, répondit-il, chercher à comprendre est une marque de respect envers le savoir. Ne cesse jamais de demander pourquoi. » Lina continua ses questions du vendredi toute son enfance, et devint, plus tard, celle à qui les autres enfants du quartier venaient poser les leurs."},
-    {"id": "berger-etoile-matin", "icon": "🌄", "theme": "espoir", "title": "Le Berger et l'Étoile du Matin",
-     "text": "Après une nuit très froide passée à surveiller son troupeau dans les hauteurs des Aurès, le jeune Idir se sentait épuisé et découragé. Son père lui montra l'horizon : « Regarde, l'étoile du matin annonce toujours que la nuit la plus dure touche à sa fin. » Peu après, le soleil se leva, réchauffant lentement la montagne. Idir se souvint de cette leçon chaque fois qu'il traversait un moment difficile : même la nuit la plus longue finit par céder la place à la lumière."},
-]
+# Icon assigned per story id, based on its subject. Falls back to a
+# theme-level icon for any story id not explicitly listed (e.g. future
+# additions to the source file).
+ICONS = {
+    "hist-01": "🐑", "hist-02": "🌱", "hist-03": "🍞", "hist-04": "🐕",
+    "hist-05": "🌳", "hist-06": "🦁", "hist-07": "🏞️", "hist-08": "🐣",
+    "hist-09": "🧓", "hist-10": "🌲", "hist-11": "🏺", "hist-12": "🐱",
+    "hist-13": "🌾", "hist-14": "🐢", "hist-15": "🦌", "hist-16": "🐟",
+    "hist-17": "👑", "hist-18": "🐜", "hist-19": "🫒", "hist-20": "🐪",
+    "hist-21": "🧵", "hist-22": "🏛️", "hist-23": "🐴", "hist-24": "💧",
+    "hist-25": "🚶", "hist-26": "🥣", "hist-27": "🦅", "hist-28": "🐝",
+    "hist-29": "🤫", "hist-30": "💰", "hist-31": "🧣", "hist-32": "🦔",
+    "hist-33": "🌷", "hist-34": "🏃", "hist-35": "📦", "hist-36": "🐏",
+    "hist-37": "🏫", "hist-38": "⛲", "hist-39": "🔨", "hist-40": "🪨",
+}
+THEME_FALLBACK_ICON = {
+    "sagesse": "🦉", "valeurs": "⚖️", "humanite": "🤝",
+    "nature": "🌿", "animaux": "🐾",
+}
+
+with open(SRC, encoding="utf-8") as f:
+    source = json.load(f)
+
+stories = []
+for h in source["histoires"]:
+    stories.append({
+        "id": h["id"],
+        "theme": h["theme"],
+        "niveau": h["niveau"],  # "6-9" or "9-13", source-language age band
+        "icon": ICONS.get(h["id"], THEME_FALLBACK_ICON.get(h["theme"], "📖")),
+        "title": h["titre"],
+        "text": h["texte"],
+        "morale": h["morale"],
+    })
 
 with open(os.path.join(OUT, "stories.json"), "w", encoding="utf-8") as f:
-    json.dump(STORIES, f, ensure_ascii=False, indent=2)
+    json.dump(stories, f, ensure_ascii=False, indent=2)
 with open(os.path.join(OUT_APP, "stories.json"), "w", encoding="utf-8") as f:
-    json.dump(STORIES, f, ensure_ascii=False, indent=2)
+    json.dump(stories, f, ensure_ascii=False, indent=2)
 
-print(f"Wrote {len(STORIES)} stories (stories/ + app copy).")
+print(f"Wrote {len(stories)} trilingual stories (stories/ + app copy).")

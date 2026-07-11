@@ -22,7 +22,11 @@ nour-repo/
 │                             (générée automatiquement, voir plus bas).
 ├── stories/                 Histoires courtes à valeur éducative
 │                             (sagesse, solidarité, courage, respect, valeurs
-│                             islamiques générales). 25 histoires pilotes.
+│                             islamiques générales). 40 histoires, entièrement
+│                             trilingues (AR/FR/EN), avec une morale distincte
+│                             par histoire. Générées depuis
+│                             `scripts/data/nour-histoires-source.json` (la
+│                             source éditable) via `scripts/generate_stories.py`.
 │                             Copie synchronisée dans
 │                             apps/web-prototype/src/stories/.
 ├── functions/                Cloud Functions Firebase (calcul du score et
@@ -47,12 +51,15 @@ nour-repo/
   avec RTL en arabe, et narration audio de la mascotte via la synthèse
   vocale du navigateur, qui change de langue automatiquement.
 - **La banque de contenu** (`content/`, `stories/`) : 420 questions
-  vérifiables (10 royaumes × 3 cycles × 14 questions), 25 histoires
-  originales. C'est un socle solide, pas encore "des milliers" — voir plus
-  bas comment l'étendre correctement. Le prototype web charge ce contenu
-  dynamiquement (`import.meta.glob`) depuis `apps/web-prototype/src/content/`
-  — il n'est plus codé en dur dans le composant, donc régénérer `content/`
-  (via le script Python) met l'app à jour automatiquement.
+  vérifiables (10 royaumes × 3 cycles × 14 questions), et **40 histoires
+  entièrement trilingues** (AR/FR/EN, avec morale et niveau d'âge par
+  histoire). C'est un socle solide, pas encore "des milliers" pour les
+  questions — voir plus bas comment l'étendre correctement. Le prototype web
+  charge tout ce contenu dynamiquement (`import.meta.glob` pour les
+  questions, import direct pour les histoires) depuis
+  `apps/web-prototype/src/content/` et `.../src/stories/` — rien n'est plus
+  codé en dur dans le composant, donc régénérer `content/` ou `stories/`
+  (via les scripts Python) met l'app à jour automatiquement.
 - **Le schéma Firestore + les règles de sécurité** : structure prête à
   recevoir ce contenu et à protéger les profils enfants.
 - **Les Cloud Functions** : le calcul du score/XP se fait côté serveur
@@ -93,6 +100,22 @@ nour-repo/
    voir le plan de lancement pour les options et les coûts.
 5. **Paiement, distribution, école pilote** : voir le document
    `NOUR-plan-de-lancement.docx` fourni séparément.
+
+## Note sur les scripts d'import alternatifs
+
+Si on vous a fourni un script `import-nour-content.js` avec un fichier
+`nour-questions-trilingue.json`, sachez qu'il utilise une structure
+Firestore différente (`content_questions/{categorie}/items/{id}` et
+`content_stories/{id}` avec des champs en français comme `question`,
+`reponse`, `titre`, `texte`) — incompatible avec la structure déjà en place
+ici (`kingdoms/{id}/questions/{id}` et `stories/{id}`, régies par
+`firestore.rules`). Faire cohabiter les deux créerait deux bases de contenu
+parallèles et désynchronisées. Le contenu des histoires trilingues a donc
+été repris et adapté au schéma existant (`scripts/generate_stories.py`) au
+lieu d'ajouter un second pipeline d'import. Si un futur lot de contenu (par
+exemple les questions trilingues) arrive dans ce même format alternatif,
+il faudra soit l'adapter au schéma existant, soit migrer tout le projet
+vers le nouveau schéma — pas les deux en parallèle.
 
 ## Lancer le prototype web en local
 

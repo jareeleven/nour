@@ -1,0 +1,837 @@
+{
+  "application": "Nour",
+  "description": {
+    "fr": "Recueil trilingue d'histoires courtes pour enfants de 6 à 13 ans, inspirant les bonnes valeurs, la sagesse, l'amour de la nature et des animaux, et l'humanité.",
+    "ar": "مجموعة ثلاثية اللغة من القصص القصيرة للأطفال من 6 إلى 13 سنة، تلهم القيم الحسنة والحكمة وحب الطبيعة والحيوانات والإنسانية.",
+    "en": "Trilingual collection of short stories for children aged 6 to 13, inspiring good values, wisdom, love of nature and animals, and humanity."
+  },
+  "themes": {
+    "valeurs": {
+      "fr": "Valeurs (honnêteté, partage, respect, patience)",
+      "ar": "القيم (الصدق، المشاركة، الاحترام، الصبر)",
+      "en": "Values (honesty, sharing, respect, patience)"
+    },
+    "humanite": {
+      "fr": "Humanité (entraide, générosité, compassion)",
+      "ar": "الإنسانية (التعاون، الكرم، التعاطف)",
+      "en": "Humanity (mutual aid, generosity, compassion)"
+    },
+    "nature": {
+      "fr": "Amour de la nature et de l'environnement",
+      "ar": "حب الطبيعة والبيئة",
+      "en": "Love of nature and the environment"
+    },
+    "animaux": {
+      "fr": "Amour et respect des animaux",
+      "ar": "حب واحترام الحيوانات",
+      "en": "Love and respect for animals"
+    },
+    "sagesse": {
+      "fr": "Sagesse (réflexion, humilité, bon sens)",
+      "ar": "الحكمة (التأمل، التواضع، الحس السليم)",
+      "en": "Wisdom (reflection, humility, common sense)"
+    }
+  },
+  "histoires": [
+    {
+      "id": "hist-01",
+      "theme": "valeurs",
+      "niveau": "6-9",
+      "titre": {
+        "fr": "Le petit berger et le mensonge",
+        "ar": "الراعي الصغير والكذبة",
+        "en": "The Little Shepherd and the Lie"
+      },
+      "morale": {
+        "fr": "Un mensonge, même pour rire, peut faire perdre la confiance des autres pour longtemps. La vérité est le trésor le plus précieux qu'on puisse offrir.",
+        "ar": "الكذبة، حتى لو كانت للمزاح، قد تفقدنا ثقة الآخرين لمدة طويلة. الصدق هو أثمن كنز يمكن أن نقدمه.",
+        "en": "A lie, even for fun, can make others lose trust for a long time. Truth is the most precious treasure one can offer."
+      },
+      "texte": {
+        "fr": "Dans un petit village niché entre les collines, vivait un jeune berger nommé Amine. Un jour, pour s'amuser, il cria de toutes ses forces : « Au loup ! Au loup ! » Les villageois accoururent, armés de bâtons, mais ne trouvèrent aucun loup. Amine éclata de rire, fier de sa blague. Le lendemain, il recommença, et encore une fois, les villageois se déplacèrent pour rien. Le troisième jour, un vrai loup surgit et attaqua le troupeau. Amine cria de toutes ses forces, mais personne ne vint : les villageois pensaient à une nouvelle plaisanterie. Amine perdit plusieurs moutons ce jour-là, et surtout, il perdit la confiance de tout le village. Il fallut de longs mois avant que les gens ne recommencent à croire en sa parole.",
+        "ar": "في قرية صغيرة تقع بين التلال، كان يعيش راعٍ صغير اسمه أمين. في أحد الأيام، وللمزاح، صرخ بأعلى صوته: «الذئب! الذئب!» فهرع القرويون حاملين العصي، لكنهم لم يجدوا أي ذئب. ضحك أمين بشدة، فخورا بمزحته. في اليوم التالي، كرر نفس الأمر، وتحرك القرويون من جديد دون فائدة. في اليوم الثالث، ظهر ذئب حقيقي وهاجم القطيع. صرخ أمين بأعلى صوته، لكن لم يأتِ أحد: كان القرويون يظنون أنها مزحة جديدة. فقد أمين عدة خراف في ذلك اليوم، والأهم من ذلك، فقد ثقة القرية بأكملها. استغرق الأمر أشهرا طويلة قبل أن يعود الناس للثقة بكلامه.",
+        "en": "In a small village nestled between the hills, there lived a young shepherd named Amine. One day, just for fun, he shouted with all his might: \"Wolf! Wolf!\" The villagers rushed over, armed with sticks, but found no wolf at all. Amine burst out laughing, proud of his joke. The next day, he did it again, and once more the villagers came running for nothing. On the third day, a real wolf appeared and attacked the flock. Amine shouted with all his might, but no one came: the villagers thought it was another joke. Amine lost several sheep that day, and worse, he lost the trust of the whole village. It took many long months before people began to believe his words again."
+      }
+    },
+    {
+      "id": "hist-02",
+      "theme": "sagesse",
+      "niveau": "6-9",
+      "titre": {
+        "fr": "La graine et le rocher",
+        "ar": "البذرة والصخرة",
+        "en": "The Seed and the Rock"
+      },
+      "morale": {
+        "fr": "Avec de la patience et de la persévérance, même les obstacles les plus solides peuvent être surmontés.",
+        "ar": "بالصبر والمثابرة، يمكن التغلب حتى على أصعب العقبات.",
+        "en": "With patience and perseverance, even the toughest obstacles can be overcome."
+      },
+      "texte": {
+        "fr": "Une petite graine tomba par hasard dans une fissure d'un immense rocher. « Comment pourrais-je grandir ici ? » se demanda-t-elle, découragée. « Il n'y a presque pas de terre, pas d'eau, rien que la dureté de la pierre. » Mais la graine ne renonça pas. Chaque jour, elle poussait ses petites racines un peu plus profondément dans la fissure, cherchant patiemment la moindre goutte d'humidité. Des années passèrent. Un jour, un voyageur s'arrêta, stupéfait : un magnifique arbre poussait au sommet du rocher, ses racines ayant fendu la pierre elle-même. « Comment est-ce possible ? » demanda-t-il au vieux sage du village. Celui-ci répondit en souriant : « La patience et la persévérance peuvent fendre la pierre la plus dure. »",
+        "ar": "سقطت بذرة صغيرة بالصدفة في شق داخل صخرة ضخمة. تساءلت وهي محبطة: «كيف يمكن أن أنمو هنا؟ لا توجد تربة تقريبا، ولا ماء، ولا شيء سوى صلابة الحجر.» لكن البذرة لم تستسلم. كل يوم، كانت تدفع جذورها الصغيرة أعمق قليلا في الشق، باحثة بصبر عن أدنى قطرة رطوبة. مرت سنوات. وفي أحد الأيام، توقف مسافر مندهشا: كانت شجرة رائعة تنمو على قمة الصخرة، وقد شقت جذورها الحجر نفسه. سأل الحكيم العجوز في القرية: «كيف هذا ممكن؟» فأجابه الأخير مبتسما: «الصبر والمثابرة يمكنهما شق أصلب الحجارة.»",
+        "en": "A small seed happened to fall into a crack in a huge rock. \"How could I possibly grow here?\" it wondered, discouraged. \"There is barely any soil, no water, nothing but the hardness of stone.\" But the seed did not give up. Every day, it pushed its tiny roots a little deeper into the crack, patiently searching for the slightest drop of moisture. Years passed. One day, a traveler stopped, amazed: a magnificent tree was growing atop the rock, its roots having split the very stone. \"How is this possible?\" he asked the old wise man of the village. The old man smiled and replied: \"Patience and perseverance can split even the hardest stone.\""
+      }
+    },
+    {
+      "id": "hist-03",
+      "theme": "humanite",
+      "niveau": "6-9",
+      "titre": {
+        "fr": "Le partage du pain",
+        "ar": "مشاركة الخبز",
+        "en": "Sharing the Bread"
+      },
+      "morale": {
+        "fr": "Partager le peu que l'on a peut apporter plus de bonheur que de tout garder pour soi.",
+        "ar": "مشاركة القليل الذي نملكه قد تجلب سعادة أكبر من الاحتفاظ بكل شيء لأنفسنا.",
+        "en": "Sharing the little we have can bring more happiness than keeping everything for ourselves."
+      },
+      "texte": {
+        "fr": "Yasmine avait un seul morceau de pain pour son goûter. En sortant de l'école, elle croisa un petit garçon assis seul, le ventre visiblement vide, qui regardait les autres enfants manger. Sans hésiter, Yasmine s'approcha et cassa son pain en deux, lui en offrant la moitié. Le garçon la remercia avec un grand sourire, et ils partagèrent ce simple repas assis côte à côte, en riant et en discutant. Ce jour-là, Yasmine rentra chez elle le ventre à moitié vide, mais le cœur rempli d'une joie qu'elle n'avait jamais ressentie auparavant. Sa grand-mère, en l'écoutant raconter sa journée, lui dit : « Ma chérie, celui qui partage son pain ne s'appauvrit jamais, il s'enrichit d'un ami. »",
+        "ar": "كان لدى ياسمين قطعة خبز واحدة فقط لوجبتها الخفيفة. وعند خروجها من المدرسة، صادفت طفلا صغيرا يجلس وحيدا، وبطنه فارغ بوضوح، وهو ينظر إلى الأطفال الآخرين وهم يأكلون. دون تردد، اقتربت منه ياسمين وكسرت خبزها إلى نصفين، وقدمت له نصفه. شكرها الطفل بابتسامة كبيرة، وتقاسما هذه الوجبة البسيطة جالسين جنبا إلى جنب، وهما يضحكان ويتحدثان. في ذلك اليوم، عادت ياسمين إلى منزلها وبطنها نصف فارغ، لكن قلبها مليء بفرح لم تشعر به من قبل. عندما استمعت جدتها إلى قصة يومها، قالت لها: «يا عزيزتي، من يشارك خبزه لا يصبح أفقر أبدا، بل يكسب صديقا.»",
+        "en": "Yasmine had only one piece of bread for her snack. Leaving school, she came across a little boy sitting alone, his stomach clearly empty, watching the other children eat. Without hesitation, Yasmine approached him and broke her bread in two, offering him half. The boy thanked her with a big smile, and they shared this simple meal sitting side by side, laughing and chatting. That day, Yasmine went home with a half-empty stomach, but a heart filled with a joy she had never felt before. Her grandmother, listening to her recount her day, told her: \"My dear, whoever shares their bread never becomes poorer — they gain a friend.\""
+      }
+    },
+    {
+      "id": "hist-04",
+      "theme": "animaux",
+      "niveau": "6-9",
+      "titre": {
+        "fr": "Le vieux chien fidèle",
+        "ar": "الكلب العجوز الوفي",
+        "en": "The Old Faithful Dog"
+      },
+      "morale": {
+        "fr": "La loyauté et la fidélité méritent d'être honorées, surtout envers ceux qui nous ont aidés par le passé.",
+        "ar": "الوفاء والإخلاص يستحقان التكريم، خاصة تجاه من ساعدونا في الماضي.",
+        "en": "Loyalty and faithfulness deserve to be honored, especially towards those who have helped us in the past."
+      },
+      "texte": {
+        "fr": "Dans une ferme, vivait un vieux chien nommé Sultan. Trop âgé pour courir vite ou garder les troupeaux comme avant, certains disaient au fermier qu'il devrait s'en séparer. Mais le fermier refusait toujours, se souvenant du jour où Sultan, encore jeune, avait alerté toute la famille d'un incendie qui menaçait la maison en pleine nuit, sauvant ainsi tous ses habitants. Chaque soir, le fermier s'asseyait près de Sultan, le caressait doucement et lui donnait à manger en premier. « Un ami fidèle mérite le respect toute sa vie, pas seulement quand il est utile », disait-il à ses enfants. Sultan vécut ses vieux jours entouré d'amour, jusqu'à son dernier souffle, sous le grand olivier de la ferme.",
+        "ar": "في مزرعة، كان يعيش كلب عجوز اسمه سلطان. لكونه كبيرا في السن ولم يعد قادرا على الجري بسرعة أو حراسة القطعان كما كان في السابق، قال البعض للمزارع إنه يجب أن يتخلى عنه. لكن المزارع كان يرفض دائما، متذكرا اليوم الذي نبّه فيه سلطان، عندما كان صغيرا، العائلة بأكملها من حريق كان يهدد المنزل في منتصف الليل، منقذا بذلك جميع سكانه. كل مساء، كان المزارع يجلس بجانب سلطان، يداعبه برفق ويقدم له الطعام أولا. كان يقول لأبنائه: «الصديق الوفي يستحق الاحترام طوال حياته، ليس فقط عندما يكون مفيدا.» عاش سلطان أيامه الأخيرة محاطا بالحب، حتى آخر نفس له، تحت شجرة الزيتون الكبيرة في المزرعة.",
+        "en": "On a farm, there lived an old dog named Sultan. Too old to run fast or herd the flocks like before, some told the farmer he should get rid of him. But the farmer always refused, remembering the day when Sultan, still young, had alerted the whole family to a fire threatening the house in the middle of the night, saving all its inhabitants. Every evening, the farmer sat beside Sultan, gently petting him and giving him food first. \"A faithful friend deserves respect all his life, not only when he is useful,\" he told his children. Sultan lived out his final days surrounded by love, until his last breath, under the farm's great olive tree."
+      }
+    },
+    {
+      "id": "hist-05",
+      "theme": "nature",
+      "niveau": "6-9",
+      "titre": {
+        "fr": "L'arbre qui donnait tout",
+        "ar": "الشجرة التي أعطت كل شيء",
+        "en": "The Tree That Gave Everything"
+      },
+      "morale": {
+        "fr": "La nature nous offre des trésors qu'aucun argent ne peut acheter : préservons-la pour les générations futures.",
+        "ar": "الطبيعة تمنحنا كنوزا لا يمكن للمال أن يشتريها: فلنحافظ عليها للأجيال القادمة.",
+        "en": "Nature offers us treasures that no money can buy: let us preserve it for future generations."
+      },
+      "texte": {
+        "fr": "Au milieu d'un village, poussait un magnifique olivier planté par l'arrière-grand-père d'Anis. Chaque année, cet arbre offrait ses olives pour l'huile, son ombre pour se reposer pendant les chaudes journées d'été, et ses branches pour que les oiseaux y construisent leurs nids. Un jour, un promoteur proposa d'acheter le terrain pour y construire un immeuble, en abattant l'arbre. Le grand-père d'Anis refusa fermement. « Cet arbre a nourri quatre générations de notre famille, et il continuera de nourrir les générations futures. On ne peut pas remplacer cent ans de vie par des briques », dit-il. Des années plus tard, Anis, devenu grand, s'asseyait sous le même olivier avec ses propres enfants, leur racontant l'histoire de leur arrière-arrière-grand-père.",
+        "ar": "في وسط قرية، كانت تنمو شجرة زيتون رائعة زرعها جد أنيس الأكبر. كل سنة، كانت هذه الشجرة تعطي ثمارها لصنع الزيت، وظلها للاستراحة خلال أيام الصيف الحارة، وأغصانها لتبني الطيور أعشاشها فيها. في أحد الأيام، اقترح أحد المستثمرين شراء الأرض لبناء عمارة عليها، مع قطع الشجرة. رفض جد أنيس بشدة. قال: «هذه الشجرة أطعمت أربعة أجيال من عائلتنا، وستستمر في إطعام الأجيال القادمة. لا يمكن استبدال مئة سنة من الحياة بالطوب.» بعد سنوات، كان أنيس، وقد كبر، يجلس تحت نفس شجرة الزيتون مع أبنائه، يحكي لهم قصة جدهم الأكبر.",
+        "en": "In the middle of a village grew a magnificent olive tree planted by Anis's great-grandfather. Every year, this tree gave its olives for oil, its shade for resting during hot summer days, and its branches for birds to build their nests. One day, a developer offered to buy the land to build an apartment building on it, cutting down the tree. Anis's grandfather firmly refused. \"This tree has fed four generations of our family, and it will continue to feed future generations. A hundred years of life cannot be replaced by bricks,\" he said. Years later, Anis, now grown, would sit under the same olive tree with his own children, telling them the story of their great-great-grandfather."
+      }
+    },
+    {
+      "id": "hist-06",
+      "theme": "sagesse",
+      "niveau": "6-9",
+      "titre": {
+        "fr": "Le lion et la petite souris",
+        "ar": "الأسد والفأرة الصغيرة",
+        "en": "The Lion and the Little Mouse"
+      },
+      "morale": {
+        "fr": "Personne n'est trop petit pour être utile, et la bonté qu'on offre nous revient souvent quand on s'y attend le moins.",
+        "ar": "لا أحد صغير جدا لدرجة أنه لا يستطيع أن يكون مفيدا، والخير الذي نقدمه غالبا ما يعود إلينا عندما لا نتوقعه.",
+        "en": "No one is too small to be useful, and the kindness we offer often comes back to us when we least expect it."
+      },
+      "texte": {
+        "fr": "Un puissant lion dormait paisiblement dans la savane quand une petite souris, en courant, le réveilla par mégarde. Furieux, le lion attrapa la souris entre ses griffes, prêt à la dévorer. « Je te en supplie, épargne-moi », dit la souris tremblante, « et un jour, je te rendrai ce service. » Le lion éclata de rire à l'idée qu'une si petite créature puisse un jour l'aider, mais par bonté, il la laissa partir. Quelques semaines plus tard, le lion se retrouva prisonnier dans un filet tendu par des chasseurs. Il rugit de désespoir. La petite souris, entendant ses cris, accourut et rongea patiemment les cordes du filet jusqu'à libérer le grand lion. « Tu vois », dit-elle, « même le plus petit peut aider le plus grand. »",
+        "ar": "كان أسد قوي نائما بهدوء في السافانا عندما أيقظته فأرة صغيرة بالخطأ وهي تجري. غاضبا، أمسك الأسد بالفأرة بين مخالبه، مستعدا لالتهامها. قالت الفأرة المرتجفة: «أتوسل إليك، اعفُ عني، وسأرد لك هذا المعروف يوما ما.» ضحك الأسد بشدة من فكرة أن مخلوقا صغيرا كهذا يمكن أن يساعده يوما ما، لكنه من باب اللطف تركها تذهب. بعد بضعة أسابيع، وجد الأسد نفسه أسيرا في شبكة نصبها الصيادون. زأر يائسا. سمعت الفأرة الصغيرة صراخه فهرعت وقضمت حبال الشبكة بصبر حتى حررت الأسد الكبير. قالت له: «أرأيت، حتى الأصغر يمكنه مساعدة الأكبر.»",
+        "en": "A powerful lion was sleeping peacefully in the savanna when a little mouse, running by, accidentally woke him up. Furious, the lion grabbed the mouse in his claws, ready to devour it. \"Please spare me,\" said the trembling mouse, \"and one day I will return the favor.\" The lion burst out laughing at the idea that such a tiny creature could ever help him, but out of kindness, he let it go. A few weeks later, the lion found himself trapped in a net set by hunters. He roared in despair. The little mouse, hearing his cries, rushed over and patiently gnawed through the ropes of the net until it freed the great lion. \"You see,\" she said, \"even the smallest can help the biggest.\""
+      }
+    },
+    {
+      "id": "hist-07",
+      "theme": "valeurs",
+      "niveau": "9-13",
+      "titre": {
+        "fr": "La rivière et les deux voisins",
+        "ar": "النهر والجاران",
+        "en": "The River and the Two Neighbors"
+      },
+      "morale": {
+        "fr": "La coopération résout souvent des problèmes que la rivalité ne fait qu'aggraver.",
+        "ar": "التعاون غالبا ما يحل مشاكل لا يزيد التنافس إلا في تفاقمها.",
+        "en": "Cooperation often solves problems that rivalry only makes worse."
+      },
+      "texte": {
+        "fr": "Deux voisins, Karim et Farid, cultivaient chacun un champ séparé par une petite rivière. Un été particulièrement sec, l'eau se fit rare, et une dispute éclata : chacun voulait détourner le peu d'eau restante vers son propre champ. Les deux hommes, autrefois amis, cessèrent de se parler. Un vieux sage du village, voyant leur discorde, leur proposa un défi : « Travaillez ensemble pendant une semaine à creuser un canal qui irriguera équitablement vos deux champs, et je vous offrirai des graines rares qui poussent même avec très peu d'eau. » Réticents mais désespérés, les deux voisins acceptèrent. En travaillant côte à côte, ils redécouvrirent leur ancienne amitié, et à la fin de la semaine, leurs champs étaient irrigués, et leur amitié, elle aussi, avait repris racine.",
+        "ar": "كان جاران، كريم وفريد، يزرعان كل واحد منهما حقلا يفصله عن الآخر نهر صغير. في صيف شديد الجفاف، أصبحت المياه نادرة، فاندلع نزاع: كل واحد منهما أراد تحويل ما تبقى من الماء القليل إلى حقله الخاص. توقف الرجلان، اللذان كانا صديقين من قبل، عن الحديث مع بعضهما. رأى حكيم عجوز في القرية خلافهما، فاقترح عليهما تحديا: «اعملا معا لمدة أسبوع لحفر قناة تروي حقليكما بالتساوي، وسأقدم لكما بذورا نادرة تنمو حتى بقليل من الماء.» بترددٍ لكن بيأسٍ، قبل الجاران. أثناء عملهما جنبا إلى جنب، اكتشفا من جديد صداقتهما القديمة، وبنهاية الأسبوع، كان حقلاهما مرويين، وكانت صداقتهما أيضا قد نمت جذورها من جديد.",
+        "en": "Two neighbors, Karim and Farid, each farmed a field separated by a small river. During a particularly dry summer, water became scarce, and a dispute broke out: each wanted to divert what little water remained toward his own field. The two men, once friends, stopped speaking to each other. An old wise man from the village, seeing their discord, proposed a challenge: \"Work together for a week to dig a canal that will irrigate both your fields fairly, and I will give you rare seeds that grow even with very little water.\" Reluctant but desperate, the two neighbors agreed. Working side by side, they rediscovered their old friendship, and by the end of the week, their fields were irrigated, and their friendship, too, had taken root again."
+      }
+    },
+    {
+      "id": "hist-08",
+      "theme": "animaux",
+      "niveau": "6-9",
+      "titre": {
+        "fr": "L'oisillon tombé du nid",
+        "ar": "الفرخ الذي سقط من العش",
+        "en": "The Baby Bird That Fell from the Nest"
+      },
+      "morale": {
+        "fr": "Prendre soin des créatures les plus fragiles est un acte de compassion qui embellit le monde.",
+        "ar": "الاعتناء بأضعف المخلوقات هو عمل من أعمال الرحمة يجمّل العالم.",
+        "en": "Taking care of the most fragile creatures is an act of compassion that beautifies the world."
+      },
+      "texte": {
+        "fr": "En jouant dans le jardin, Nour trouva un petit oisillon tombé de son nid, incapable de voler. Son grand frère voulut le laisser là, disant que « c'est la nature, il faut le laisser ». Mais Nour, émue, décida de le recueillir dans une petite boîte tapissée de coton. Chaque jour, elle lui donnait à manger de petits vers et de l'eau à la pipette, avec une patience infinie. Après plusieurs semaines de soins attentifs, l'oisillon retrouva ses forces. Un matin ensoleillé, Nour l'emmena dans le jardin et ouvrit doucement ses mains. L'oiseau hésita, puis s'envola vers le grand arbre voisin, où sa famille l'attendait en pépiant joyeusement. Nour sourit, les larmes aux yeux, heureuse d'avoir aidé une petite vie à continuer.",
+        "ar": "بينما كانت تلعب في الحديقة، وجدت نور فرخا صغيرا سقط من عشه، غير قادر على الطيران. أراد أخوها الأكبر أن يتركه هناك، قائلا إنها «الطبيعة، يجب تركه». لكن نور، المتأثرة بحاله، قررت أن ترعاه في صندوق صغير مبطن بالقطن. كل يوم، كانت تطعمه ديدانا صغيرة وتسقيه الماء بواسطة قطارة، بصبر لا حدود له. بعد عدة أسابيع من الرعاية الدؤوبة، استعاد الفرخ قوته. في صباح مشمس، أخذته نور إلى الحديقة وفتحت يديها برفق. تردد الطائر، ثم طار نحو الشجرة الكبيرة المجاورة، حيث كانت عائلته تنتظره وهي تزقزق بفرح. ابتسمت نور، ودمعت عيناها، سعيدة لأنها ساعدت حياة صغيرة على الاستمرار.",
+        "en": "While playing in the garden, Nour found a little bird that had fallen from its nest, unable to fly. Her older brother wanted to leave it there, saying \"it's nature, we should let it be.\" But Nour, moved by its plight, decided to take it in inside a small box lined with cotton. Every day, she fed it small worms and gave it water with a dropper, with infinite patience. After several weeks of attentive care, the little bird regained its strength. One sunny morning, Nour took it to the garden and gently opened her hands. The bird hesitated, then flew off toward the big neighboring tree, where its family awaited it, chirping joyfully. Nour smiled, tears in her eyes, happy to have helped a small life continue."
+      }
+    },
+    {
+      "id": "hist-09",
+      "theme": "sagesse",
+      "niveau": "9-13",
+      "titre": {
+        "fr": "Le sage et les trois questions",
+        "ar": "الحكيم والأسئلة الثلاثة",
+        "en": "The Wise Man and the Three Questions"
+      },
+      "morale": {
+        "fr": "Le bonheur et la sagesse se trouvent souvent dans les gestes simples du moment présent.",
+        "ar": "غالبا ما توجد السعادة والحكمة في الأفعال البسيطة للحظة الحاضرة.",
+        "en": "Happiness and wisdom are often found in the simple actions of the present moment."
+      },
+      "texte": {
+        "fr": "Un jeune homme parcourut de longues distances pour rencontrer un sage réputé et lui poser trois questions : « Quel est le moment le plus important ? Quelle est la personne la plus importante ? Et quelle est l'action la plus importante ? » Le sage lui répondit calmement : « Le moment le plus important, c'est maintenant, car c'est le seul moment sur lequel tu as un pouvoir réel. La personne la plus importante, c'est celle qui se trouve devant toi en ce moment, car c'est elle que tu peux aider. Et l'action la plus importante, c'est de faire du bien à cette personne, maintenant, car c'est pour cela que nous sommes tous ici. » Le jeune homme repartit transformé, comprenant que la sagesse ne se trouve pas dans le passé ni dans le futur, mais dans l'attention portée à l'instant présent.",
+        "ar": "قطع شاب مسافات طويلة ليلتقي بحكيم مشهور ويطرح عليه ثلاثة أسئلة: «ما هي أهم لحظة؟ من هو أهم شخص؟ وما هو أهم فعل؟» أجابه الحكيم بهدوء: «أهم لحظة هي الآن، لأنها اللحظة الوحيدة التي تملك عليها سلطة حقيقية. أهم شخص هو من يقف أمامك في هذه اللحظة، لأنه من تستطيع مساعدته. وأهم فعل هو أن تفعل الخير لهذا الشخص، الآن، لأن هذا هو سبب وجودنا جميعا هنا.» غادر الشاب متحولا، مدركا أن الحكمة لا توجد في الماضي ولا في المستقبل، بل في الانتباه إلى اللحظة الحاضرة.",
+        "en": "A young man traveled a long distance to meet a renowned wise man and ask him three questions: \"What is the most important moment? Who is the most important person? And what is the most important action?\" The wise man calmly replied: \"The most important moment is now, because it is the only moment over which you have real power. The most important person is the one standing before you at this moment, because they are the one you can help. And the most important action is to do good to this person, now, because that is why we are all here.\" The young man left transformed, understanding that wisdom is not found in the past nor in the future, but in attention to the present moment."
+      }
+    },
+    {
+      "id": "hist-10",
+      "theme": "nature",
+      "niveau": "9-13",
+      "titre": {
+        "fr": "La forêt qui pleurait",
+        "ar": "الغابة التي بكت",
+        "en": "The Weeping Forest"
+      },
+      "morale": {
+        "fr": "Chacun de nous, même petit, peut agir pour protéger la nature qui nous entoure.",
+        "ar": "كل واحد منا، مهما كان صغيرا، يمكنه أن يتصرف لحماية الطبيعة المحيطة بنا.",
+        "en": "Each of us, no matter how small, can act to protect the nature around us."
+      },
+      "texte": {
+        "fr": "Il était une fois une magnifique forêt où vivaient en harmonie des centaines d'animaux : renards, oiseaux, écureuils et cerfs. Des bûcherons vinrent y abattre les arbres, un à un, sans jamais en replanter. Année après année, la forêt rétrécissait. Les animaux, privés d'abri et de nourriture, durent fuir toujours plus loin. Un petit garçon nommé Rayan, qui aimait se promener dans cette forêt avec son grand-père, remarqua le changement et fut bouleversé. Il organisa avec sa classe une grande campagne de plantation d'arbres, expliquant à chacun l'importance de la forêt pour les animaux et pour l'air que nous respirons. Des années plus tard, de jeunes arbres avaient repoussé, et les animaux, peu à peu, revinrent. Rayan, devenu adulte, continuait chaque année à planter de nouveaux arbres avec ses propres enfants.",
+        "ar": "كان يا مكان، كانت هناك غابة رائعة يعيش فيها بانسجام مئات الحيوانات: الثعالب والطيور والسناجب والغزلان. جاء الحطابون ليقطعوا الأشجار، واحدة تلو الأخرى، دون أن يعيدوا زراعة أي منها. سنة بعد سنة، كانت الغابة تتقلص. الحيوانات، المحرومة من المأوى والغذاء، اضطرت للفرار بعيدا أكثر فأكثر. لاحظ صبي صغير يدعى ريان، كان يحب التنزه في هذه الغابة مع جده، هذا التغيير وشعر بالحزن الشديد. نظّم مع صفه حملة كبيرة لزراعة الأشجار، شارحا للجميع أهمية الغابة للحيوانات وللهواء الذي نتنفسه. بعد سنوات، نمت أشجار صغيرة جديدة، وعادت الحيوانات شيئا فشيئا. استمر ريان، بعد أن كبر، في زراعة أشجار جديدة كل سنة مع أبنائه.",
+        "en": "Once upon a time, there was a magnificent forest where hundreds of animals lived in harmony: foxes, birds, squirrels, and deer. Woodcutters came to cut down the trees, one by one, never replanting any. Year after year, the forest shrank. The animals, deprived of shelter and food, had to flee further and further away. A little boy named Rayan, who loved walking in this forest with his grandfather, noticed the change and was deeply upset. He organized a big tree-planting campaign with his class, explaining to everyone the importance of the forest for animals and for the air we breathe. Years later, young trees had grown back, and the animals gradually returned. Rayan, now an adult, continued planting new trees every year with his own children."
+      }
+    },
+    {
+      "id": "hist-11",
+      "theme": "valeurs",
+      "niveau": "9-13",
+      "titre": {
+        "fr": "Le potier honnête",
+        "ar": "الفخاري الصادق",
+        "en": "The Honest Potter"
+      },
+      "morale": {
+        "fr": "Le travail bien fait et l'honnêteté sont toujours récompensés, même s'ils demandent plus de temps et d'efforts.",
+        "ar": "العمل المتقن والصدق يُكافآن دائما، حتى لو تطلبا وقتا وجهدا أكبر.",
+        "en": "Work done well and honesty are always rewarded, even if they require more time and effort."
+      },
+      "texte": {
+        "fr": "Un potier du souk était réputé pour la qualité exceptionnelle de ses jarres. Un jour, un riche marchand lui commanda cent jarres pour transporter de l'huile d'olive vers une lointaine ville, en lui offrant une somme considérable s'il finissait le travail en une semaine. Pour respecter le délai, le potier aurait pu presser la cuisson et livrer des jarres fragiles que le marchand n'aurait découvert défectueuses qu'après son départ. Mais il refusa cette facilité, préférant prendre le temps nécessaire, quitte à perdre une partie de la récompense promise pour le retard. Le marchand, en découvrant la qualité irréprochable des jarres malgré le léger retard, fut si impressionné qu'il devint son client fidèle pendant de longues années, lui apportant bien plus de richesse que n'importe quel raccourci n'aurait pu offrir.",
+        "ar": "كان فخاري في السوق مشهورا بجودة أوانيه الاستثنائية. في أحد الأيام، طلب منه تاجر ثري مئة إناء لنقل زيت الزيتون إلى مدينة بعيدة، عارضا عليه مبلغا كبيرا إذا أنهى العمل في أسبوع واحد. لاحترام الموعد، كان بإمكان الفخاري أن يسرع عملية الحرق ويسلّم أوانٍ هشة قد لا يكتشف التاجر عيوبها إلا بعد مغادرته. لكنه رفض هذا الحل السهل، مفضلا أخذ الوقت اللازم، حتى وإن كلّفه ذلك جزءا من المكافأة الموعودة بسبب التأخير. عندما اكتشف التاجر الجودة الممتازة للأواني رغم التأخير الطفيف، أُعجب بها كثيرا لدرجة أنه أصبح زبونه الوفي لسنوات طويلة، جالبا له ثروة أكبر بكثير مما كان يمكن أن يجلبه أي طريق مختصر.",
+        "en": "A potter at the souk was renowned for the exceptional quality of his jars. One day, a wealthy merchant ordered a hundred jars from him to transport olive oil to a distant city, offering him a considerable sum if he finished the work within a week. To meet the deadline, the potter could have rushed the firing and delivered fragile jars that the merchant would only discover were defective after his departure. But he refused this shortcut, preferring to take the necessary time, even if it meant losing part of the promised reward due to the delay. The merchant, discovering the flawless quality of the jars despite the slight delay, was so impressed that he became his loyal customer for many years, bringing him far more wealth than any shortcut ever could have."
+      }
+    },
+    {
+      "id": "hist-12",
+      "theme": "humanite",
+      "niveau": "6-9",
+      "titre": {
+        "fr": "Le chat et le vieux mendiant",
+        "ar": "القط والمتسول العجوز",
+        "en": "The Cat and the Old Beggar"
+      },
+      "morale": {
+        "fr": "Un petit geste de bonté, même venant d'un animal, peut inspirer la générosité de toute une communauté.",
+        "ar": "بادرة طيبة صغيرة، حتى وإن جاءت من حيوان، يمكن أن تلهم كرم مجتمع بأكمله.",
+        "en": "A small gesture of kindness, even from an animal, can inspire the generosity of an entire community."
+      },
+      "texte": {
+        "fr": "Chaque hiver, un vieux mendiant s'installait devant la mosquée du village, tremblant de froid. Les enfants passaient souvent près de lui sans le remarquer, pressés de rentrer chez eux. Mais un petit chat errant, maigre et abandonné, vint un jour se blottir contre lui pour se réchauffer. Le vieil homme, malgré sa propre pauvreté, partagea le peu de nourriture qu'il avait avec l'animal. Chaque jour, le chat revenait, et une véritable amitié naquit entre eux. Un enfant du village, touché par cette scène, en parla à ses parents, qui commencèrent alors à apporter régulièrement de la nourriture et des couvertures au vieil homme et à son compagnon félin. Ce petit chat, sans le savoir, avait réveillé la générosité de tout un village.",
+        "ar": "كل شتاء، كان متسول عجوز يجلس أمام مسجد القرية، يرتجف من البرد. كان الأطفال يمرون بجانبه غالبا دون أن ينتبهوا له، مسرعين للعودة إلى منازلهم. لكن قطا صغيرا ضالا، نحيلا ومهجورا، جاء ذات يوم ليتلاصق به طلبا للدفء. الرجل العجوز، رغم فقره، شارك القط ما تبقى له من طعام قليل. كل يوم، كان القط يعود، ونشأت بينهما صداقة حقيقية. طفل من القرية، تأثر بهذا المشهد، أخبر والديه، اللذين بدآ بعد ذلك يجلبان بانتظام الطعام والأغطية للرجل العجوز ورفيقه القط. هذا القط الصغير، دون أن يدري، أيقظ كرم قرية بأكملها.",
+        "en": "Every winter, an old beggar would settle in front of the village mosque, shivering with cold. Children often walked past him without noticing, hurrying home. But one day, a small stray cat, thin and abandoned, came to snuggle against him for warmth. The old man, despite his own poverty, shared the little food he had with the animal. Every day, the cat returned, and a real friendship grew between them. A child from the village, touched by this sight, told his parents, who then began regularly bringing food and blankets to the old man and his feline companion. This little cat, without knowing it, had awakened the generosity of an entire village."
+      }
+    },
+    {
+      "id": "hist-13",
+      "theme": "humanite",
+      "niveau": "9-13",
+      "titre": {
+        "fr": "Les deux frères et le champ de blé",
+        "ar": "الأخوان وحقل القمح",
+        "en": "The Two Brothers and the Wheat Field"
+      },
+      "morale": {
+        "fr": "L'amour et la générosité désintéressée, même cachés, finissent toujours par se révéler et unir les cœurs.",
+        "ar": "الحب والكرم غير المشروط، حتى لو كانا خفيّين، ينكشفان دائما ويوحّدان القلوب.",
+        "en": "Love and selfless generosity, even hidden, always come to light and unite hearts."
+      },
+      "texte": {
+        "fr": "Deux frères, l'un marié avec des enfants et l'autre célibataire, cultivaient ensemble le champ de blé hérité de leur père, se partageant la récolte à parts égales. La nuit, en secret, le frère célibataire pensait : « Mon frère a une famille nombreuse à nourrir, il a besoin de plus que moi. » Alors il transportait discrètement des gerbes de blé de sa part vers le tas de son frère. Au même moment, le frère marié pensait : « Mon frère est seul, il n'a personne pour prendre soin de lui dans sa vieillesse, il a besoin de mettre plus de côté. » Alors il transportait lui aussi discrètement des gerbes vers le tas de son frère. Chaque matin, les deux frères étaient étonnés de voir leurs tas de blé toujours égaux, sans jamais comprendre pourquoi, jusqu'au jour où ils se croisèrent en pleine nuit, les bras chargés de gerbes, et comprirent enfin l'amour que chacun portait à l'autre.",
+        "ar": "كان أخوان، أحدهما متزوج وله أبناء والآخر أعزب، يزرعان معا حقل القمح الذي ورثاه عن والدهما، ويتقاسمان المحصول بالتساوي. في الليل، وبسرية، كان الأخ الأعزب يفكر: «أخي لديه عائلة كبيرة يجب إطعامها، هو بحاجة أكثر مني.» فكان ينقل خفية حزمًا من قمحه إلى كومة أخيه. وفي نفس الوقت، كان الأخ المتزوج يفكر: «أخي وحيد، ليس لديه من يعتني به في شيخوخته، هو بحاجة لادخار المزيد.» فكان هو أيضا ينقل خفية حزما إلى كومة أخيه. في كل صباح، كان الأخوان يندهشان لرؤية أكوام القمح لديهما متساوية دائما، دون أن يفهما السبب أبدا، إلى أن التقيا ذات ليلة، وأذرعهما محملة بالحزم، وأدركا أخيرا الحب الذي يكنه كل منهما للآخر.",
+        "en": "Two brothers, one married with children and the other single, farmed together the wheat field they had inherited from their father, sharing the harvest equally. At night, in secret, the single brother thought: \"My brother has a big family to feed, he needs more than I do.\" So he would quietly carry sheaves of wheat from his own share to his brother's pile. At the same time, the married brother thought: \"My brother is alone, he has no one to care for him in his old age, he needs to save more.\" So he too would quietly carry sheaves to his brother's pile. Every morning, the two brothers were puzzled to find their piles of wheat always equal, never understanding why, until the night they crossed paths in the dark, arms loaded with sheaves, and finally understood the love each had for the other."
+      }
+    },
+    {
+      "id": "hist-14",
+      "theme": "sagesse",
+      "niveau": "6-9",
+      "titre": {
+        "fr": "La tortue et l'aigle impatient",
+        "ar": "السلحفاة والنسر المتعجل",
+        "en": "The Tortoise and the Impatient Eagle"
+      },
+      "morale": {
+        "fr": "Savoir se maîtriser et être patient permet de profiter pleinement des belles opportunités de la vie.",
+        "ar": "معرفة كيفية ضبط النفس والتحلي بالصبر يسمحان بالاستفادة الكاملة من فرص الحياة الجميلة.",
+        "en": "Knowing how to control oneself and being patient allows one to fully enjoy life's beautiful opportunities."
+      },
+      "texte": {
+        "fr": "Une tortue rêvait de voir le monde depuis le ciel, comme les oiseaux. Un aigle, amusé par ce souhait, accepta de l'emporter dans les airs, mais à une condition : elle devait rester parfaitement calme durant tout le vol. La tortue accepta avec joie. Mais à peine quelques instants après le décollage, submergée par l'excitation de voir les montagnes et les rivières depuis les nuages, elle ne put s'empêcher de s'agiter et de parler sans cesse à l'aigle. Agacé par tant de bavardage alors qu'il devait se concentrer pour voler, l'aigle la laissa tomber doucement près d'un lac, où elle put continuer sa vie tranquillement, avec de merveilleux souvenirs, ayant appris que certains rêves demandent de la patience et de la retenue pour être pleinement savourés.",
+        "ar": "كانت سلحفاة تحلم برؤية العالم من السماء، مثل الطيور. نسر، الذي أثارت هذه الأمنية اهتمامه، وافق على حملها في الجو، لكن بشرط: يجب أن تبقى هادئة تماما طوال الرحلة. وافقت السلحفاة بفرح. لكن بعد لحظات قليلة من الإقلاع، وقد غمرتها إثارة رؤية الجبال والأنهار من فوق الغيوم، لم تستطع كبح جماح نفسها فأخذت تتحرك وتتحدث باستمرار إلى النسر. منزعجا من كل هذا الثرثرة بينما كان عليه التركيز على الطيران، أنزلها النسر برفق بالقرب من بحيرة، حيث تمكنت من مواصلة حياتها بهدوء، محتفظة بذكريات رائعة، بعد أن تعلمت أن بعض الأحلام تتطلب الصبر وضبط النفس للاستمتاع بها بشكل كامل.",
+        "en": "A tortoise dreamed of seeing the world from the sky, like the birds. An eagle, amused by this wish, agreed to carry it through the air, but on one condition: it had to remain perfectly calm throughout the flight. The tortoise happily agreed. But just moments after takeoff, overwhelmed by the excitement of seeing the mountains and rivers from above the clouds, it could not help fidgeting and talking non-stop to the eagle. Annoyed by so much chatter while he needed to concentrate on flying, the eagle gently set it down near a lake, where it could continue its life peacefully, with wonderful memories, having learned that some dreams require patience and restraint to be fully savored."
+      }
+    },
+    {
+      "id": "hist-15",
+      "theme": "nature",
+      "niveau": "9-13",
+      "titre": {
+        "fr": "Le troupeau de gazelles et le puits",
+        "ar": "قطيع الغزلان والبئر",
+        "en": "The Gazelle Herd and the Well"
+      },
+      "morale": {
+        "fr": "Protéger les ressources naturelles pour les animaux sauvages, c'est aussi préserver l'équilibre dont dépendent les humains.",
+        "ar": "حماية الموارد الطبيعية من أجل الحيوانات البرية هي أيضا حفاظ على التوازن الذي يعتمد عليه البشر.",
+        "en": "Protecting natural resources for wild animals also means preserving the balance humans depend on."
+      },
+      "texte": {
+        "fr": "Dans une région désertique, un vieux puits fournissait l'eau nécessaire à un troupeau de gazelles depuis des générations. Un été, un groupe de chasseurs voulut s'installer près du puits pour capturer facilement les gazelles venues s'abreuver. Un jeune berger du coin, ayant grandi en observant ce troupeau, s'opposa fermement à cette idée. « Ce puits appartient à toute la vie du désert, pas seulement aux hommes », dit-il aux chasseurs. Il proposa un compromis : creuser un second puits un peu plus loin pour les besoins des voyageurs, laissant celui-ci exclusivement aux animaux sauvages. Grâce à cet équilibre trouvé, les gazelles continuèrent à prospérer, et le berger, des années plus tard, racontait encore fièrement à ses petits-enfants comment protéger la nature profite à tout le monde, hommes et animaux confondus.",
+        "ar": "في منطقة صحراوية، كانت بئر قديمة توفر الماء اللازم لقطيع من الغزلان منذ أجيال. في أحد فصول الصيف، أراد مجموعة من الصيادين الاستقرار بالقرب من البئر لاصطياد الغزلان التي تأتي لتشرب بسهولة. عارض راعٍ شاب من المنطقة، الذي كبر وهو يراقب هذا القطيع، هذه الفكرة بشدة. قال للصيادين: «هذه البئر ملك لكل حياة الصحراء، وليس فقط للبشر.» اقترح حلا وسطا: حفر بئر ثانية أبعد قليلا لاحتياجات المسافرين، تاركا هذه البئر حصريا للحيوانات البرية. وبفضل هذا التوازن الذي تم إيجاده، استمرت الغزلان في الازدهار، وظل الراعي، بعد سنوات، يحكي بفخر لأحفاده كيف أن حماية الطبيعة تفيد الجميع، البشر والحيوانات على حد سواء.",
+        "en": "In a desert region, an old well had provided the water needed by a herd of gazelles for generations. One summer, a group of hunters wanted to settle near the well to easily capture the gazelles that came to drink. A young local shepherd, who had grown up watching this herd, firmly opposed the idea. \"This well belongs to all life in the desert, not just to humans,\" he told the hunters. He proposed a compromise: digging a second well a little further away for travelers' needs, leaving this one exclusively for wild animals. Thanks to this balance, the gazelles continued to thrive, and years later, the shepherd still proudly told his grandchildren how protecting nature benefits everyone, humans and animals alike."
+      }
+    },
+    {
+      "id": "hist-16",
+      "theme": "animaux",
+      "niveau": "6-9",
+      "titre": {
+        "fr": "Le petit poisson curieux",
+        "ar": "السمكة الصغيرة الفضولية",
+        "en": "The Curious Little Fish"
+      },
+      "morale": {
+        "fr": "La curiosité est une belle qualité, mais la prudence et l'entraide du groupe nous protègent des dangers.",
+        "ar": "الفضول صفة جميلة، لكن الحذر وتعاون المجموعة يحمياننا من الأخطار.",
+        "en": "Curiosity is a wonderful quality, but caution and the group's mutual support protect us from danger."
+      },
+      "texte": {
+        "fr": "Dans un grand lac bleu, vivait un petit poisson nommé Bahri, réputé pour sa curiosité sans limites. Un jour, sa mère lui dit : « Ne t'éloigne jamais du banc de poissons, c'est dangereux. » Mais Bahri, fasciné par une lumière scintillante au loin, s'éloigna malgré tout. Il découvrit un magnifique récif de corail, plein de couleurs éclatantes qu'il n'avait jamais vues auparavant. Émerveillé, il oublia le temps qui passait, jusqu'à ce qu'un gros brochet affamé s'approche silencieusement de lui. Terrifié, Bahri nagea de toutes ses forces vers le banc de poissons, échappant de justesse au danger grâce à la vitesse du groupe qui l'entoura pour le protéger. Ce jour-là, il comprit que la curiosité est belle, mais que rester proche de ceux qui nous aiment nous protège des dangers du monde.",
+        "ar": "في بحيرة زرقاء كبيرة، كانت تعيش سمكة صغيرة تُدعى بحري، مشهورة بفضولها اللامحدود. في أحد الأيام، قالت له أمه: «لا تبتعد أبدا عن سرب السمك، فذلك خطير.» لكن بحري، مفتونا بضوء متلألئ في البعيد، ابتعد رغم ذلك. اكتشف شعابا مرجانية رائعة، مليئة بألوان زاهية لم يرها من قبل. مندهشا، نسي الوقت الذي يمر، إلى أن اقترب منه صمتا سمك بايك كبير جائع. مرعوبا، سبح بحري بكل قوته نحو سرب السمك، ناجيا بالكاد من الخطر بفضل سرعة المجموعة التي أحاطت به لحمايته. في ذلك اليوم، فهم أن الفضول جميل، لكن البقاء قريبا ممن يحبوننا يحمينا من مخاطر العالم.",
+        "en": "In a big blue lake lived a little fish named Bahri, known for his boundless curiosity. One day, his mother told him: \"Never stray from the school of fish, it's dangerous.\" But Bahri, fascinated by a sparkling light in the distance, wandered off anyway. He discovered a magnificent coral reef, full of vivid colors he had never seen before. Amazed, he lost track of time, until a large hungry pike silently approached him. Terrified, Bahri swam with all his might back to the school of fish, narrowly escaping danger thanks to the group's speed as it surrounded him to protect him. That day, he understood that curiosity is beautiful, but staying close to those who love us protects us from the world's dangers."
+      }
+    },
+    {
+      "id": "hist-17",
+      "theme": "sagesse",
+      "niveau": "9-13",
+      "titre": {
+        "fr": "Le roi qui voulait tout savoir",
+        "ar": "الملك الذي أراد أن يعرف كل شيء",
+        "en": "The King Who Wanted to Know Everything"
+      },
+      "morale": {
+        "fr": "Pour bien comprendre et aider les autres, il faut parfois se mettre à leur place.",
+        "ar": "لكي نفهم الآخرين ونساعدهم جيدا، يجب أحيانا أن نضع أنفسنا مكانهم.",
+        "en": "To truly understand and help others, one must sometimes put oneself in their place."
+      },
+      "texte": {
+        "fr": "Un roi, fatigué de gouverner sans jamais connaître la vraie vie de son peuple, décida de se déguiser en simple voyageur pour parcourir son royaume incognito. Il découvrit avec surprise la dureté de la vie des paysans, la joie simple des enfants jouant dans la poussière, et la sagesse d'un vieux forgeron qui, sans savoir qu'il parlait au roi, lui dit : « Un bon dirigeant est comme un arbre : il doit donner de l'ombre à tous, pas seulement se nourrir de la terre. » De retour au palais, le roi changea profondément sa façon de gouverner, réduisant les impôts injustes et écoutant davantage son peuple. Il resta connu, jusqu'à la fin de son règne, comme l'un des souverains les plus sages et les plus aimés de son royaume.",
+        "ar": "قرر ملك، متعبا من الحكم دون أن يعرف أبدا الحياة الحقيقية لشعبه، أن يتنكر في زي مسافر بسيط ليتجول في مملكته متخفيا. اكتشف بدهشة قسوة حياة الفلاحين، والفرح البسيط للأطفال وهم يلعبون في الغبار، وحكمة حداد عجوز قال له، دون أن يعلم أنه يتحدث إلى الملك: «الحاكم الجيد يشبه الشجرة: يجب أن يمنح الظل للجميع، لا أن يتغذى من الأرض فقط.» عند عودته إلى القصر، غيّر الملك بعمق طريقته في الحكم، مخفضا الضرائب الجائرة ومصغيا أكثر لشعبه. وظل معروفا، حتى نهاية حكمه، كواحد من أحكم وأكثر الحكام محبوبية في مملكته.",
+        "en": "A king, tired of ruling without ever knowing the real life of his people, decided to disguise himself as a simple traveler to journey through his kingdom incognito. He discovered, with surprise, the hardship of peasant life, the simple joy of children playing in the dust, and the wisdom of an old blacksmith who, without knowing he was speaking to the king, told him: \"A good ruler is like a tree: he must give shade to everyone, not just feed off the earth.\" Back at the palace, the king profoundly changed the way he governed, reducing unjust taxes and listening more to his people. He remained known, until the end of his reign, as one of the wisest and most beloved sovereigns of his kingdom."
+      }
+    },
+    {
+      "id": "hist-18",
+      "theme": "valeurs",
+      "niveau": "6-9",
+      "titre": {
+        "fr": "Les fourmis et la cigale généreuse",
+        "ar": "النمل والجندب الكريم",
+        "en": "The Ants and the Generous Cicada"
+      },
+      "morale": {
+        "fr": "La générosité et le partage des talents de chacun rendent la communauté plus forte et plus heureuse.",
+        "ar": "الكرم ومشاركة مواهب كل فرد يجعلان المجتمع أقوى وأسعد.",
+        "en": "Generosity and sharing everyone's talents make the community stronger and happier."
+      },
+      "texte": {
+        "fr": "Pendant tout l'été, une colonie de fourmis travaillait sans relâche pour amasser des provisions pour l'hiver, tandis qu'une cigale chantait joyeusement toute la journée sans se soucier du lendemain. Quand l'hiver arriva, la cigale, affamée, vint frapper timidement à la porte des fourmis. Contrairement à l'histoire que l'on raconte habituellement, la reine des fourmis, émue par sa détresse, décida de partager une partie de leurs provisions avec elle, en échange de quoi la cigale, chaque soir, chantait de belles chansons qui réchauffaient le cœur de toute la colonie pendant les longues nuits d'hiver. Les fourmis comprirent que le travail et le talent artistique, lorsqu'ils sont partagés avec générosité, enrichissent la vie de tous.",
+        "ar": "طوال فصل الصيف، كانت مستعمرة من النمل تعمل دون كلل لجمع المؤن لفصل الشتاء، بينما كان جندب يغني بفرح طوال اليوم دون أن يهتم بالغد. عندما حل الشتاء، جاء الجندب الجائع ليطرق باب النمل بخجل. على عكس القصة التي تُروى عادة، تأثرت ملكة النمل بحالته الصعبة، فقررت أن تشارك جزءا من مؤنهم معه، وفي المقابل، كان الجندب يغني كل مساء أغاني جميلة تدفئ قلب المستعمرة بأكملها خلال ليالي الشتاء الطويلة. أدرك النمل أن العمل والموهبة الفنية، عندما يُشاركان بكرم، يُثريان حياة الجميع.",
+        "en": "All summer long, a colony of ants worked tirelessly to gather provisions for winter, while a cicada sang joyfully all day, unconcerned about tomorrow. When winter came, the hungry cicada timidly knocked on the ants' door. Unlike the story usually told, the queen ant, moved by its distress, decided to share some of their provisions with it, in exchange for which the cicada sang beautiful songs every evening that warmed the hearts of the whole colony through the long winter nights. The ants understood that hard work and artistic talent, when shared generously, enrich everyone's life."
+      }
+    },
+    {
+      "id": "hist-19",
+      "theme": "sagesse",
+      "niveau": "6-9",
+      "titre": {
+        "fr": "L'olivier centenaire et le petit garçon impatient",
+        "ar": "شجرة الزيتون المعمّرة والصبي المتعجل",
+        "en": "The Century-Old Olive Tree and the Impatient Boy"
+      },
+      "morale": {
+        "fr": "La patience et les efforts constants, même invisibles au début, finissent toujours par porter leurs fruits.",
+        "ar": "الصبر والجهود المستمرة، حتى لو كانت غير مرئية في البداية، تؤتي ثمارها دائما في النهاية.",
+        "en": "Patience and steady effort, even invisible at first, always end up bearing fruit."
+      },
+      "texte": {
+        "fr": "Le grand-père de Sami planta un jeune olivier dans le jardin familial. « Quand pourrons-nous manger ses olives ? » demanda Sami, impatient. « Dans plusieurs années, mon fils », répondit le grand-père en souriant. Déçu, Sami perdit tout intérêt pour l'arbre. Mais chaque année, malgré tout, il l'arrosait par habitude, sans grande conviction. Les années passèrent, Sami grandit, et un jour, alors qu'il était devenu un jeune homme, il cueillit la première récolte d'olives de cet arbre qu'il avait vu grandir sans même s'en rendre compte. Il comprit alors que les plus belles choses de la vie demandent du temps, et que les efforts silencieux et répétés finissent toujours par porter leurs fruits.",
+        "ar": "زرع جد سامي شجرة زيتون صغيرة في حديقة العائلة. سأل سامي بفارغ الصبر: «متى سنستطيع أكل ثمارها؟» أجاب الجد مبتسما: «بعد سنوات عديدة يا بني.» خاب أمل سامي وفقد كل اهتمامه بالشجرة. لكنه كل سنة، ورغم كل شيء، كان يسقيها من باب العادة، دون قناعة كبيرة. مرت السنوات، وكبر سامي، وذات يوم، وقد أصبح شابا، قطف أول محصول من زيتون هذه الشجرة التي رآها تنمو دون أن يدرك ذلك حتى. أدرك حينها أن أجمل أشياء الحياة تتطلب وقتا، وأن الجهود الصامتة والمتكررة تؤتي ثمارها دائما في النهاية.",
+        "en": "Sami's grandfather planted a young olive tree in the family garden. \"When can we eat its olives?\" asked Sami, impatient. \"In several years, my son,\" the grandfather replied, smiling. Disappointed, Sami lost all interest in the tree. But every year, nonetheless, he watered it out of habit, without much conviction. The years passed, Sami grew up, and one day, now a young man, he picked the first harvest of olives from this tree he had watched grow without even realizing it. He then understood that the most beautiful things in life take time, and that quiet, repeated efforts always end up bearing fruit."
+      }
+    },
+    {
+      "id": "hist-20",
+      "theme": "animaux",
+      "niveau": "6-9",
+      "titre": {
+        "fr": "Le chameau et le petit oisillon du désert",
+        "ar": "الجمل وفرخ الصحراء الصغير",
+        "en": "The Camel and the Little Desert Bird"
+      },
+      "morale": {
+        "fr": "Même dans les conditions les plus difficiles, on peut toujours trouver un moyen d'aider les plus faibles.",
+        "ar": "حتى في أصعب الظروف، يمكننا دائما إيجاد وسيلة لمساعدة الأضعف.",
+        "en": "Even in the harshest conditions, one can always find a way to help the weakest."
+      },
+      "texte": {
+        "fr": "Traversant le grand désert, un chameau fatigué remarqua un petit oisillon tombé au sol, incapable de continuer sous la chaleur écrasante. La caravane à laquelle il appartenait n'avait pas de temps à perdre, mais le chameau, sans un mot, ralentit légèrement le pas et pencha son long cou pour laisser l'oisillon se réfugier dans l'ombre de sa bosse. Pendant des heures, l'oiseau se reposa ainsi, protégé du soleil brûlant, jusqu'à ce qu'ils atteignent une petite oasis où il put enfin boire et reprendre des forces avant de s'envoler. Le guide de la caravane, ayant observé la scène, dit aux enfants qui l'accompagnaient : « Même dans le désert le plus rude, il y a toujours de la place pour la bonté. »",
+        "ar": "أثناء عبوره الصحراء الكبرى، لاحظ جمل متعب فرخ طائر صغير سقط على الأرض، غير قادر على الاستمرار تحت الحر الشديد. لم يكن لدى القافلة التي ينتمي إليها الجمل وقت لتضيعه، لكن الجمل، دون أن ينبس بكلمة، أبطأ خطاه قليلا وأمال رقبته الطويلة ليدع الفرخ يحتمي بظل سنامه. لساعات، استراح الطائر هكذا، محميا من الشمس الحارقة، حتى وصلوا إلى واحة صغيرة حيث تمكن أخيرا من الشرب واستعادة قوته قبل أن يطير. قال دليل القافلة، الذي راقب المشهد، للأطفال المرافقين له: «حتى في أقسى صحراء، يوجد دائما متسع للطيبة.»",
+        "en": "While crossing the great desert, a tired camel noticed a little bird fallen to the ground, unable to go on under the scorching heat. The caravan he belonged to had no time to waste, but the camel, without a word, slowed his pace slightly and lowered his long neck to let the little bird take shelter in the shade of his hump. For hours, the bird rested there, protected from the blazing sun, until they reached a small oasis where it could finally drink and regain its strength before flying off. The caravan guide, having watched the scene, told the children traveling with him: \"Even in the harshest desert, there is always room for kindness.\""
+      }
+    },
+    {
+      "id": "hist-21",
+      "theme": "valeurs",
+      "niveau": "6-9",
+      "titre": {
+        "fr": "Le tailleur et le fil d'or",
+        "ar": "الخياط وخيط الذهب",
+        "en": "The Tailor and the Golden Thread"
+      },
+      "morale": {
+        "fr": "La vraie richesse d'un travail se mesure à l'honnêteté qu'on y met, pas seulement à son apparence.",
+        "ar": "القيمة الحقيقية للعمل تُقاس بالصدق الذي نضعه فيه، وليس فقط بمظهره.",
+        "en": "The true worth of a piece of work is measured by the honesty put into it, not just its appearance."
+      },
+      "texte": {
+        "fr": "Un tailleur reçut un jour un précieux fil d'or pour broder le manteau d'un gouverneur. Il en utilisa la moitié pour le manteau et garda le reste, comptant le vendre discrètement. Mais chaque nuit, la pensée de cette petite tricherie l'empêchait de dormir. Il finit par retourner voir le gouverneur pour lui rendre le fil restant et avouer sa tentation. Le gouverneur, touché par cette honnêteté rare, lui confia dès lors tous les vêtements précieux de sa maison, et le tailleur devint le plus respecté et le plus prospère de toute la ville, non pas malgré son honnêteté, mais grâce à elle.",
+        "ar": "تلقى خياط ذات يوم خيطا ذهبيا ثمينا لتطريز معطف حاكم. استخدم نصفه للمعطف واحتفظ بالباقي، بنية بيعه سرا. لكن كل ليلة، كانت فكرة هذا الغش الصغير تمنعه من النوم. انتهى به الأمر بالعودة إلى الحاكم ليعيد له الخيط المتبقي ويعترف بإغرائه. تأثر الحاكم بهذا الصدق النادر، فأوكل إليه منذ ذلك الحين جميع الملابس الثمينة في منزله، وأصبح الخياط الأكثر احتراما وازدهارا في المدينة بأكملها، ليس رغم صدقه، بل بفضله.",
+        "en": "One day, a tailor received a precious golden thread to embroider a governor's coat. He used half of it for the coat and kept the rest, planning to sell it discreetly. But every night, the thought of this small deception kept him from sleeping. He eventually went back to the governor to return the remaining thread and confess his temptation. The governor, moved by this rare honesty, then entrusted him with all the precious garments of his household, and the tailor became the most respected and prosperous in the whole city — not despite his honesty, but because of it."
+      }
+    },
+    {
+      "id": "hist-22",
+      "theme": "sagesse",
+      "niveau": "9-13",
+      "titre": {
+        "fr": "Le vase fêlé",
+        "ar": "الجرة المتصدعة",
+        "en": "The Cracked Pot"
+      },
+      "morale": {
+        "fr": "Nos failles peuvent devenir nos plus belles forces si on sait les regarder autrement.",
+        "ar": "عيوبنا يمكن أن تصبح أجمل نقاط قوتنا إذا عرفنا كيف ننظر إليها بشكل مختلف.",
+        "en": "Our flaws can become our greatest strengths if we know how to see them differently."
+      },
+      "texte": {
+        "fr": "Un porteur d'eau utilisait deux jarres suspendues à une perche. L'une était parfaite, l'autre fêlée et perdait la moitié de son eau à chaque trajet. La jarre fêlée, honteuse de son défaut, s'excusa un jour auprès du porteur. Celui-ci sourit et lui dit : « As-tu remarqué qu'il n'y a des fleurs que du côté du chemin où tu es portée ? J'ai planté des graines de ce côté, sachant que tu arroserais le sol chaque jour en fuyant. Grâce à ta fêlure, j'ai pu cueillir de belles fleurs pour orner la table de mon maître. » La jarre comprit alors que même ses imperfections avaient pu servir à quelque chose de beau.",
+        "ar": "كان حامل ماء يستخدم جرتين معلقتين على عصا. كانت إحداهما مثالية، والأخرى متصدعة تفقد نصف ماءها في كل رحلة. الجرة المتصدعة، خجلة من عيبها، اعتذرت يوما لحامل الماء. ابتسم هذا الأخير وقال لها: «هل لاحظتِ أنه لا توجد أزهار إلا في الجانب من الطريق الذي تُحملين فيه؟ زرعت بذورا في هذا الجانب، عالما أنكِ ستسقين التربة كل يوم وأنتِ تتسربين. بفضل تصدعك، استطعت قطف أزهار جميلة لتزيين طاولة سيدي.» أدركت الجرة حينها أن حتى عيوبها استطاعت أن تخدم شيئا جميلا.",
+        "en": "A water carrier used two jars hung from a pole. One was perfect, the other cracked and lost half its water on every trip. The cracked jar, ashamed of its flaw, apologized one day to the carrier. He smiled and told it: \"Have you noticed there are flowers only on the side of the path you are carried on? I planted seeds on that side, knowing you would water the ground every day as you leaked. Thanks to your crack, I have been able to pick beautiful flowers to decorate my master's table.\" The jar then understood that even its imperfections had served something beautiful."
+      }
+    },
+    {
+      "id": "hist-23",
+      "theme": "animaux",
+      "niveau": "6-9",
+      "titre": {
+        "fr": "L'âne et le puits abandonné",
+        "ar": "الحمار والبئر المهجورة",
+        "en": "The Donkey and the Abandoned Well"
+      },
+      "morale": {
+        "fr": "Face aux difficultés, on peut se laisser enterrer ou utiliser chaque obstacle comme une marche pour s'élever.",
+        "ar": "أمام الصعوبات، يمكننا أن نستسلم أو نستخدم كل عقبة كدرجة للارتقاء.",
+        "en": "When facing difficulties, we can let ourselves be buried, or use every obstacle as a step to rise higher."
+      },
+      "texte": {
+        "fr": "Un vieil âne tomba dans un puits abandonné et se mit à braire de désespoir. Son maître, ne sachant comment le sortir de là et le jugeant trop vieux pour être sauvé, décida de combler le puits avec de la terre pour mettre fin à ses souffrances. Alors que les pelletées de terre tombaient sur son dos, l'âne eut une idée : à chaque pelletée, il secouait la terre et la tassait sous ses sabots, montant ainsi peu à peu. Après de longues heures, à la surprise générale, l'âne émergea du puits en marchant tranquillement sur le monticule de terre qu'il avait lui-même créé, prouvant que l'on peut transformer ce qui devait nous enterrer en moyen de s'élever.",
+        "ar": "سقط حمار عجوز في بئر مهجورة وبدأ ينهق يائسا. لم يعرف سيده كيف يخرجه من هناك، وظنه كبيرا جدا في السن ليُنقذ، فقرر ردم البئر بالتراب لإنهاء معاناته. بينما كانت جرافات التراب تسقط على ظهره، خطرت للحمار فكرة: مع كل جرفة، كان يهز التراب ويدوسه تحت حوافره، صاعدا هكذا شيئا فشيئا. بعد ساعات طويلة، وعلى دهشة الجميع، خرج الحمار من البئر ماشيا بهدوء فوق كومة التراب التي صنعها بنفسه، مثبتا أنه يمكننا تحويل ما كان يُفترض أن يدفننا إلى وسيلة للارتقاء.",
+        "en": "An old donkey fell into an abandoned well and began braying in despair. His owner, not knowing how to get him out and thinking him too old to be saved, decided to fill the well with dirt to end his suffering. As shovelfuls of dirt fell on his back, the donkey had an idea: with each shovelful, he shook off the dirt and packed it under his hooves, gradually rising higher. After many hours, to everyone's surprise, the donkey emerged from the well, calmly walking over the mound of earth he himself had created, proving that we can turn what was meant to bury us into a way to rise."
+      }
+    },
+    {
+      "id": "hist-24",
+      "theme": "nature",
+      "niveau": "6-9",
+      "titre": {
+        "fr": "La goutte d'eau économe",
+        "ar": "قطرة الماء المقتصدة",
+        "en": "The Thrifty Drop of Water"
+      },
+      "morale": {
+        "fr": "Économiser l'eau, même goutte par goutte, protège une ressource précieuse pour tous.",
+        "ar": "توفير الماء، ولو قطرة بقطرة، يحمي موردا ثمينا للجميع.",
+        "en": "Saving water, even drop by drop, protects a precious resource for everyone."
+      },
+      "texte": {
+        "fr": "Dans un petit village au bord du désert, l'eau était si précieuse que chaque foyer devait en mesurer chaque goutte. La jeune Amel remarqua que le robinet de la cour familiale gouttait sans cesse, jour et nuit. Personne ne s'en souciait, disant que « ce n'est qu'une goutte ». Amel décida de compter : en une seule journée, ce simple robinet qui gouttait remplissait un plein seau d'eau perdue. Elle répara elle-même le joint usé avec l'aide de son grand-père, et présenta fièrement son calcul à l'école. Inspirés par son exemple, tous les enfants du village vérifièrent les robinets de leur maison, économisant ainsi assez d'eau pour irriguer un nouveau jardin communautaire.",
+        "ar": "في قرية صغيرة على حافة الصحراء، كان الماء ثمينا جدا لدرجة أن كل بيت كان عليه أن يقيس كل قطرة منه. لاحظت أمل الصغيرة أن صنبور فناء منزل العائلة يقطر باستمرار، ليل نهار. لم يهتم أحد بذلك، قائلين إنها «مجرد قطرة». قررت أمل أن تحسب: في يوم واحد فقط، كان هذا الصنبور البسيط الذي يقطر يملأ دلوا كاملا من الماء الضائع. أصلحت بنفسها الحلقة البالية بمساعدة جدها، وقدمت حسابها بفخر في المدرسة. مستوحين من مثالها، تحقق جميع أطفال القرية من صنابير منازلهم، موفرين بذلك ما يكفي من الماء لري حديقة مجتمعية جديدة.",
+        "en": "In a small village at the edge of the desert, water was so precious that every household had to measure each drop of it. Young Amel noticed that the faucet in the family courtyard was constantly dripping, day and night. No one paid it any attention, saying \"it's just a drop.\" Amel decided to count: in a single day, this simple dripping faucet filled a whole bucket of wasted water. She fixed the worn seal herself with her grandfather's help, and proudly presented her calculation at school. Inspired by her example, all the children of the village checked their homes' faucets, saving enough water to irrigate a new community garden."
+      }
+    },
+    {
+      "id": "hist-25",
+      "theme": "humanite",
+      "niveau": "9-13",
+      "titre": {
+        "fr": "Le voyageur et la vieille dame",
+        "ar": "المسافر والعجوز",
+        "en": "The Traveler and the Old Woman"
+      },
+      "morale": {
+        "fr": "Rendre service sans rien attendre en retour est la marque des cœurs les plus nobles.",
+        "ar": "تقديم المساعدة دون انتظار مقابل هو علامة أنبل القلوب.",
+        "en": "Helping others without expecting anything in return is the mark of the noblest hearts."
+      },
+      "texte": {
+        "fr": "Un jeune voyageur pressé de rejoindre la ville pour un rendez-vous important croisa sur son chemin une vieille dame dont la charrette s'était renversée, éparpillant ses légumes sur toute la route. Malgré son urgence, il s'arrêta, l'aida à ramasser chaque légume, répara une roue de sa charrette avec les moyens du bord, et l'accompagna jusqu'au marché voisin. Arrivé en retard à son rendez-vous, il craignait des reproches. Mais la personne qu'il devait rencontrer, ayant observé toute la scène de loin, lui dit en souriant : « Un homme qui aide une inconnue sans espérer de récompense est exactement l'associé honnête que je cherchais. » Ce jour-là, sa gentillesse lui ouvrit une porte bien plus grande que celle qu'il avait failli manquer.",
+        "ar": "صادف مسافر شاب، وهو في عجلة من أمره للوصول إلى المدينة لموعد مهم، عجوزا انقلبت عربتها ونثرت خضرواتها على الطريق بأكمله. رغم استعجاله، توقف وساعدها في جمع كل خضرة، وأصلح عجلة عربتها بالوسائل المتاحة، ورافقها حتى السوق المجاور. عند وصوله متأخرا إلى موعده، خشي أن يُلام. لكن الشخص الذي كان عليه مقابلته، وقد راقب المشهد بأكمله من بعيد، قال له مبتسما: «رجل يساعد امرأة غريبة دون أن يتوقع مكافأة هو بالضبط الشريك الصادق الذي كنت أبحث عنه.» في ذلك اليوم، فتح له لطفه بابا أكبر بكثير من الباب الذي كاد أن يفوته.",
+        "en": "A young traveler, hurrying to the city for an important meeting, came across an old woman whose cart had overturned, scattering her vegetables all over the road. Despite his urgency, he stopped, helped her pick up every vegetable, fixed one of her cart's wheels with whatever he had on hand, and accompanied her to the nearby market. Arriving late to his meeting, he feared being reproached. But the person he was to meet, having watched the whole scene from a distance, told him with a smile: \"A man who helps a stranger without expecting a reward is exactly the honest partner I was looking for.\" That day, his kindness opened for him a door far greater than the one he had nearly missed."
+      }
+    },
+    {
+      "id": "hist-26",
+      "theme": "sagesse",
+      "niveau": "6-9",
+      "titre": {
+        "fr": "Les trois passoires du sage",
+        "ar": "المصافي الثلاث للحكيم",
+        "en": "The Wise Man's Three Sieves"
+      },
+      "morale": {
+        "fr": "Avant de répéter une nouvelle, demandons-nous si elle est vraie, bienveillante, et utile.",
+        "ar": "قبل أن نكرر خبرا، فلنسأل أنفسنا هل هو صحيح، وحسن النية، ومفيد.",
+        "en": "Before repeating some news, let us ask ourselves whether it is true, kind, and useful."
+      },
+      "texte": {
+        "fr": "Un homme excité vint trouver un sage pour lui raconter une rumeur au sujet d'un de ses amis. « Attends », dit le sage, « avant de me parler, faisons passer ton histoire par trois passoires. La première : es-tu absolument certain que ce que tu vas dire est vrai ? » L'homme hésita : « Non, je l'ai entendu dire. » « Alors la deuxième passoire : ce que tu vas dire est-il quelque chose de bon pour mon ami ? » « Non plutôt le contraire », admit l'homme. « Et la troisième passoire : ce que tu vas me dire m'est-il vraiment utile ? » « Pas vraiment », dit l'homme, gêné. Le sage sourit : « Si ce n'est ni vrai, ni bon, ni utile, pourquoi voudrais-tu que je l'entende ? »",
+        "ar": "جاء رجل متحمس إلى حكيم ليخبره بشائعة عن أحد أصدقائه. قال الحكيم: «انتظر، قبل أن تحدثني، دعنا نمرّر قصتك عبر ثلاث مصافٍ. المصفاة الأولى: هل أنت متأكد تماما أن ما ستقوله صحيح؟» تردد الرجل: «لا، سمعت أحدهم يقول ذلك.» «إذن المصفاة الثانية: هل ما ستقوله شيء جيد لصديقي؟» اعترف الرجل: «لا، بل العكس تماما.» «والمصفاة الثالثة: هل ما ستخبرني به مفيد لي حقا؟» قال الرجل، وقد بدا محرجا: «ليس فعلا.» ابتسم الحكيم: «إذا لم يكن صحيحا ولا جيدا ولا مفيدا، فلماذا تريد مني أن أسمعه؟»",
+        "en": "An excited man came to a wise man to tell him a rumor about one of his friends. \"Wait,\" said the wise man, \"before you speak, let's pass your story through three sieves. The first: are you absolutely certain that what you're about to say is true?\" The man hesitated: \"No, I heard it said.\" \"Then the second sieve: is what you're about to say something good for my friend?\" \"No, rather the opposite,\" the man admitted. \"And the third sieve: is what you're about to tell me truly useful to me?\" \"Not really,\" the man said, embarrassed. The wise man smiled: \"If it is neither true, nor good, nor useful, why would you want me to hear it?\""
+      }
+    },
+    {
+      "id": "hist-27",
+      "theme": "animaux",
+      "niveau": "9-13",
+      "titre": {
+        "fr": "L'aigle qui se croyait poule",
+        "ar": "النسر الذي ظن نفسه دجاجة",
+        "en": "The Eagle Who Thought He Was a Chicken"
+      },
+      "morale": {
+        "fr": "Nous portons parfois en nous un potentiel immense que la peur ou les habitudes nous empêchent de voir.",
+        "ar": "أحيانا نحمل بداخلنا إمكانات هائلة يمنعنا الخوف أو العادة من رؤيتها.",
+        "en": "We sometimes carry within us an immense potential that fear or habit prevent us from seeing."
+      },
+      "texte": {
+        "fr": "Un fermier trouva un œuf d'aigle tombé du nid et le plaça sous une poule couveuse. L'aiglon éclot parmi les poussins et grandit en pensant être une poule, picorant le grain et caquetant maladroitement, sans jamais voler plus haut que les autres poussins. Un jour, un vrai aigle survola la ferme, majestueux dans le ciel. « Qui est-ce ? » demanda l'aiglon, émerveillé. « C'est le roi des oiseaux, l'aigle royal », répondit une poule. « Nous, nous sommes des poules, nous ne pourrons jamais voler ainsi. » L'aiglon baissa la tête et continua sa vie de poule, ignorant jusqu'à sa mort qu'il portait en lui les ailes capables de conquérir le ciel tout entier.",
+        "ar": "وجد مزارع بيضة نسر سقطت من العش ووضعها تحت دجاجة حاضنة. فقس النسر الصغير بين الكتاكيت ونشأ معتقدا أنه دجاجة، ينقر الحبوب ويقوقئ بتعثر، دون أن يطير أبدا أعلى من الكتاكيت الأخرى. في أحد الأيام، حلّق نسر حقيقي فوق المزرعة، مهيبا في السماء. سأل النسر الصغير مندهشا: «من هذا؟» أجابت دجاجة: «هذا ملك الطيور، النسر الملكي. أما نحن فنحن دجاجات، لن نستطيع الطيران هكذا أبدا.» أطرق النسر الصغير رأسه واستمر في حياته كدجاجة، جاهلا حتى وفاته أنه كان يحمل بداخله أجنحة قادرة على غزو السماء بأكملها.",
+        "en": "A farmer found an eagle egg that had fallen from its nest and placed it under a brooding hen. The eaglet hatched among the chicks and grew up believing he was a chicken, pecking at grain and clucking awkwardly, never flying higher than the other chicks. One day, a real eagle flew over the farm, majestic in the sky. \"Who is that?\" the eaglet asked, amazed. \"That is the king of birds, the golden eagle,\" a hen replied. \"We are chickens, we could never fly like that.\" The eaglet lowered his head and continued his life as a chicken, never knowing, until his death, that he carried within him wings capable of conquering the entire sky."
+      }
+    },
+    {
+      "id": "hist-28",
+      "theme": "nature",
+      "niveau": "9-13",
+      "titre": {
+        "fr": "Les abeilles disparues",
+        "ar": "النحل المفقود",
+        "en": "The Vanished Bees"
+      },
+      "morale": {
+        "fr": "Chaque être vivant, même le plus petit, joue un rôle essentiel dans l'équilibre de la nature.",
+        "ar": "كل كائن حي، حتى أصغره، يلعب دورا أساسيا في توازن الطبيعة.",
+        "en": "Every living creature, even the smallest, plays an essential role in the balance of nature."
+      },
+      "texte": {
+        "fr": "Dans un village entouré de vergers, les habitants utilisaient de plus en plus de produits chimiques pour protéger leurs cultures des insectes. Peu à peu, sans que personne ne le remarque vraiment, les abeilles se firent de plus en plus rares. L'année suivante, les arbres fruitiers, non pollinisés, donnèrent à peine quelques fruits chétifs. Une petite fille nommée Amira demanda à son grand-père pourquoi. Celui-ci lui expliqua patiemment que les abeilles, en butinant, transportaient le pollen d'une fleur à l'autre, permettant aux fruits de se former. Sans elles, pas de pollinisation, et sans pollinisation, pas de récolte. Le village décida alors de réduire les produits chimiques et de planter des fleurs sauvages pour attirer à nouveau les abeilles, redonnant vie aux vergers année après année.",
+        "ar": "في قرية محاطة ببساتين الفاكهة، كان السكان يستخدمون بشكل متزايد المنتجات الكيميائية لحماية محاصيلهم من الحشرات. شيئا فشيئا، ودون أن يلاحظ أحد ذلك حقا، أصبح النحل أكثر ندرة. في السنة التالية، أعطت أشجار الفاكهة، غير الملقحة، ثمارا قليلة وضعيفة بالكاد. سألت فتاة صغيرة تدعى أميرة جدها عن السبب. شرح لها بصبر أن النحل، أثناء جمعه لرحيق الزهور، ينقل حبوب اللقاح من زهرة إلى أخرى، مما يسمح بتكوّن الثمار. بدونها، لا يوجد تلقيح، وبدون تلقيح، لا يوجد محصول. قررت القرية عندها تقليل استخدام المواد الكيميائية وزراعة زهور برية لجذب النحل من جديد، مما أعاد الحياة إلى البساتين سنة بعد سنة.",
+        "en": "In a village surrounded by orchards, the residents used more and more chemicals to protect their crops from insects. Little by little, without anyone truly noticing, bees became increasingly rare. The following year, the unpollinated fruit trees barely produced a few stunted fruits. A little girl named Amira asked her grandfather why. He patiently explained that bees, as they gathered nectar, carried pollen from one flower to another, allowing fruit to form. Without them, no pollination, and without pollination, no harvest. The village then decided to reduce chemical use and plant wild flowers to attract the bees back, bringing the orchards back to life year after year."
+      }
+    },
+    {
+      "id": "hist-29",
+      "theme": "valeurs",
+      "niveau": "6-9",
+      "titre": {
+        "fr": "Le prix du silence",
+        "ar": "ثمن الصمت",
+        "en": "The Price of Silence"
+      },
+      "morale": {
+        "fr": "Avoir le courage d'assumer ses erreurs est plus précieux que de garder un secret pour se protéger.",
+        "ar": "الشجاعة في تحمل أخطائنا أثمن من الاحتفاظ بسر لحماية أنفسنا.",
+        "en": "Having the courage to own up to our mistakes is more valuable than keeping a secret to protect ourselves."
+      },
+      "texte": {
+        "fr": "En jouant au ballon dans la cour, Walid cassa accidentellement la belle vitre de la fenêtre du voisin. Personne ne l'avait vu, et il aurait pu simplement rentrer chez lui sans rien dire. Mais toute la soirée, il se sentit mal à l'aise, incapable même de profiter de son dîner préféré. Le lendemain matin, il alla frapper à la porte du voisin, expliqua ce qui s'était passé, et proposa d'utiliser ses économies pour réparer la vitre. Le voisin, touché par cette honnêteté rare chez un enfant, refusa l'argent et lui dit simplement : « Ton courage de venir me le dire vaut bien plus que n'importe quelle vitre. » Walid rentra chez lui le cœur léger, ayant appris que la tranquillité d'esprit n'a pas de prix.",
+        "ar": "أثناء لعبه بالكرة في الفناء، كسر وليد بالخطأ نافذة زجاجية جميلة تخص الجار. لم يره أحد، وكان بإمكانه ببساطة العودة إلى منزله دون أن يقول شيئا. لكنه شعر طوال المساء بعدم الارتياح، غير قادر حتى على الاستمتاع بعشائه المفضل. في صباح اليوم التالي، ذهب ليطرق باب الجار، وشرح له ما حدث، واقترح استخدام مدخراته لإصلاح النافذة. تأثر الجار بهذا الصدق النادر عند طفل، فرفض المال وقال له ببساطة: «شجاعتك في المجيء لإخباري تستحق أكثر بكثير من أي نافذة.» عاد وليد إلى منزله وقلبه خفيف، بعد أن تعلم أن راحة البال لا تُقدَّر بثمن.",
+        "en": "While playing ball in the courtyard, Walid accidentally broke his neighbor's beautiful window pane. No one had seen him, and he could have simply gone home without saying a word. But all evening, he felt uneasy, unable even to enjoy his favorite dinner. The next morning, he went and knocked on the neighbor's door, explained what had happened, and offered to use his savings to repair the window. The neighbor, touched by this rare honesty in a child, refused the money and simply told him: \"Your courage in coming to tell me is worth far more than any window.\" Walid went home with a light heart, having learned that peace of mind has no price."
+      }
+    },
+    {
+      "id": "hist-30",
+      "theme": "sagesse",
+      "niveau": "9-13",
+      "titre": {
+        "fr": "Le marchand et les deux sacs",
+        "ar": "التاجر والكيسان",
+        "en": "The Merchant and the Two Bags"
+      },
+      "morale": {
+        "fr": "Se concentrer sur ce qu'on a reçu plutôt que sur ce qui nous manque rend la vie bien plus légère.",
+        "ar": "التركيز على ما حصلنا عليه بدلا مما ينقصنا يجعل الحياة أخف بكثير.",
+        "en": "Focusing on what we have received rather than what we lack makes life much lighter."
+      },
+      "texte": {
+        "fr": "Un vieux sage racontait qu'à sa naissance, chaque personne reçoit deux sacs invisibles à porter dans son dos : l'un devant, rempli des défauts et malheurs des autres, que l'on voit très facilement ; et l'autre derrière, rempli de nos propres défauts, que l'on a beaucoup de mal à voir. « C'est pour cela », expliquait-il, « que nous remarquons si vite les erreurs des autres, et si difficilement les nôtres. » Un jeune homme, marqué par cette leçon, décida chaque soir de faire l'exercice inverse : chercher un sac différent, rempli cette fois des qualités et des bonnes actions des gens qu'il avait croisés dans la journée. Sa vie en fut transformée, débordant peu à peu de gratitude plutôt que de jugement.",
+        "ar": "روى حكيم عجوز أن كل شخص عند ولادته يتلقى كيسين غير مرئيين يحملهما على ظهره: أحدهما في الأمام، مملوء بعيوب ومصائب الآخرين، والذي نراه بسهولة كبيرة؛ والآخر في الخلف، مملوء بعيوبنا الخاصة، والذي يصعب علينا رؤيته كثيرا. شرح قائلا: «لهذا السبب، نلاحظ بسرعة أخطاء الآخرين، وبصعوبة كبيرة أخطاءنا نحن.» شاب، تأثر بهذا الدرس، قرر أن يقوم كل مساء بالتمرين المعاكس: البحث عن كيس مختلف، مملوء هذه المرة بمزايا وأعمال الناس الطيبة الذين صادفهم خلال يومه. تحولت حياته بذلك، وامتلأت شيئا فشيئا بالامتنان بدلا من الحكم على الآخرين.",
+        "en": "An old wise man used to say that at birth, every person receives two invisible bags to carry on their back: one in front, filled with other people's faults and misfortunes, which we see very easily; and the other behind, filled with our own faults, which we find very hard to see. \"That is why,\" he explained, \"we notice others' mistakes so quickly, and our own so rarely.\" A young man, struck by this lesson, decided to do the opposite exercise every evening: to look for a different bag, this time filled with the good qualities and good deeds of the people he had met that day. His life was transformed by it, gradually filling with gratitude instead of judgment."
+      }
+    },
+    {
+      "id": "hist-31",
+      "theme": "humanite",
+      "niveau": "6-9",
+      "titre": {
+        "fr": "La couverture partagée",
+        "ar": "البطانية المشتركة",
+        "en": "The Shared Blanket"
+      },
+      "morale": {
+        "fr": "Un acte de générosité, aussi petit soit-il, réchauffe deux cœurs à la fois.",
+        "ar": "عمل الكرم، مهما كان صغيرا، يُدفئ قلبين في آنٍ واحد.",
+        "en": "An act of generosity, however small, warms two hearts at once."
+      },
+      "texte": {
+        "fr": "Par une nuit d'hiver particulièrement froide, Malik remarqua par la fenêtre un vieil homme sans-abri assis sur le trottoir en face de chez lui, tremblant sous une fine veste. Sans réveiller ses parents, Malik prit sa couverture préférée, celle avec les étoiles brodées, et l'apporta discrètement au vieil homme, qui le remercia avec des larmes de gratitude dans les yeux. Le lendemain matin, la mère de Malik remarqua l'absence de la couverture et s'inquiéta, mais lorsque Malik lui raconta son geste de la nuit, elle le serra fort dans ses bras. « Tu as peut-être perdu une couverture », lui dit-elle, « mais tu as gagné quelque chose de bien plus grand : un cœur qui sait donner. »",
+        "ar": "في ليلة شتوية شديدة البرودة، لاحظ مالك من النافذة رجلا مسنا بلا مأوى يجلس على الرصيف مقابل منزله، يرتجف تحت سترة رفيعة. دون أن يوقظ والديه، أخذ مالك بطانيته المفضلة، تلك المطرزة بالنجوم، وأحضرها بهدوء للرجل العجوز، الذي شكره ودموع الامتنان في عينيه. في صباح اليوم التالي، لاحظت والدة مالك غياب البطانية وقلقت، لكن عندما أخبرها مالك بما فعله في تلك الليلة، احتضنته بقوة. قالت له: «ربما فقدت بطانية، لكنك كسبت شيئا أعظم بكثير: قلبا يعرف كيف يعطي.»",
+        "en": "On a particularly cold winter night, Malik noticed through the window an old homeless man sitting on the sidewalk across from his house, shivering under a thin jacket. Without waking his parents, Malik took his favorite blanket, the one embroidered with stars, and quietly brought it to the old man, who thanked him with tears of gratitude in his eyes. The next morning, Malik's mother noticed the blanket was missing and grew worried, but when Malik told her about his gesture the night before, she hugged him tightly. \"You may have lost a blanket,\" she told him, \"but you gained something much greater: a heart that knows how to give.\""
+      }
+    },
+    {
+      "id": "hist-32",
+      "theme": "animaux",
+      "niveau": "6-9",
+      "titre": {
+        "fr": "Le hérisson et le renard rusé",
+        "ar": "القنفذ والثعلب الماكر",
+        "en": "The Hedgehog and the Cunning Fox"
+      },
+      "morale": {
+        "fr": "La ruse d'un instant ne remplace jamais la confiance construite sur le long terme.",
+        "ar": "خدعة اللحظة لا تعوض أبدا الثقة المبنية على المدى الطويل.",
+        "en": "A clever trick in the moment never replaces trust built over the long term."
+      },
+      "texte": {
+        "fr": "Un renard affamé rencontra un hérisson et tenta de le convaincre de se dérouler pour discuter tranquillement. « N'aie pas peur de moi », dit le renard d'une voix douce, « je veux simplement être ton ami. » Le hérisson, méfiant mais poli, répondit : « Je resterai roulé en boule pour l'instant, si cela ne te dérange pas. Un vrai ami comprend qu'il faut du temps pour faire confiance. » Vexé, le renard tenta plusieurs ruses les jours suivants pour piéger le hérisson, mais celui-ci restait toujours prudent. Finalement, le renard abandonna et partit chasser ailleurs, tandis que le hérisson, resté sain et sauf, continua sa vie tranquille, ayant judicieusement écouté son instinct plutôt que de belles paroles.",
+        "ar": "التقى ثعلب جائع بقنفذ وحاول إقناعه بفتح جسمه للتحدث بهدوء. قال الثعلب بصوت رقيق: «لا تخف مني، أريد فقط أن أكون صديقك.» أجاب القنفذ، حذرا لكن مهذبا: «سأبقى متكورا الآن، إن لم يزعجك ذلك. الصديق الحقيقي يفهم أن الثقة تحتاج وقتا.» شعر الثعلب بالإهانة، فحاول عدة حيل في الأيام التالية لإيقاع القنفذ في الفخ، لكن هذا الأخير بقي حذرا دائما. في النهاية، استسلم الثعلب وذهب ليصطاد في مكان آخر، بينما استمر القنفذ، الذي بقي سالما، في حياته الهادئة، بعد أن أصغى بحكمة إلى غريزته بدلا من الكلام الجميل.",
+        "en": "A hungry fox met a hedgehog and tried to convince it to uncurl for a friendly chat. \"Don't be afraid of me,\" the fox said in a gentle voice, \"I just want to be your friend.\" The hedgehog, wary but polite, replied: \"I'll stay curled up for now, if you don't mind. A true friend understands that trust takes time.\" Offended, the fox tried several tricks over the following days to trap the hedgehog, but it remained cautious every time. Eventually, the fox gave up and went hunting elsewhere, while the hedgehog, safe and sound, went on with its quiet life, having wisely listened to its instinct rather than fine words."
+      }
+    },
+    {
+      "id": "hist-33",
+      "theme": "nature",
+      "niveau": "6-9",
+      "titre": {
+        "fr": "Le jardin de Yasmine",
+        "ar": "حديقة ياسمين",
+        "en": "Yasmine's Garden"
+      },
+      "morale": {
+        "fr": "Prendre soin d'un petit coin de nature nous apprend la patience et nous relie au monde vivant.",
+        "ar": "الاعتناء بركن صغير من الطبيعة يُعلّمنا الصبر ويربطنا بالعالم الحي.",
+        "en": "Caring for a small patch of nature teaches us patience and connects us to the living world."
+      },
+      "texte": {
+        "fr": "Yasmine vivait dans un petit appartement en ville, sans jardin. Pour son anniversaire, sa grand-mère lui offrit un petit pot de terre et quelques graines de menthe. « Occupe-toi bien d'elles », lui dit-elle, « et elles t'offriront en retour bien plus que tu n'imagines. » Chaque matin avant l'école, Yasmine arrosait délicatement son petit pot, en lui parlant doucement comme le lui avait montré sa grand-mère. Après plusieurs semaines, de petites pousses vertes apparurent, puis grandirent en un joli buisson parfumé. Yasmine offrit fièrement des feuilles de menthe à toute sa famille pour préparer le thé, et comprit que même dans un tout petit espace, on peut faire grandir quelque chose de vivant et de précieux.",
+        "ar": "كانت ياسمين تعيش في شقة صغيرة في المدينة، بدون حديقة. في عيد ميلادها، أهدتها جدتها إناء صغيرا من التراب وبعض بذور النعناع. قالت لها: «اعتني بها جيدا، وستقدم لك في المقابل أكثر بكثير مما تتخيلين.» كل صباح قبل الذهاب إلى المدرسة، كانت ياسمين تسقي إناءها الصغير برفق، وتحدثه بلطف كما أرتها جدتها. بعد عدة أسابيع، ظهرت براعم خضراء صغيرة، ثم نمت لتصبح شجيرة جميلة عطرة. قدمت ياسمين بفخر أوراق النعناع لكل عائلتها لتحضير الشاي، وأدركت أنه حتى في مساحة صغيرة جدا، يمكننا أن نُنمّي شيئا حيا وثمينا.",
+        "en": "Yasmine lived in a small city apartment, with no garden. For her birthday, her grandmother gave her a small pot of soil and a few mint seeds. \"Take good care of them,\" she told her, \"and they will give you back much more than you imagine.\" Every morning before school, Yasmine gently watered her little pot, speaking softly to it as her grandmother had shown her. After several weeks, small green sprouts appeared, then grew into a lovely fragrant bush. Yasmine proudly offered mint leaves to her whole family to make tea, and understood that even in a very small space, one can grow something alive and precious."
+      }
+    },
+    {
+      "id": "hist-34",
+      "theme": "valeurs",
+      "niveau": "9-13",
+      "titre": {
+        "fr": "Le champion et le dernier de la course",
+        "ar": "البطل والأخير في السباق",
+        "en": "The Champion and the Last in the Race"
+      },
+      "morale": {
+        "fr": "La vraie grandeur se mesure à la façon dont on traite les plus faibles, pas seulement à ses propres victoires.",
+        "ar": "العظمة الحقيقية تُقاس بطريقة معاملتنا للأضعف، وليس فقط بانتصاراتنا الشخصية.",
+        "en": "True greatness is measured by how we treat the weakest, not only by our own victories."
+      },
+      "texte": {
+        "fr": "Lors de la course scolaire annuelle, Yacine, le meilleur coureur de l'école, prenait une avance considérable sur tous ses camarades. En passant près de la ligne d'arrivée, il remarqua un petit garçon en fin de peloton, trébuchant et sur le point d'abandonner en larmes, découragé d'être toujours le dernier. Au lieu de foncer vers la victoire assurée, Yacine ralentit, revint vers lui, et l'encouragea à continuer en courant à ses côtés jusqu'à la ligne d'arrivée, où ils franchirent ensemble le fil, sous les applaudissements de tous. Yacine ne remporta pas la première place ce jour-là, mais son professeur lui dit : « Tu as gagné quelque chose de bien plus rare qu'une médaille : le respect de tous. »",
+        "ar": "خلال السباق المدرسي السنوي، كان ياسين، أفضل عدّاء في المدرسة، يتقدم بفارق كبير عن كل زملائه. وهو يمر بالقرب من خط النهاية، لاحظ صبيا صغيرا في نهاية المجموعة، يتعثر وعلى وشك الاستسلام باكيا، محبطا لكونه دائما الأخير. بدلا من الاندفاع نحو النصر المؤكد، أبطأ ياسين، وعاد إليه، وشجعه على المتابعة وهو يركض بجانبه حتى خط النهاية، حيث عبرا الخط معا، وسط تصفيق الجميع. لم يفز ياسين بالمركز الأول في ذلك اليوم، لكن معلمه قال له: «لقد كسبت شيئا أندر بكثير من الميدالية: احترام الجميع.»",
+        "en": "During the annual school race, Yacine, the school's best runner, was pulling far ahead of all his classmates. Passing near the finish line, he noticed a little boy at the back of the pack, stumbling and about to give up in tears, discouraged at always being last. Instead of rushing toward his assured victory, Yacine slowed down, went back to him, and encouraged him to keep going, running alongside him all the way to the finish line, where they crossed the line together, to applause from everyone. Yacine did not win first place that day, but his teacher told him: \"You gained something far rarer than a medal: everyone's respect.\""
+      }
+    },
+    {
+      "id": "hist-35",
+      "theme": "sagesse",
+      "niveau": "6-9",
+      "titre": {
+        "fr": "La boîte à soucis",
+        "ar": "صندوق الهموم",
+        "en": "The Worry Box"
+      },
+      "morale": {
+        "fr": "Nommer ce qui nous inquiète et le confier à quelqu'un allège toujours le poids qu'on porte seul.",
+        "ar": "تسمية ما يقلقنا ومشاركته مع شخص آخر تُخفف دائما من الثقل الذي نحمله وحدنا.",
+        "en": "Naming what worries us and sharing it with someone always lightens the weight we carry alone."
+      },
+      "texte": {
+        "fr": "Le petit Idriss avait toujours du mal à s'endormir, l'esprit rempli de petites inquiétudes de la journée. Sa grand-mère lui fabriqua une jolie boîte en bois qu'elle appela « la boîte à soucis ». « Chaque soir », lui expliqua-t-elle, « écris ton souci sur un petit papier, glisse-le dans la boîte, et ferme le couvercle. Cette nuit, la boîte portera ton souci à ta place, pour que toi, tu puisses dormir tranquille. » Idriss suivit ce rituel chaque soir, écrivant parfois une phrase, parfois juste un mot. Peu à peu, il remarqua que le simple fait de nommer son inquiétude et de la « confier » à la boîte l'apaisait profondément, et il comprit que partager ce qui pèse sur le cœur, même avec une simple boîte, allège toujours le fardeau.",
+        "ar": "كان إدريس الصغير يجد دائما صعوبة في النوم، وعقله مليء بهموم اليوم الصغيرة. صنعت له جدته صندوقا خشبيا جميلا أسمته «صندوق الهموم». شرحت له: «كل مساء، اكتب همّك على ورقة صغيرة، ضعها في الصندوق، وأغلق الغطاء. في هذه الليلة، سيحمل الصندوق همّك بدلا منك، حتى تستطيع أنت النوم بهدوء.» اتبع إدريس هذا الطقس كل مساء، كاتبا أحيانا جملة، وأحيانا مجرد كلمة. شيئا فشيئا، لاحظ أن مجرد تسمية قلقه و«تسليمه» للصندوق كان يُهدئه بعمق، وأدرك أن مشاركة ما يثقل القلب، حتى مع صندوق بسيط، يُخفف دائما من العبء.",
+        "en": "Little Idriss always had trouble falling asleep, his mind filled with the small worries of the day. His grandmother made him a pretty wooden box which she called \"the worry box.\" \"Every evening,\" she explained to him, \"write your worry on a little piece of paper, slip it into the box, and close the lid. Tonight, the box will carry your worry in your place, so that you can sleep peacefully.\" Idriss followed this ritual every evening, sometimes writing a sentence, sometimes just a word. Little by little, he noticed that simply naming his worry and \"entrusting\" it to the box deeply soothed him, and he understood that sharing what weighs on the heart, even with a simple box, always lightens the burden."
+      }
+    },
+    {
+      "id": "hist-36",
+      "theme": "animaux",
+      "niveau": "9-13",
+      "titre": {
+        "fr": "Le troupeau et le mouton différent",
+        "ar": "القطيع والخروف المختلف",
+        "en": "The Flock and the Different Sheep"
+      },
+      "morale": {
+        "fr": "Être différent n'est pas une faiblesse : c'est parfois exactement ce qui sauve tout le monde.",
+        "ar": "أن تكون مختلفا ليس ضعفا: أحيانا هو بالضبط ما ينقذ الجميع.",
+        "en": "Being different is not a weakness: sometimes it is exactly what saves everyone."
+      },
+      "texte": {
+        "fr": "Dans un troupeau de moutons tous identiques, un agneau naquit avec une tache noire inhabituelle sur le dos, ce qui lui valut d'être moqué par les autres et tenu à l'écart. Il grandit un peu à part, souvent seul en bordure du troupeau. Un soir de brouillard épais, le berger perdit de vue une partie de son troupeau, incapable de les distinguer dans la purée blanche qui l'entourait. Mais de loin, il repéra la tache noire de l'agneau différent, qui se détachait clairement dans la brume, et put ainsi retrouver tout le groupe grâce à ce repère. Ce jour-là, le mouton à la tache noire, autrefois moqué, devint le plus admiré et le plus précieux de tout le troupeau.",
+        "ar": "في قطيع من الخراف كلها متطابقة، وُلد حمل ببقعة سوداء غير معتادة على ظهره، مما جعله عرضة للسخرية من الآخرين وتم إبعاده. كبر منعزلا نوعا ما، غالبا وحيدا على أطراف القطيع. في مساء ضبابي كثيف، فقد الراعي جزءا من قطيعه، غير قادر على تمييزهم في البياض الكثيف المحيط به. لكن من بعيد، لمح البقعة السوداء للحمل المختلف، التي كانت تبرز بوضوح في الضباب، واستطاع بذلك إيجاد المجموعة بأكملها بفضل هذه العلامة. في ذلك اليوم، أصبح الخروف ذو البقعة السوداء، الذي كان يُسخر منه سابقا، الأكثر إعجابا وقيمة في القطيع بأكمله.",
+        "en": "In a flock of identical sheep, a lamb was born with an unusual black patch on its back, which caused it to be mocked by the others and kept at a distance. It grew up somewhat apart, often alone at the edge of the flock. On an evening of thick fog, the shepherd lost sight of part of his flock, unable to make them out in the white haze surrounding him. But from a distance, he spotted the black patch of the different lamb, standing out clearly in the mist, and was thus able to find the whole group thanks to this marker. That day, the sheep with the black patch, once mocked, became the most admired and precious of the entire flock."
+      }
+    },
+    {
+      "id": "hist-37",
+      "theme": "humanite",
+      "niveau": "6-9",
+      "titre": {
+        "fr": "Le nouveau de la classe",
+        "ar": "التلميذ الجديد في الصف",
+        "en": "The New Kid in Class"
+      },
+      "morale": {
+        "fr": "Accueillir chaleureusement quelqu'un de nouveau demande peu d'effort, mais peut changer toute sa journée, voire sa vie.",
+        "ar": "الترحيب الحار بشخص جديد يتطلب جهدا قليلا، لكنه قد يُغيّر يومه بأكمله، بل حياته.",
+        "en": "Warmly welcoming someone new takes little effort, but can change their whole day, even their life."
+      },
+      "texte": {
+        "fr": "Karim arriva dans une nouvelle école en plein milieu de l'année, ne connaissant absolument personne. À la récréation, il resta seul dans un coin de la cour, n'osant approcher aucun groupe déjà formé. Sarah, une élève de sa classe, le remarqua et se souvint de ce qu'elle avait ressenti l'année précédente en arrivant elle-même dans une nouvelle ville. Elle s'approcha simplement et lui dit : « Tu veux jouer avec nous ? » Cette petite phrase changea complètement la journée de Karim, qui se fit rapidement des amis grâce à cette première main tendue. Des années plus tard, devenu adulte, Karim racontait encore que ce simple geste de gentillesse avait été le début de la plus belle amitié de sa vie.",
+        "ar": "وصل كريم إلى مدرسة جديدة في منتصف السنة الدراسية، لا يعرف أحدا على الإطلاق. في وقت الاستراحة، بقي وحيدا في زاوية من الفناء، لا يجرؤ على الاقتراب من أي مجموعة مُشكّلة بالفعل. لاحظته سارة، تلميذة في صفه، وتذكرت ما شعرت به في السنة السابقة عندما وصلت هي نفسها إلى مدينة جديدة. اقتربت منه ببساطة وقالت له: «هل تريد اللعب معنا؟» غيّرت هذه الجملة الصغيرة يوم كريم بالكامل، الذي كوّن سريعا أصدقاء بفضل هذه اليد الممدودة الأولى. بعد سنوات، وقد أصبح كريم راشدا، كان لا يزال يحكي أن هذه البادرة البسيطة من اللطف كانت بداية أجمل صداقة في حياته.",
+        "en": "Karim arrived at a new school in the middle of the school year, knowing absolutely no one. At recess, he stood alone in a corner of the yard, not daring to approach any already-formed group. Sarah, a classmate, noticed him and remembered how she had felt the previous year when she herself had arrived in a new city. She simply walked up to him and said, \"Do you want to play with us?\" This small sentence completely changed Karim's day, and he quickly made friends thanks to that first hand reached out to him. Years later, now an adult, Karim still told the story of how that simple act of kindness had been the beginning of the greatest friendship of his life."
+      }
+    },
+    {
+      "id": "hist-38",
+      "theme": "nature",
+      "niveau": "9-13",
+      "titre": {
+        "fr": "Le grand-père et la dernière source",
+        "ar": "الجد والنبع الأخير",
+        "en": "The Grandfather and the Last Spring"
+      },
+      "morale": {
+        "fr": "Ce que nous héritons de la nature, nous devons le transmettre intact, voire amélioré, aux générations suivantes.",
+        "ar": "ما نرثه من الطبيعة يجب أن نُسلّمه سليما، بل محسّنا، للأجيال القادمة.",
+        "en": "What we inherit from nature, we must pass on intact, even improved, to future generations."
+      },
+      "texte": {
+        "fr": "Dans une vallée aride, une petite source d'eau claire coulait depuis des siècles, seule survivante parmi les nombreuses sources que la région avait autrefois connues, la plupart taries à cause de la surexploitation. Le grand-père d'Hamza avait passé sa vie à protéger cette source, interdisant qu'on y jette le moindre déchet et limitant la quantité d'eau prélevée par chaque famille. Certains villageois, impatients, le trouvaient trop strict. Mais lorsque, des décennies plus tard, une terrible sécheresse frappa toute la région, cette unique source, préservée grâce à sa vigilance, sauva la vie de tout le village pendant les mois les plus difficiles. Hamza, devenu à son tour gardien de la source, comprit que la prudence de son grand-père n'était pas de l'excès de zèle, mais une sagesse tournée vers l'avenir.",
+        "ar": "في وادٍ قاحل، كان نبع ماء صغير وصافٍ يتدفق منذ قرون، الناجي الوحيد من بين العديد من الينابيع التي عرفتها المنطقة سابقا، والتي جفّ معظمها بسبب الاستغلال المفرط. أمضى جد حمزة حياته يحمي هذا النبع، مانعا رمي أي نفايات فيه ومحددا كمية الماء التي تأخذها كل عائلة. بعض القرويين، غير الصبورين، وجدوه صارما جدا. لكن عندما ضرب جفاف رهيب المنطقة بأكملها بعد عقود، أنقذ هذا النبع الوحيد، المحفوظ بفضل يقظته، حياة القرية بأكملها خلال أصعب الأشهر. أدرك حمزة، الذي أصبح بدوره حارسا للنبع، أن حذر جده لم يكن مبالغة، بل حكمة موجهة نحو المستقبل.",
+        "en": "In an arid valley, a small spring of clear water had flowed for centuries, the sole survivor among the many springs the region had once known, most of which had dried up due to overexploitation. Hamza's grandfather had spent his life protecting this spring, forbidding any waste from being thrown into it and limiting the amount of water each family could draw. Some impatient villagers found him too strict. But when, decades later, a terrible drought struck the whole region, this single spring, preserved thanks to his vigilance, saved the entire village during the hardest months. Hamza, who in turn became guardian of the spring, understood that his grandfather's caution had not been excessive zeal, but wisdom looking toward the future."
+      }
+    },
+    {
+      "id": "hist-39",
+      "theme": "valeurs",
+      "niveau": "9-13",
+      "titre": {
+        "fr": "L'artisan et l'apprenti pressé",
+        "ar": "الحرفي والمتدرب المتعجل",
+        "en": "The Craftsman and the Impatient Apprentice"
+      },
+      "morale": {
+        "fr": "La qualité et la maîtrise véritable ne s'improvisent jamais : elles se construisent avec le temps et l'humilité.",
+        "ar": "الجودة والإتقان الحقيقي لا يُرتجلان أبدا: بل يُبنيان بالوقت والتواضع.",
+        "en": "True quality and mastery are never improvised: they are built with time and humility."
+      },
+      "texte": {
+        "fr": "Un jeune apprenti menuisier, impatient de devenir un maître, demandait sans cesse à son professeur de lui apprendre les techniques les plus complexes, trouvant les exercices de base ennuyeux et inutiles. Le vieux menuisier lui répondait toujours : « Maîtrise d'abord parfaitement ce simple assemblage, et le reste suivra naturellement. » Frustré, l'apprenti finit par quitter l'atelier pour se former plus vite ailleurs, en autodidacte, sautant les bases qu'il jugeait trop lentes à apprendre. Des années plus tard, il croisa son ancien maître au marché et lui montra fièrement une table qu'il avait fabriquée. Le vieux menuisier l'examina en silence, puis lui montra discrètement un assemblage mal ajusté qui, avec le temps, ferait fatalement craquer tout le meuble. « Les fondations qu'on ignore », lui dit-il doucement, « finissent toujours par se rappeler à nous. »",
+        "ar": "كان متدرب نجار شاب، متعجلا ليصبح معلما، يطلب باستمرار من أستاذه أن يعلمه أصعب التقنيات، مستصعبا التمارين الأساسية ومعتبرا إياها مملة وغير مفيدة. كان النجار العجوز يجيبه دائما: «أتقن أولا هذا التجميع البسيط بشكل كامل، والباقي سيأتي بشكل طبيعي.» محبطا، انتهى الأمر بالمتدرب بمغادرة الورشة ليتعلم بشكل أسرع في مكان آخر، معتمدا على نفسه، متجاوزا الأساسيات التي اعتبرها بطيئة التعلم. بعد سنوات، صادف معلمه القديم في السوق وأراه بفخر طاولة صنعها بنفسه. فحصها النجار العجوز بصمت، ثم أشار له بهدوء إلى تجميع غير محكم سيؤدي حتما، مع مرور الوقت، إلى تصدع الأثاث بأكمله. قال له بلطف: «الأسس التي نتجاهلها تعود دائما لتُذكّرنا بنفسها.»",
+        "en": "A young carpenter's apprentice, impatient to become a master, constantly asked his teacher to teach him the most complex techniques, finding the basic exercises boring and useless. The old carpenter always answered him: \"First perfectly master this simple joint, and the rest will follow naturally.\" Frustrated, the apprentice eventually left the workshop to train faster elsewhere, on his own, skipping the basics he judged too slow to learn. Years later, he ran into his former master at the market and proudly showed him a table he had made. The old carpenter examined it in silence, then quietly pointed out a poorly fitted joint that, over time, would inevitably cause the whole piece of furniture to crack. \"The foundations we ignore,\" he told him gently, \"always come back to remind us of themselves.\""
+      }
+    },
+    {
+      "id": "hist-40",
+      "theme": "sagesse",
+      "niveau": "6-9",
+      "titre": {
+        "fr": "Le bocal de cailloux",
+        "ar": "برطمان الحصى",
+        "en": "The Jar of Pebbles"
+      },
+      "morale": {
+        "fr": "Il faut mettre les choses vraiment importantes en premier dans notre vie ; le reste trouve toujours sa place ensuite.",
+        "ar": "يجب أن نضع الأشياء المهمة حقا أولا في حياتنا؛ والباقي يجد مكانه دائما بعد ذلك.",
+        "en": "We must put the truly important things first in our lives; everything else always finds its place afterward."
+      },
+      "texte": {
+        "fr": "Un professeur montra un jour à sa classe un grand bocal vide, qu'il remplit de grosses pierres jusqu'en haut. « Ce bocal est-il plein ? » demanda-t-il. « Oui ! » répondirent les élèves. Il versa alors du gravier fin, qui se glissa entre les pierres. « Et maintenant ? » « Oui, maintenant il est plein ! » Il ajouta ensuite du sable, qui remplit les derniers espaces vides. « Cette fois, il est vraiment plein », dirent les élèves, convaincus. Le professeur sourit et expliqua : « Les grosses pierres représentent les choses vraiment importantes de votre vie : la famille, la santé, les valeurs. Si vous remplissez d'abord votre bocal de sable ou de petits soucis, il n'y aura plus jamais de place pour les grosses pierres. Mais si vous placez d'abord ce qui compte vraiment, tout le reste trouve toujours sa place. »",
+        "ar": "أرى معلم يوما تلاميذه برطمانا كبيرا فارغا، ملأه بحجارة كبيرة حتى الأعلى. سأل: «هل هذا البرطمان مملوء؟» أجاب التلاميذ: «نعم!» ثم سكب حصى ناعمة، التي انزلقت بين الحجارة. «والآن؟» «نعم، الآن هو مملوء!» ثم أضاف رملا، ملأ آخر المساحات الفارغة. قال التلاميذ، مقتنعين: «هذه المرة، هو مملوء حقا.» ابتسم المعلم وشرح: «الحجارة الكبيرة تمثل الأشياء المهمة حقا في حياتكم: العائلة، الصحة، القيم. إذا ملأتم برطمانكم أولا بالرمل أو بالهموم الصغيرة، فلن يكون هناك مكان أبدا للحجارة الكبيرة. لكن إذا وضعتم أولا ما يهم حقا، فإن كل شيء آخر يجد دائما مكانه.»",
+        "en": "One day, a teacher showed his class a large empty jar, which he filled to the top with big rocks. \"Is this jar full?\" he asked. \"Yes!\" the students answered. He then poured in fine gravel, which slipped between the rocks. \"And now?\" \"Yes, now it's full!\" He then added sand, which filled the last empty spaces. \"This time, it's really full,\" the students said, convinced. The teacher smiled and explained: \"The big rocks represent the truly important things in your life: family, health, values. If you first fill your jar with sand or small worries, there will never be room for the big rocks. But if you place what truly matters first, everything else always finds its place.\""
+      }
+    }
+  ]
+}

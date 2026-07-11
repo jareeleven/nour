@@ -110,7 +110,7 @@ const T = {
     passportNotVisited: "Non visité",
     storiesTitle: "📖 Histoires du Savoir",
     storiesSub: "Contes inspirés de la culture et des valeurs algériennes",
-    storiesBack: "Retour", storiesRead: "Lire",
+    storiesBack: "Retour", storiesRead: "Lire", storiesMoral: "Ce qu'il faut retenir",
     parentBack: "Retour", parentSpace: "Espace Parent",
     parentTitle: (n) => `Progrès de ${n}`,
     parentXp: "XP total", parentKingdoms: "Royaumes", parentSuccess: "Réussite",
@@ -146,7 +146,7 @@ const T = {
     passportNotVisited: "لم تتم الزيارة",
     storiesTitle: "📖 قصص المعرفة",
     storiesSub: "حكايات مستوحاة من الثقافة والقيم الجزائرية",
-    storiesBack: "رجوع", storiesRead: "اقرأ",
+    storiesBack: "رجوع", storiesRead: "اقرأ", storiesMoral: "العبرة",
     parentBack: "رجوع", parentSpace: "فضاء الوالدين",
     parentTitle: (n) => `تقدّم ${n}`,
     parentXp: "مجموع النقاط", parentKingdoms: "الممالك", parentSuccess: "نسبة النجاح",
@@ -182,7 +182,7 @@ const T = {
     passportNotVisited: "Not visited",
     storiesTitle: "📖 Stories of Knowledge",
     storiesSub: "Tales inspired by Algerian culture and values",
-    storiesBack: "Back", storiesRead: "Read",
+    storiesBack: "Back", storiesRead: "Read", storiesMoral: "Moral of the story",
     parentBack: "Back", parentSpace: "Parent Space",
     parentTitle: (n) => `${n}'s progress`,
     parentXp: "Total XP", parentKingdoms: "Kingdoms", parentSuccess: "Success rate",
@@ -679,6 +679,15 @@ export default function NourApp() {
   }
 
   if (screen === "stories") {
+    // Source stories use age bands "6-9" / "9-13"; map the app's 3 school
+    // cycles onto them so a child only sees age-appropriate stories.
+    const storyMatchesLevel = (niveau) => {
+      if (profile.level === "c1") return niveau === "6-9";
+      if (profile.level === "college") return niveau === "9-13";
+      return true; // c2 (9-11) sits across both bands
+    };
+    const visibleStories = STORIES.filter((s) => storyMatchesLevel(s.niveau));
+
     if (activeStory) {
       const s = STORIES.find((x) => x.id === activeStory);
       return (
@@ -688,13 +697,17 @@ export default function NourApp() {
               <div className="flex items-center gap-2 mb-4">
                 <button onClick={() => setActiveStory(null)} className="w-8 h-8 rounded-xl bg-white/15 flex items-center justify-center"><ArrowLeft size={16} color="white" /></button>
                 <span className="text-white font-bold">{t("storiesBack")}</span>
-                <div className="ml-auto"><SpeakBtn text={s.text} lang={lang} /></div>
+                <div className="ml-auto"><SpeakBtn text={s.text[lang]} lang={lang} /></div>
               </div>
               <div className="flex-1 overflow-y-auto">
                 <GlassCard>
                   <div className="text-5xl text-center mb-3">{s.icon}</div>
-                  <h3 className="text-white font-black text-lg text-center mb-4">{s.title}</h3>
-                  <p className="text-white/90 text-sm leading-relaxed">{s.text}</p>
+                  <h3 className="text-white font-black text-lg text-center mb-4">{s.title[lang]}</h3>
+                  <p className="text-white/90 text-sm leading-relaxed">{s.text[lang]}</p>
+                  <div className="mt-5 pt-4 rounded-2xl" style={{ borderTop: "1px solid rgba(255,255,255,0.25)" }}>
+                    <p className="text-[11px] uppercase tracking-wide text-white/60 font-bold mb-1.5">{t("storiesMoral")}</p>
+                    <p className="text-white text-sm font-semibold leading-relaxed">{s.morale[lang]}</p>
+                  </div>
                 </GlassCard>
               </div>
             </div>
@@ -709,19 +722,19 @@ export default function NourApp() {
             <TopBar profile={profile} onParent={() => setScreen("parent")} t={t} />
             <div className="px-4 pt-4"><h2 className="text-white font-bold text-lg">{t("storiesTitle")}</h2><p className="text-white/70 text-xs">{t("storiesSub")}</p></div>
             <div className="flex-1 overflow-y-auto px-4 py-4 flex flex-col gap-3">
-              {STORIES.map((s) => (
+              {visibleStories.map((s) => (
                 <button key={s.id} onClick={() => setActiveStory(s.id)} className="text-left">
                   <GlassCard className="!p-3.5 flex items-center gap-3">
                     <span className="text-3xl">{s.icon}</span>
-                    <div className="flex-1"><p className="text-white font-bold text-sm">{s.title}</p></div>
+                    <div className="flex-1"><p className="text-white font-bold text-sm">{s.title[lang]}</p></div>
                     <ChevronRight size={16} color="white" />
                   </GlassCard>
                 </button>
               ))}
               <p className="text-white/50 text-[11px] text-center mt-2 px-4">
-                {lang === "fr" ? "Échantillon pilote — la bibliothèque complète (centaines d'histoires) nécessite une équipe de contenu dédiée." :
-                 lang === "ar" ? "عينة تجريبية — المكتبة الكاملة (مئات القصص) تتطلب فريق محتوى مخصص." :
-                 "Pilot sample — the full library (hundreds of stories) requires a dedicated content team."}
+                {lang === "fr" ? `${visibleStories.length} histoires pour ce cycle (${STORIES.length} au total) — la bibliothèque grandit régulièrement.` :
+                 lang === "ar" ? `${visibleStories.length} قصة لهذا المستوى (المجموع ${STORIES.length}) — المكتبة تنمو باستمرار.` :
+                 `${visibleStories.length} stories for this cycle (${STORIES.length} total) — the library keeps growing.`}
               </p>
             </div>
             <BottomNav screen="stories" go={setScreen} t={t} />
