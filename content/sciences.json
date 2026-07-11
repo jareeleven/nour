@@ -1,0 +1,248 @@
+{
+  "c1": [
+    {
+      "q": "Combien de pattes a un chat ?",
+      "options": [
+        "4",
+        "2",
+        "6"
+      ],
+      "a": 0,
+      "id": "sciences-c1-1"
+    },
+    {
+      "q": "Quel astre nous donne la lumière du jour ?",
+      "options": [
+        "Le Soleil",
+        "La Lune",
+        "Une étoile"
+      ],
+      "a": 0,
+      "id": "sciences-c1-2"
+    },
+    {
+      "q": "Combien de sens principaux a le corps humain ?",
+      "options": [
+        "5",
+        "3",
+        "7"
+      ],
+      "a": 0,
+      "id": "sciences-c1-3"
+    },
+    {
+      "q": "Quel organe sert à respirer ?",
+      "options": [
+        "Les poumons",
+        "Le foie",
+        "L'estomac"
+      ],
+      "a": 0,
+      "id": "sciences-c1-4"
+    },
+    {
+      "q": "De quoi les plantes ont-elles besoin pour pousser ?",
+      "options": [
+        "Eau et lumière",
+        "Seulement de l'ombre",
+        "Seulement du sable"
+      ],
+      "a": 0,
+      "id": "sciences-c1-5"
+    },
+    {
+      "q": "Comment appelle-t-on le petit du chat ?",
+      "options": [
+        "Le chaton",
+        "Le poussin",
+        "Le veau"
+      ],
+      "a": 0,
+      "id": "sciences-c1-6"
+    },
+    {
+      "q": "Quelle saison vient après l'hiver ?",
+      "options": [
+        "Le printemps",
+        "L'été",
+        "L'automne"
+      ],
+      "a": 0,
+      "id": "sciences-c1-7"
+    },
+    {
+      "q": "Combien de repas équilibrés faut-il environ par jour ?",
+      "options": [
+        "3",
+        "1",
+        "6"
+      ],
+      "a": 0,
+      "id": "sciences-c1-8"
+    }
+  ],
+  "c2": [
+    {
+      "q": "Quel organe pompe le sang dans le corps ?",
+      "options": [
+        "Le cœur",
+        "Le foie",
+        "Le poumon"
+      ],
+      "a": 0,
+      "id": "sciences-c2-1"
+    },
+    {
+      "q": "Quel est l'état de l'eau à 0°C ?",
+      "options": [
+        "Solide (glace)",
+        "Liquide",
+        "Gazeux"
+      ],
+      "a": 0,
+      "id": "sciences-c2-2"
+    },
+    {
+      "q": "Quel est le rôle des poumons ?",
+      "options": [
+        "Respirer",
+        "Digérer",
+        "Voir"
+      ],
+      "a": 0,
+      "id": "sciences-c2-3"
+    },
+    {
+      "q": "Combien de dents environ un adulte a-t-il ?",
+      "options": [
+        "32",
+        "20",
+        "40"
+      ],
+      "a": 0,
+      "id": "sciences-c2-4"
+    },
+    {
+      "q": "Quel organe filtre le sang dans le corps ?",
+      "options": [
+        "Les reins",
+        "Le cœur",
+        "L'estomac"
+      ],
+      "a": 0,
+      "id": "sciences-c2-5"
+    },
+    {
+      "q": "Quel est l'état de l'eau à 100°C ?",
+      "options": [
+        "Gazeux (vapeur)",
+        "Solide",
+        "Liquide"
+      ],
+      "a": 0,
+      "id": "sciences-c2-6"
+    },
+    {
+      "q": "Quel muscle fait battre le cœur ?",
+      "options": [
+        "Le muscle cardiaque",
+        "Le biceps",
+        "Le mollet"
+      ],
+      "a": 0,
+      "id": "sciences-c2-7"
+    },
+    {
+      "q": "Qu'est-ce que la digestion ?",
+      "options": [
+        "Transformer les aliments en énergie",
+        "Faire circuler le sang",
+        "Faire respirer"
+      ],
+      "a": 0,
+      "id": "sciences-c2-8"
+    }
+  ],
+  "college": [
+    {
+      "q": "Quel gaz les plantes absorbent-elles pour la photosynthèse ?",
+      "options": [
+        "Le dioxyde de carbone",
+        "L'oxygène",
+        "L'azote"
+      ],
+      "a": 0,
+      "id": "sciences-college-1"
+    },
+    {
+      "q": "Combien d'os compte le corps humain adulte, environ ?",
+      "options": [
+        "206",
+        "150",
+        "300"
+      ],
+      "a": 0,
+      "id": "sciences-college-2"
+    },
+    {
+      "q": "Quelle est l'unité de mesure de la force ?",
+      "options": [
+        "Le Newton",
+        "Le Watt",
+        "Le Joule"
+      ],
+      "a": 0,
+      "id": "sciences-college-3"
+    },
+    {
+      "q": "Quel est le rôle des globules rouges ?",
+      "options": [
+        "Transporter l'oxygène",
+        "Combattre les infections",
+        "Digérer"
+      ],
+      "a": 0,
+      "id": "sciences-college-4"
+    },
+    {
+      "q": "Comment appelle-t-on le processus par lequel l'eau devient vapeur ?",
+      "options": [
+        "L'évaporation",
+        "La condensation",
+        "La solidification"
+      ],
+      "a": 0,
+      "id": "sciences-college-5"
+    },
+    {
+      "q": "Quelle partie de la cellule contient l'ADN ?",
+      "options": [
+        "Le noyau",
+        "La membrane",
+        "Le cytoplasme"
+      ],
+      "a": 0,
+      "id": "sciences-college-6"
+    },
+    {
+      "q": "Quel est le gaz le plus abondant dans l'air que nous respirons ?",
+      "options": [
+        "L'azote",
+        "L'oxygène",
+        "Le dioxyde de carbone"
+      ],
+      "a": 0,
+      "id": "sciences-college-7"
+    },
+    {
+      "q": "Quelle énergie provient du Soleil et est captée par les panneaux solaires ?",
+      "options": [
+        "L'énergie solaire",
+        "L'énergie éolienne",
+        "L'énergie hydraulique"
+      ],
+      "a": 0,
+      "id": "sciences-college-8"
+    }
+  ]
+}

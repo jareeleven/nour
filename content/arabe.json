@@ -1,0 +1,248 @@
+{
+  "c1": [
+    {
+      "q": "Combien de lettres compte l'alphabet arabe ?",
+      "options": [
+        "28",
+        "26",
+        "30"
+      ],
+      "a": 0,
+      "id": "arabe-c1-1"
+    },
+    {
+      "q": "Comment dit-on « livre » en arabe ?",
+      "options": [
+        "كتاب",
+        "قلم",
+        "باب"
+      ],
+      "a": 0,
+      "id": "arabe-c1-2"
+    },
+    {
+      "q": "Comment dit-on « soleil » en arabe ?",
+      "options": [
+        "شمس",
+        "قمر",
+        "نجمة"
+      ],
+      "a": 0,
+      "id": "arabe-c1-3"
+    },
+    {
+      "q": "Comment dit-on « maison » en arabe ?",
+      "options": [
+        "بيت",
+        "شجرة",
+        "باب"
+      ],
+      "a": 0,
+      "id": "arabe-c1-4"
+    },
+    {
+      "q": "Quel est le pluriel de « قلم » (stylo) ?",
+      "options": [
+        "أقلام",
+        "أقدام",
+        "أبواب"
+      ],
+      "a": 0,
+      "id": "arabe-c1-5"
+    },
+    {
+      "q": "Comment dit-on « merci » en arabe ?",
+      "options": [
+        "شكرا",
+        "من فضلك",
+        "آسف"
+      ],
+      "a": 0,
+      "id": "arabe-c1-6"
+    },
+    {
+      "q": "Comment dit-on « eau » en arabe ?",
+      "options": [
+        "ماء",
+        "نار",
+        "هواء"
+      ],
+      "a": 0,
+      "id": "arabe-c1-7"
+    },
+    {
+      "q": "Quel mot signifie « école » en arabe ?",
+      "options": [
+        "مدرسة",
+        "مكتبة",
+        "حديقة"
+      ],
+      "a": 0,
+      "id": "arabe-c1-8"
+    }
+  ],
+  "c2": [
+    {
+      "q": "Quel est le pluriel de « ولد » (garçon) ?",
+      "options": [
+        "أولاد",
+        "بنات",
+        "رجال"
+      ],
+      "a": 0,
+      "id": "arabe-c2-1"
+    },
+    {
+      "q": "Complète : السماء ... (Le ciel est ...)",
+      "options": [
+        "زرقاء",
+        "أحمر",
+        "أخضر"
+      ],
+      "a": 0,
+      "id": "arabe-c2-2"
+    },
+    {
+      "q": "Quel est le féminin de « طالب » (étudiant) ?",
+      "options": [
+        "طالبة",
+        "طالبات",
+        "طلاب"
+      ],
+      "a": 0,
+      "id": "arabe-c2-3"
+    },
+    {
+      "q": "Quel est l'antonyme de « ليل » (nuit) ?",
+      "options": [
+        "نهار",
+        "صباح",
+        "مساء"
+      ],
+      "a": 0,
+      "id": "arabe-c2-4"
+    },
+    {
+      "q": "Complète : الشمس ... في الصباح (Le soleil ... le matin)",
+      "options": [
+        "تشرق",
+        "تغرب",
+        "تنام"
+      ],
+      "a": 0,
+      "id": "arabe-c2-5"
+    },
+    {
+      "q": "Quel est le pluriel de « كتاب » (livre) ?",
+      "options": [
+        "كتب",
+        "كتابات",
+        "كاتبون"
+      ],
+      "a": 0,
+      "id": "arabe-c2-6"
+    },
+    {
+      "q": "Quelle phrase signifie « je vais à l'école » ?",
+      "options": [
+        "أذهب إلى المدرسة",
+        "أذهب إلى البيت",
+        "أذهب إلى الحديقة"
+      ],
+      "a": 0,
+      "id": "arabe-c2-7"
+    },
+    {
+      "q": "Quel est le contraire de « كبير » (grand) au féminin ?",
+      "options": [
+        "صغيرة",
+        "كبيرة",
+        "طويلة"
+      ],
+      "a": 0,
+      "id": "arabe-c2-8"
+    }
+  ],
+  "college": [
+    {
+      "q": "Quelle est la nature du mot « يكتب » (il écrit) ?",
+      "options": [
+        "Un verbe au présent",
+        "Un nom",
+        "Un adjectif"
+      ],
+      "a": 0,
+      "id": "arabe-college-1"
+    },
+    {
+      "q": "Quel est l'antonyme de « كبير » (grand) ?",
+      "options": [
+        "صغير",
+        "طويل",
+        "جميل"
+      ],
+      "a": 0,
+      "id": "arabe-college-2"
+    },
+    {
+      "q": "Quelle est la racine du mot « كاتب » (écrivain) ?",
+      "options": [
+        "ك ت ب",
+        "ق ر أ",
+        "ع ل م"
+      ],
+      "a": 0,
+      "id": "arabe-college-3"
+    },
+    {
+      "q": "Quel type de phrase est « هل أنت بخير؟ » ?",
+      "options": [
+        "Une phrase interrogative",
+        "Une phrase affirmative",
+        "Une phrase négative"
+      ],
+      "a": 0,
+      "id": "arabe-college-4"
+    },
+    {
+      "q": "Quel est le duel (pour deux) de « كتاب » ?",
+      "options": [
+        "كتابان",
+        "كتب",
+        "كتابات"
+      ],
+      "a": 0,
+      "id": "arabe-college-5"
+    },
+    {
+      "q": "Quelle est la fonction du mot « اليوم » dans « أذهب اليوم إلى المدرسة » ?",
+      "options": [
+        "Un complément de temps",
+        "Un sujet",
+        "Un verbe"
+      ],
+      "a": 0,
+      "id": "arabe-college-6"
+    },
+    {
+      "q": "Quel est le sens du mot « الصبر » ?",
+      "options": [
+        "La patience",
+        "La colère",
+        "La rapidité"
+      ],
+      "a": 0,
+      "id": "arabe-college-7"
+    },
+    {
+      "q": "Quel est le pluriel brisé de « رجل » (homme) ?",
+      "options": [
+        "رجال",
+        "رجول",
+        "أرجل"
+      ],
+      "a": 0,
+      "id": "arabe-college-8"
+    }
+  ]
+}

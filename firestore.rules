@@ -1,0 +1,40 @@
+rules_version = '2';
+service cloud.firestore {
+  match /databases/{database}/documents {
+
+    // Public read-only reference content: kingdoms, questions, stories.
+    // Only editable by admins via the Cloud Functions / Admin SDK seed scripts,
+    // never directly by client apps.
+    match /kingdoms/{kingdomId} {
+      allow read: if true;
+      allow write: if false;
+
+      match /questions/{questionId} {
+        allow read: if true;
+        allow write: if false;
+      }
+    }
+
+    match /stories/{storyId} {
+      allow read: if true;
+      allow write: if false;
+    }
+
+    // Each child profile is private to the authenticated parent account
+    // that owns it. No cross-account reads.
+    match /profiles/{profileId} {
+      allow read, update, delete: if request.auth != null && request.auth.uid == resource.data.ownerUid;
+      allow create: if request.auth != null && request.auth.uid == request.resource.data.ownerUid;
+
+      match /progress/{kingdomId} {
+        allow read, write: if request.auth != null &&
+          get(/databases/$(database)/documents/profiles/$(profileId)).data.ownerUid == request.auth.uid;
+      }
+    }
+
+    // Parents can only read/write their own account document.
+    match /parents/{parentUid} {
+      allow read, write: if request.auth != null && request.auth.uid == parentUid;
+    }
+  }
+}

@@ -1,0 +1,248 @@
+{
+  "c1": [
+    {
+      "q": "Que produisent les abeilles ?",
+      "options": [
+        "Du miel",
+        "Du lait",
+        "Du sucre"
+      ],
+      "a": 0,
+      "id": "nature-c1-1"
+    },
+    {
+      "q": "Quel animal est surnommé le roi de la savane ?",
+      "options": [
+        "Le lion",
+        "Le tigre",
+        "L'éléphant"
+      ],
+      "a": 0,
+      "id": "nature-c1-2"
+    },
+    {
+      "q": "Quel animal vit dans l'eau et respire avec des branchies ?",
+      "options": [
+        "Le poisson",
+        "Le chat",
+        "L'oiseau"
+      ],
+      "a": 0,
+      "id": "nature-c1-3"
+    },
+    {
+      "q": "Quelle partie de la plante est sous la terre ?",
+      "options": [
+        "La racine",
+        "La feuille",
+        "La fleur"
+      ],
+      "a": 0,
+      "id": "nature-c1-4"
+    },
+    {
+      "q": "Quel animal du désert peut rester longtemps sans boire ?",
+      "options": [
+        "Le chameau",
+        "Le poisson",
+        "Le pingouin"
+      ],
+      "a": 0,
+      "id": "nature-c1-5"
+    },
+    {
+      "q": "Quel oiseau ne sait pas voler mais nage très bien ?",
+      "options": [
+        "Le pingouin",
+        "L'aigle",
+        "Le moineau"
+      ],
+      "a": 0,
+      "id": "nature-c1-6"
+    },
+    {
+      "q": "De quoi les plantes ont-elles besoin pour fabriquer leur nourriture ?",
+      "options": [
+        "La lumière du soleil",
+        "L'obscurité",
+        "Le froid"
+      ],
+      "a": 0,
+      "id": "nature-c1-7"
+    },
+    {
+      "q": "Quel est le petit du mouton ?",
+      "options": [
+        "L'agneau",
+        "Le poulain",
+        "Le chevreau"
+      ],
+      "a": 0,
+      "id": "nature-c1-8"
+    }
+  ],
+  "c2": [
+    {
+      "q": "Combien de pattes a une araignée ?",
+      "options": [
+        "8",
+        "6",
+        "10"
+      ],
+      "a": 0,
+      "id": "nature-c2-1"
+    },
+    {
+      "q": "Quel arbre est typique des oasis algériennes ?",
+      "options": [
+        "Le palmier dattier",
+        "Le sapin",
+        "Le bouleau"
+      ],
+      "a": 0,
+      "id": "nature-c2-2"
+    },
+    {
+      "q": "Quel est le plus grand mammifère terrestre ?",
+      "options": [
+        "L'éléphant",
+        "Le lion",
+        "Le cheval"
+      ],
+      "a": 0,
+      "id": "nature-c2-3"
+    },
+    {
+      "q": "Quel animal change de couleur pour se camoufler ?",
+      "options": [
+        "Le caméléon",
+        "Le lion",
+        "Le mouton"
+      ],
+      "a": 0,
+      "id": "nature-c2-4"
+    },
+    {
+      "q": "Comment appelle-t-on les animaux qui mangent uniquement des plantes ?",
+      "options": [
+        "Herbivores",
+        "Carnivores",
+        "Omnivores"
+      ],
+      "a": 0,
+      "id": "nature-c2-5"
+    },
+    {
+      "q": "Quel insecte se transforme en papillon ?",
+      "options": [
+        "La chenille",
+        "La fourmi",
+        "L'abeille"
+      ],
+      "a": 0,
+      "id": "nature-c2-6"
+    },
+    {
+      "q": "Quel phénomène permet aux graines de germer ?",
+      "options": [
+        "L'eau et la chaleur",
+        "Le froid seulement",
+        "L'obscurité totale"
+      ],
+      "a": 0,
+      "id": "nature-c2-7"
+    },
+    {
+      "q": "Quel animal du Sahara vit en troupeaux et résiste très bien à la chaleur ?",
+      "options": [
+        "Le dromadaire",
+        "Le manchot",
+        "L'ours polaire"
+      ],
+      "a": 0,
+      "id": "nature-c2-8"
+    }
+  ],
+  "college": [
+    {
+      "q": "Quel phénomène explique la formation de la pluie ?",
+      "options": [
+        "Le cycle de l'eau",
+        "La photosynthèse",
+        "La gravité seule"
+      ],
+      "a": 0,
+      "id": "nature-college-1"
+    },
+    {
+      "q": "Quel animal du Sahara a de grandes oreilles pour évacuer la chaleur ?",
+      "options": [
+        "Le fennec",
+        "Le chameau",
+        "Le scorpion"
+      ],
+      "a": 0,
+      "id": "nature-college-2"
+    },
+    {
+      "q": "Quel processus permet aux plantes de transformer la lumière en énergie ?",
+      "options": [
+        "La photosynthèse",
+        "La respiration",
+        "La digestion"
+      ],
+      "a": 0,
+      "id": "nature-college-3"
+    },
+    {
+      "q": "Quel est le rôle des abeilles dans un écosystème ?",
+      "options": [
+        "La pollinisation des plantes",
+        "La destruction des fleurs",
+        "Rien de particulier"
+      ],
+      "a": 0,
+      "id": "nature-college-4"
+    },
+    {
+      "q": "Quel type d'écosystème trouve-t-on principalement dans le Sahara algérien ?",
+      "options": [
+        "Un écosystème désertique",
+        "Une forêt tropicale",
+        "Une toundra"
+      ],
+      "a": 0,
+      "id": "nature-college-5"
+    },
+    {
+      "q": "Que décrit la chaîne : herbe → lapin → renard ?",
+      "options": [
+        "Une chaîne alimentaire",
+        "Un cycle de l'eau",
+        "Une chaîne de montagnes"
+      ],
+      "a": 0,
+      "id": "nature-college-6"
+    },
+    {
+      "q": "Quel est l'impact de la déforestation sur le climat ?",
+      "options": [
+        "Elle augmente le réchauffement climatique",
+        "Elle refroidit la planète",
+        "Elle n'a aucun effet"
+      ],
+      "a": 0,
+      "id": "nature-college-7"
+    },
+    {
+      "q": "Quel animal est un symbole de l'Algérie et vit dans le Grand Sud ?",
+      "options": [
+        "Le fennec",
+        "Le panda",
+        "Le kangourou"
+      ],
+      "a": 0,
+      "id": "nature-college-8"
+    }
+  ]
+}

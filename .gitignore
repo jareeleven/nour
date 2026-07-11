@@ -1,0 +1,11 @@
+node_modules/
+.firebase/
+firebase-debug.log
+firebase-debug.*.log
+scripts/serviceAccountKey.json
+.env
+.DS_Store
+build/
+dist/
+*.pdf
+*.jpg

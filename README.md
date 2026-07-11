@@ -1,0 +1,100 @@
+# NOUR — Univers Éducatif Intelligent
+
+Application éducative pour enfants algériens (6-14 ans), trilingue (Arabe /
+Français / Anglais), alignée sur le programme scolaire algérien, avec
+mascotte vocale, royaumes de matières, système de récompenses et espace
+parent.
+
+## Structure du dépôt
+
+```
+nour-repo/
+├── apps/
+│   └── web-prototype/       Prototype interactif (React) — l'app que vous
+│                             pouvez tester dès maintenant dans le navigateur.
+│                             C'est la référence fonctionnelle de l'expérience
+│                             à reproduire sur mobile (Flutter).
+├── content/                 Banque de questions, par royaume, par cycle
+│                             (c1 = 6-8 ans, c2 = 9-11 ans, college = 12-14 ans).
+│                             240 questions au lancement de ce repo — voir
+│                             "Faire grandir le contenu" ci-dessous.
+├── stories/                 Histoires courtes à valeur éducative
+│                             (sagesse, solidarité, courage, respect, valeurs
+│                             islamiques générales). 15 histoires pilotes.
+├── functions/                Cloud Functions Firebase (calcul du score et
+│                             des récompenses côté serveur — jamais côté client,
+│                             pour éviter la triche).
+├── scripts/
+│   ├── generate_content.py  Génère content/*.json (source de vérité éditable)
+│   ├── generate_stories.py  Génère stories/stories.json
+│   └── seed_firestore.js    Importe content/ et stories/ dans Firestore
+├── firebase.json            Configuration du projet Firebase
+├── firestore.rules          Règles de sécurité (lecture publique du contenu,
+│                             écriture interdite côté client ; profils enfants
+│                             privés par compte parent)
+└── firestore.indexes.json
+```
+
+## Ce qui est réellement prêt
+
+- **Le prototype `apps/web-prototype`** : toute l'expérience utilisateur
+  (onboarding, mascotte, carte des royaumes, quiz, récompenses, ville,
+  passeport, histoires, espace parent), interface 100% bascule AR/FR/EN
+  avec RTL en arabe, et narration audio de la mascotte via la synthèse
+  vocale du navigateur, qui change de langue automatiquement.
+- **La banque de contenu** (`content/`, `stories/`) : 240 questions
+  vérifiables (10 royaumes × 3 cycles × 8 questions), 15 histoires
+  originales. C'est un socle solide, pas encore "des milliers" — voir plus
+  bas comment l'étendre correctement.
+- **Le schéma Firestore + les règles de sécurité** : structure prête à
+  recevoir ce contenu et à protéger les profils enfants.
+- **Les Cloud Functions** : le calcul du score/XP se fait côté serveur
+  (`submitQuizResult`), pas dans l'app, pour que rien ne puisse être triché
+  en modifiant le client.
+
+## Ce qui reste à faire pour un vrai lancement
+
+1. **Créer un vrai projet Firebase** (console.firebase.google.com), activer
+   Firestore, Authentication et Functions, puis :
+   ```bash
+   npm install -g firebase-tools
+   firebase login
+   firebase use --add          # relier ce dossier à votre projet Firebase
+   firebase deploy --only firestore:rules,functions
+   node scripts/seed_firestore.js   # après avoir suivi les instructions du script
+   ```
+2. **Construire le client mobile Flutter.** Ce dépôt contient un prototype
+   web (React) qui sert de référence UX exacte à reproduire — mais Flutter
+   nécessite son propre SDK et son propre développeur ; ce n'est pas
+   généré ici. Le prototype React reste utilisable tel quel comme
+   version web/PWA si vous préférez lancer plus vite sans app native.
+3. **Faire grandir le contenu vers "des milliers de questions"**, sans
+   perdre en qualité :
+   - Éditez `scripts/generate_content.py` (ou remplacez-le par un export
+     CSV/Google Sheets → JSON) pour ajouter des questions, puis relancez
+     `python3 scripts/generate_content.py` et `node scripts/seed_firestore.js`.
+   - **Toute question liée à l'Éducation Islamique doit être relue par une
+     personne qualifiée avant publication.** Ce n'est pas une formalité :
+     c'est ce qui protège la confiance des familles et la crédibilité de
+     l'app. Le contenu actuel se limite volontairement à des faits larges
+     et consensuels (les 5 prières, le Ramadan, la Zakat...), sans entrer
+     dans des questions de jurisprudence.
+   - Même exigence pour l'Histoire d'Algérie (faits vérifiés) et les
+     traductions en arabe/anglais (relecture par un locuteur natif).
+4. **Remplacer la voix de mascotte** par un vrai service de synthèse vocale
+   premium (ou des voix humaines doublées) une fois le produit validé —
+   voir le plan de lancement pour les options et les coûts.
+5. **Paiement, distribution, école pilote** : voir le document
+   `NOUR-plan-de-lancement.docx` fourni séparément.
+
+## Lancer le prototype web en local
+
+```bash
+cd apps/web-prototype
+npm install
+npm run dev
+```
+
+(Le prototype utilise l'API `window.storage` fournie par l'environnement
+Claude.ai pour la persistance ; en dehors de cet environnement, remplacez
+ces appels par Firestore côté client en suivant le schéma ci-dessus.)

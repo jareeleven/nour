@@ -1,0 +1,248 @@
+{
+  "c1": [
+    {
+      "q": "Quelle est la capitale de l'Algérie ?",
+      "options": [
+        "Alger",
+        "Oran",
+        "Constantine"
+      ],
+      "a": 0,
+      "id": "geo-c1-1"
+    },
+    {
+      "q": "Comment s'appelle la deuxième plus grande ville d'Algérie, surnommée « El Bahia » ?",
+      "options": [
+        "Oran",
+        "Annaba",
+        "Sétif"
+      ],
+      "a": 0,
+      "id": "geo-c1-2"
+    },
+    {
+      "q": "Dans quel continent se trouve l'Algérie ?",
+      "options": [
+        "L'Afrique",
+        "L'Asie",
+        "L'Europe"
+      ],
+      "a": 0,
+      "id": "geo-c1-3"
+    },
+    {
+      "q": "Quelle langue nationale est parlée aux côtés de l'arabe en Algérie ?",
+      "options": [
+        "Le tamazight",
+        "Le français",
+        "L'anglais"
+      ],
+      "a": 0,
+      "id": "geo-c1-4"
+    },
+    {
+      "q": "Quelle mer touche le nord de l'Algérie ?",
+      "options": [
+        "La mer Méditerranée",
+        "L'océan Pacifique",
+        "L'océan Indien"
+      ],
+      "a": 0,
+      "id": "geo-c1-5"
+    },
+    {
+      "q": "Quel est le pays voisin à l'ouest de l'Algérie ?",
+      "options": [
+        "Le Maroc",
+        "La Libye",
+        "L'Égypte"
+      ],
+      "a": 0,
+      "id": "geo-c1-6"
+    },
+    {
+      "q": "Quel est le pays voisin à l'est de l'Algérie ?",
+      "options": [
+        "La Tunisie",
+        "Le Maroc",
+        "L'Espagne"
+      ],
+      "a": 0,
+      "id": "geo-c1-7"
+    },
+    {
+      "q": "Comment appelle-t-on les habitants de l'Algérie ?",
+      "options": [
+        "Les Algériens",
+        "Les Algérois",
+        "Les Sahariens"
+      ],
+      "a": 0,
+      "id": "geo-c1-8"
+    }
+  ],
+  "c2": [
+    {
+      "q": "Quel est le plus grand désert chaud du monde, dont une partie est en Algérie ?",
+      "options": [
+        "Le Sahara",
+        "Le Gobi",
+        "Le Kalahari"
+      ],
+      "a": 0,
+      "id": "geo-c2-1"
+    },
+    {
+      "q": "Quelle wilaya abrite les célèbres ruines romaines de Timgad ?",
+      "options": [
+        "Batna",
+        "Tlemcen",
+        "Béjaïa"
+      ],
+      "a": 0,
+      "id": "geo-c2-2"
+    },
+    {
+      "q": "Quelle mer borde le nord de l'Algérie ?",
+      "options": [
+        "La Méditerranée",
+        "La mer Rouge",
+        "La mer Noire"
+      ],
+      "a": 0,
+      "id": "geo-c2-3"
+    },
+    {
+      "q": "Quelle wilaya est célèbre pour sa Casbah classée à l'UNESCO ?",
+      "options": [
+        "Alger",
+        "Tiaret",
+        "Djelfa"
+      ],
+      "a": 0,
+      "id": "geo-c2-4"
+    },
+    {
+      "q": "Quelle ville algérienne est surnommée « la ville des ponts » ?",
+      "options": [
+        "Constantine",
+        "Oran",
+        "Annaba"
+      ],
+      "a": 0,
+      "id": "geo-c2-5"
+    },
+    {
+      "q": "Quelle wilaya produit le plus de dattes en Algérie ?",
+      "options": [
+        "Biskra",
+        "Tizi Ouzou",
+        "Chlef"
+      ],
+      "a": 0,
+      "id": "geo-c2-6"
+    },
+    {
+      "q": "Quel est le plus long fleuve d'Algérie ?",
+      "options": [
+        "Le Chelif",
+        "Le Nil",
+        "Le Niger"
+      ],
+      "a": 0,
+      "id": "geo-c2-7"
+    },
+    {
+      "q": "Quelle région montagneuse est peuplée majoritairement de Kabyles ?",
+      "options": [
+        "La Kabylie",
+        "Le Hoggar",
+        "Les Aurès"
+      ],
+      "a": 0,
+      "id": "geo-c2-8"
+    }
+  ],
+  "college": [
+    {
+      "q": "Quelle chaîne de montagnes traverse le nord de l'Algérie ?",
+      "options": [
+        "L'Atlas",
+        "L'Himalaya",
+        "Les Alpes"
+      ],
+      "a": 0,
+      "id": "geo-college-1"
+    },
+    {
+      "q": "Quelle wilaya du grand Sud est connue pour le plateau de l'Assekrem ?",
+      "options": [
+        "Tamanrasset",
+        "Ouargla",
+        "Adrar"
+      ],
+      "a": 0,
+      "id": "geo-college-2"
+    },
+    {
+      "q": "Quel est le pays le plus vaste d'Afrique par sa superficie ?",
+      "options": [
+        "L'Algérie",
+        "L'Égypte",
+        "Le Nigeria"
+      ],
+      "a": 0,
+      "id": "geo-college-3"
+    },
+    {
+      "q": "Quel massif du sud algérien culmine avec le mont Tahat ?",
+      "options": [
+        "Le Hoggar",
+        "L'Atlas tellien",
+        "Les Aurès"
+      ],
+      "a": 0,
+      "id": "geo-college-4"
+    },
+    {
+      "q": "Quelle est la wilaya la plus vaste d'Algérie ?",
+      "options": [
+        "Tamanrasset",
+        "Adrar",
+        "Alger"
+      ],
+      "a": 0,
+      "id": "geo-college-5"
+    },
+    {
+      "q": "Quel désert algérien est connu pour ses dunes du Grand Erg Oriental ?",
+      "options": [
+        "Le Sahara",
+        "Le Sahel",
+        "Le Kalahari"
+      ],
+      "a": 0,
+      "id": "geo-college-6"
+    },
+    {
+      "q": "Quelle mer sépare l'Algérie de l'Europe ?",
+      "options": [
+        "La Méditerranée",
+        "La mer Rouge",
+        "La mer Noire"
+      ],
+      "a": 0,
+      "id": "geo-college-7"
+    },
+    {
+      "q": "Combien de wilayas compte l'Algérie aujourd'hui, environ ?",
+      "options": [
+        "58",
+        "48",
+        "38"
+      ],
+      "a": 0,
+      "id": "geo-college-8"
+    }
+  ]
+}
