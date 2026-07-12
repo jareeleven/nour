@@ -24,13 +24,38 @@ const LANGS = [
 
 const speakLang = { fr: "fr-FR", ar: "ar-SA", en: "en-US" };
 
+// Caches the browser/OS voice list once loaded (some browsers populate it
+// asynchronously via the 'voiceschanged' event on first use).
+let _voiceCache = [];
+if (typeof window !== "undefined" && window.speechSynthesis) {
+  const loadVoices = () => { _voiceCache = window.speechSynthesis.getVoices(); };
+  loadVoices();
+  window.speechSynthesis.onvoiceschanged = loadVoices;
+}
+
+// Picks the warmest available voice for a language. If the person has
+// installed higher-quality system voices (e.g. Windows Settings ->
+// Accessibility -> Narrator -> "Add natural voices", which are free and
+// need no sign-up), this prefers those over the default robotic voice —
+// with zero configuration needed in the app itself.
+function pickVoice(langCode) {
+  const prefix = langCode.slice(0, 2).toLowerCase();
+  const candidates = _voiceCache.filter((v) => v.lang && v.lang.toLowerCase().startsWith(prefix));
+  if (candidates.length === 0) return null;
+  const premium = candidates.find((v) => /natural|neural|online|premium/i.test(v.name));
+  return premium || candidates[0];
+}
+
 function speak(text, lang) {
   try {
     window.speechSynthesis.cancel();
     const u = new SpeechSynthesisUtterance(text);
-    u.lang = speakLang[lang] || "fr-FR";
-    u.pitch = 1.25;
-    u.rate = 0.95;
+    const targetLang = speakLang[lang] || "fr-FR";
+    u.lang = targetLang;
+    const voice = pickVoice(targetLang);
+    if (voice) u.voice = voice;
+    u.pitch = 1.15; // gentle, warm — not squeaky, not flat
+    u.rate = 0.9;   // slightly slower: storytelling pace, not assistant pace
     window.speechSynthesis.speak(u);
   } catch {}
 }
