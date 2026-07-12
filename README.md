@@ -95,11 +95,50 @@ nour-repo/
      dans des questions de jurisprudence.
    - Même exigence pour l'Histoire d'Algérie (faits vérifiés) et les
      traductions en arabe/anglais (relecture par un locuteur natif).
-4. **Remplacer la voix de mascotte** par un vrai service de synthèse vocale
-   premium (ou des voix humaines doublées) une fois le produit validé —
-   voir le plan de lancement pour les options et les coûts.
+4. **Voix de mascotte adaptée aux enfants, chaleureuse, multilingue.**
+   Le bouton 🔊 fonctionne déjà : il essaie de jouer un fichier audio
+   pré-généré (`apps/web-prototype/public/audio/{fr,ar,en}/{story-id}.mp3`)
+   et se rabat automatiquement sur la synthèse vocale du navigateur si ce
+   fichier n'existe pas encore. Pour générer les vrais fichiers :
+   1. Choisissez un service (voir comparatif dans la conversation — Google
+      Cloud TTS recommandé pour le meilleur volume gratuit, 1M
+      caractères/mois à vie).
+   2. Récupérez une clé API et écoutez quelques voix candidates avant de
+      choisir (lien dans les commentaires du script).
+   3. `export GOOGLE_TTS_API_KEY="votre-clé"` puis
+      `node scripts/generate_audio.js` — génère les 40 histoires × 3
+      langues (~100K caractères, largement dans le quota gratuit).
+   4. Écoutez, ajustez `VOICE_MAP` dans le script si une voix ne convient
+      pas, régénérez juste cette histoire :
+      `node scripts/generate_audio.js hist-07`.
+   Les fichiers générés sont servis comme n'importe quel fichier statique
+   par Firebase Hosting (gratuit, aucune carte requise) — pas besoin de
+   Firebase Storage (qui nécessite désormais le plan payant Blaze).
 5. **Paiement, distribution, école pilote** : voir le document
    `NOUR-plan-de-lancement.docx` fourni séparément.
+
+## Mise en route Firebase (checklist)
+
+1. Créer le projet sur console.firebase.google.com (plan Spark, gratuit,
+   aucune carte requise pour démarrer).
+2. Activer **Authentication** (email/mot de passe au minimum) — l'app
+   actuelle ne crée pas encore de vrais comptes parents, tout est stocké
+   en local sur l'appareil. Sans ça, pas de sauvegarde multi-appareil.
+3. Activer **Firestore**, puis :
+   ```bash
+   firebase login
+   firebase use --add
+   firebase deploy --only firestore:rules
+   node scripts/seed_firestore.js
+   ```
+4. Construire et déployer le site :
+   ```bash
+   cd apps/web-prototype && npm run build && cd ../..
+   firebase deploy --only hosting
+   ```
+5. Déployer les Cloud Functions : `firebase deploy --only functions`
+   (gratuit jusqu'à 2M d'appels/mois sur le plan Spark actuellement — la
+   console Firebase vous préviendra clairement si une carte est requise).
 
 ## Note sur les scripts d'import alternatifs
 

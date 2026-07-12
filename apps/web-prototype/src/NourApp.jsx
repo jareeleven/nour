@@ -241,9 +241,34 @@ function GlassCard({ children, className = "", style = {} }) {
   );
 }
 
-function SpeakBtn({ text, lang }) {
+// Plays a pre-generated narration file (./public/audio/{lang}/{audioId}.mp3)
+// when one exists — that's where real, warm, emotionally-directed voice
+// narration lives once generated via scripts/generate_audio.js. Falls back
+// to the browser's built-in speech synthesis when no file has been
+// generated yet for that id/language, so the button always works.
+function SpeakBtn({ text, lang, audioId }) {
+  const [loading, setLoading] = useState(false);
+
+  const play = () => {
+    if (!audioId) {
+      speak(text, lang);
+      return;
+    }
+    setLoading(true);
+    const audio = new Audio(`./audio/${lang}/${audioId}.mp3`);
+    audio.onended = () => setLoading(false);
+    audio.onerror = () => {
+      setLoading(false);
+      speak(text, lang); // no pre-generated file yet — fall back
+    };
+    audio.play().catch(() => {
+      setLoading(false);
+      speak(text, lang);
+    });
+  };
+
   return (
-    <button onClick={() => speak(text, lang)} className="w-8 h-8 rounded-full bg-white/20 flex items-center justify-center shrink-0" title="Écouter">
+    <button onClick={play} disabled={loading} className="w-8 h-8 rounded-full bg-white/20 flex items-center justify-center shrink-0 disabled:opacity-50" title="Écouter">
       <Volume2 size={14} color="white" />
     </button>
   );
@@ -697,7 +722,7 @@ export default function NourApp() {
               <div className="flex items-center gap-2 mb-4">
                 <button onClick={() => setActiveStory(null)} className="w-8 h-8 rounded-xl bg-white/15 flex items-center justify-center"><ArrowLeft size={16} color="white" /></button>
                 <span className="text-white font-bold">{t("storiesBack")}</span>
-                <div className="ml-auto"><SpeakBtn text={s.text[lang]} lang={lang} /></div>
+                <div className="ml-auto"><SpeakBtn text={s.text[lang]} lang={lang} audioId={s.id} /></div>
               </div>
               <div className="flex-1 overflow-y-auto">
                 <GlassCard>
